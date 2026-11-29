@@ -1,5 +1,5 @@
 /**
- * 下载页专属：网盘链接 + 提取码 + 下载计数。
+ * 下载页专属：稳定版标签 + 网盘链接 + 提取码 + 下载计数。
  *
  * ⚠️ **必须 `defer`，而且排在 `shell.js` 后面** —— `animateTo` / `COUNTER_*` 是它挂在
  * window 上的。写成内联 `<script>` 的话会**先于**任何 defer 脚本执行，拿到 undefined，
@@ -38,7 +38,9 @@
     e.preventDefault();
     var d = NETDISK[k];
     if (!d || !d.code) return;
-    try { navigator.clipboard && navigator.clipboard.writeText(d.code); } catch (_) {}
+    try {
+      if (navigator.clipboard) navigator.clipboard.writeText(d.code).catch(function () {});
+    } catch (_) {}
     var box = document.getElementById("code-" + k);
     if (!box) return;
     box.classList.add("copied");
@@ -54,4 +56,20 @@
       .then(function (d) { window.animateTo(document.getElementById("stat-downloads"), d.value); })
       .catch(function () {});
   };
+
+  // Optional label only: the native download href remains fixed, even offline.
+  var version = document.getElementById("direct-version");
+  if (version) {
+    fetch("https://pob.kalandraeye.com:8443/client/latest/manifest.json", {
+      credentials: "omit",
+      cache: "no-store",
+    })
+      .then(function (r) { if (!r.ok) throw new Error("manifest unavailable"); return r.json(); })
+      .then(function (d) {
+        if (!d || typeof d.version !== "string" || !/^v?(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$/.test(d.version)) return;
+        version.textContent = "v" + d.version.replace(/^v/, "");
+        version.hidden = false;
+      })
+      .catch(function () {});
+  }
 })();

@@ -6,6 +6,12 @@ keywords: 魔镜怎么用,流放之路国际服入坑,POE1国际服,POE2国际�
 
 # 使用指南
 
+## 赛季专题
+
+<ul class="guide-grid">
+<li class="guide-start"><a href="/guide/poe1-viscera-price-check.html"><i>POE1 · S30 Covens</i>脏器怎么查价、怎么在市集搜索<small>四种部位、基底与固定词缀档位，游戏内查价和市集筛选实拍</small></a></li>
+</ul>
+
 ## 萌新上手
 
 <ul class="guide-grid">

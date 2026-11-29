@@ -6,6 +6,12 @@ keywords: Path of Exile getting started,POE1 beginner guide,POE2 beginner guide,
 
 # Guides
 
+## League guides
+
+<ul class="guide-grid">
+<li class="guide-start"><a href="/en/guide/poe1-viscera-price-check.html"><i>POE1 · 3.30 Covens</i>Viscera price checking and trade search<small>Body parts, bases and implicit tiers, with in-game price checks and market filter screenshots</small></a></li>
+</ul>
+
 ## Getting started
 
 <ul class="guide-grid">

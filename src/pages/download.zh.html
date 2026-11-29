@@ -10,7 +10,7 @@ keywords: 魔镜下载,Mirror下载,流放之路2查价器下载,POE2查价器,�
         下载 · Windows 10 / 11
       </div>
       <h1>下载 <span class="shine">魔镜</span></h1>
-      <p class="lead">选择任意一种方式下载，开箱即用。</p>
+      <div class="dl-facts"><span>最新稳定版 <b id="direct-version" hidden></b></span></div>
       <div class="dl-facts">
         <span>已下载 <b id="stat-downloads">—</b> 次</span>
         <span class="sep">·</span>
@@ -24,45 +24,49 @@ keywords: 魔镜下载,Mirror下载,流放之路2查价器下载,POE2查价器,�
   <!-- METHODS -->
   <section style="position:relative; z-index:1; padding:10px 0 0;">
     <div class="wrap">
-      <div class="dl-methods reveal">
+      <div class="dl-methods">
 
-        <!-- 1. Quark Drive (recommended) -->
+        <!-- 1. Official direct download (latest stable only) -->
         <div class="dl-card featured">
           <span class="dl-rec">推荐</span>
+          <div class="dl-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5"/></svg>
+          </div>
+          <h3>官方直连</h3>
+          <a class="btn btn-gold" id="direct-btn" href="https://pob.kalandraeye.com:8443/client/latest/Mirror_setup.zip" onclick="bump('direct')">
+            直接下载安装包
+          </a>
+        </div>
+
+        <!-- 2. Quark Drive (fallback) -->
+        <div class="dl-card">
+          <span class="dl-tag">备用</span>
           <div class="dl-ico violet">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 19a4 4 0 0 1-.7-7.94A5.5 5.5 0 0 1 16.5 10 4.5 4.5 0 0 1 17 19H6z"/><path d="M12 12v6m0 0 2.2-2.2M12 18l-2.2-2.2"/></svg>
           </div>
           <h3>夸克网盘</h3>
-          <p>转存后可高速下载，支持手机与电脑，中国大陆访问最快。</p>
           <div class="dl-code" id="code-quark" style="display:none">
             提取码 <b data-code>----</b>
             <button onclick="copyCode('quark', event)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>复制</button>
           </div>
-          <a class="btn btn-gold" id="quark-btn" href="#" target="_blank" rel="noopener" onclick="bump('quark')">
+          <a class="btn btn-ghost" id="quark-btn" href="#" target="_blank" rel="noopener" onclick="bump('quark')">
             前往夸克网盘
           </a>
         </div>
 
-        <!-- 2. GitHub (overseas) -->
+        <!-- 3. GitHub (fallback) -->
         <div class="dl-card">
-          <span class="dl-tag">全球</span>
+          <span class="dl-tag">备用</span>
           <div class="dl-ico gh">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17 4.6 18 4.9 18 4.9c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.3.8 1 .8 2.1v3.1c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg>
           </div>
           <h3>GitHub</h3>
-          <p>从 GitHub 官方发布页获取，无需网盘客户端，适合海外访问。</p>
           <a class="btn btn-ghost" id="github-btn" href="https://github.com/letoille/mirror-site/releases/download/download/Mirror_setup.zip" onclick="bump('github')">
             从 GitHub 下载
           </a>
-          <div class="dl-note">推荐国外用户使用</div>
         </div>
 
       </div>
-
-      <p class="dl-apology reveal">
-        受服务器流量成本限制，本站暂不提供直接下载，敬请谅解。请通过上方网盘或 GitHub 获取安装包。
-
-      </p>
 
       <!-- requirements + safety -->
       <div class="dl-info reveal">

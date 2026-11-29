@@ -29,11 +29,6 @@
     "en": "Mirror",
     "tw": "魔鏡"
   },
-  "选择任意一种方式下载，开箱即用。": {
-    "zh": "选择任意一种方式下载，开箱即用。",
-    "en": "Choose either method below — ready to use once downloaded.",
-    "tw": "選擇任一種方式下載，開箱即用。"
-  },
   "已下载": {
     "zh": "已下载",
     "en": "Downloaded",
@@ -59,15 +54,30 @@
     "en": "Recommended",
     "tw": "推薦"
   },
+  "官方直连": {
+    "zh": "官方直连",
+    "en": "Official direct download",
+    "tw": "官方直連"
+  },
+  "直接下载安装包": {
+    "zh": "直接下载安装包",
+    "en": "Download installer",
+    "tw": "直接下載安裝包"
+  },
+  "最新稳定版": {
+    "zh": "最新稳定版",
+    "en": "Latest stable release",
+    "tw": "最新穩定版"
+  },
+  "备用": {
+    "zh": "备用",
+    "en": "Fallback",
+    "tw": "備用"
+  },
   "夸克网盘": {
     "zh": "夸克网盘",
     "en": "Quark Drive",
     "tw": "夸克網盤"
-  },
-  "转存后可高速下载，支持手机与电脑，中国大陆访问最快。": {
-    "zh": "转存后可高速下载，支持手机与电脑，中国大陆访问最快。",
-    "en": "Save to your own drive for full-speed download. Works on phone and PC; fastest option inside mainland China.",
-    "tw": "轉存後可高速下載，支援手機與電腦，中國大陸存取最快。"
   },
   "提取码": {
     "zh": "提取码",
@@ -84,35 +94,15 @@
     "en": "Open Quark Drive",
     "tw": "前往夸克網盤"
   },
-  "全球": {
-    "zh": "全球",
-    "en": "Global",
-    "tw": "全球"
-  },
   "GitHub": {
     "zh": "GitHub",
     "en": "GitHub",
     "tw": "GitHub"
   },
-  "从 GitHub 官方发布页获取，无需网盘客户端，适合海外访问。": {
-    "zh": "从 GitHub 官方发布页获取，无需网盘客户端，适合海外访问。",
-    "en": "Fetched from the official GitHub releases page; no drive client required. Best outside mainland China.",
-    "tw": "從 GitHub 官方發布頁取得，無需網盤客戶端，適合海外存取。"
-  },
   "从 GitHub 下载": {
     "zh": "从 GitHub 下载",
     "en": "Download from GitHub",
     "tw": "從 GitHub 下載"
-  },
-  "推荐国外用户使用": {
-    "zh": "推荐国外用户使用",
-    "en": "Recommended outside mainland China",
-    "tw": "建議海外使用者使用"
-  },
-  "受服务器流量成本限制，本站暂不提供直接下载，敬请谅解。请通过上方网盘或 GitHub 获取安装包。": {
-    "zh": "受服务器流量成本限制，本站暂不提供直接下载，敬请谅解。请通过上方网盘或 GitHub 获取安装包。",
-    "en": "Bandwidth costs prevent us from hosting the installer directly here. Please obtain it from the drive or GitHub above.",
-    "tw": "受伺服器流量成本限制，本站暫不提供直接下載，敬請見諒。請透過上方網盤或 GitHub 取得安裝包。"
   },
   "运行要求": {
     "zh": "运行要求",

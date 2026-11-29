@@ -1,0 +1,246 @@
+<!doctype html>
+<!--
+  ⚠️ 这个文件是 `node build.mjs` 生成的，**手改会在下一次构建时被覆盖**。
+  要改内容：src/pages/guide/poe1-viscera-price-check.ja.md
+  要改外壳（导航 / 页脚 / head）：src/shell.html + src/site.mjs
+-->
+<html lang="ja" data-lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>POE1 3.30 Covensの臓器（Viscera）価格チェックとトレード検索 | Mirror</title>
+  <meta name="description" content="POE1 Covensの臓器をMirrorで価格チェックする方法。標準検索は部位と固定モッドのみを使い、ベースは指定しません。モッドのティア、ゲーム内検索、マーケットの数値・予算フィルターを画像付きで紹介します。" />
+  <meta name="keywords" content="POE1 臓器 価格,Viscera,Covens,3.30,Galvanic Tentacle,Artificial Appendage,臓器 トレード,Mirror 価格チェック,Mirror Market" />
+  <meta name="author" content="Mirror" />
+  <link rel="canonical" href="https://mirror.kalandraeye.com/ja/guide/poe1-viscera-price-check.html" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://mirror.kalandraeye.com/guide/poe1-viscera-price-check.html" />
+  <link rel="alternate" hreflang="en" href="https://mirror.kalandraeye.com/en/guide/poe1-viscera-price-check.html" />
+  <link rel="alternate" hreflang="ja" href="https://mirror.kalandraeye.com/ja/guide/poe1-viscera-price-check.html" />
+  <link rel="alternate" hreflang="x-default" href="https://mirror.kalandraeye.com/guide/poe1-viscera-price-check.html" />
+  <meta name="google-site-verification" content="J3ZrsHxG8KMHLWaDZw06ETZHPgLdtRCabmwIUjJ0CH0" />
+  <meta name="baidu-site-verification" content="codeva-k6TiGLoYPF" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" href="/favicon.png" sizes="512x512" />
+  <link rel="apple-touch-icon" href="/favicon.png" />
+  <meta name="theme-color" content="#08090d" />
+  <link rel="stylesheet" href="/assets/site.css?v=57f1483895" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="魔镜 · Mirror" />
+  <meta property="og:url" content="https://mirror.kalandraeye.com/ja/guide/poe1-viscera-price-check.html" />
+  <meta property="og:title" content="POE1 3.30 Covensの臓器（Viscera）価格チェックとトレード検索 | Mirror" />
+  <meta property="og:description" content="POE1 Covensの臓器をMirrorで価格チェックする方法。標準検索は部位と固定モッドのみを使い、ベースは指定しません。モッドのティア、ゲーム内検索、マーケットの数値・予算フィルターを画像付きで紹介します。" />
+  <meta property="og:image" content="https://mirror.kalandraeye.com/shots/guides/poe1-viscera/en/market-query.webp" />
+  <meta property="og:locale" content="ja_JP" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="POE1 3.30 Covensの臓器（Viscera）価格チェックとトレード検索 | Mirror" />
+  <meta name="twitter:description" content="POE1 Covensの臓器をMirrorで価格チェックする方法。標準検索は部位と固定モッドのみを使い、ベースは指定しません。モッドのティア、ゲーム内検索、マーケットの数値・予算フィルターを画像付きで紹介します。" />
+  <meta name="twitter:image" content="https://mirror.kalandraeye.com/shots/guides/poe1-viscera/en/market-query.webp" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "POE1 Covens：臓器（Viscera）の価格チェックとトレード検索",
+  "description": "標準では部位と固定モッドで臓器を価格チェックし、ベースは指定しません。マーケットでは数値と予算を調整し、必要な場合だけベースを限定します。",
+  "inLanguage": "ja",
+  "url": "https://mirror.kalandraeye.com/ja/guide/poe1-viscera-price-check.html",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://mirror.kalandraeye.com/ja/guide/poe1-viscera-price-check.html" },
+  "encoding": { "@type": "MediaObject", "encodingFormat": "text/markdown", "contentUrl": "https://mirror.kalandraeye.com/ja/guide/poe1-viscera-price-check.md" },
+  "datePublished": "2026-11-16",
+  "dateModified": "2026-11-18",
+  "keywords": ["POE1", "3.30", "Covens", "Viscera", "臓器", "価格チェック", "Mirror Market"],
+  "about": { "@type": "VideoGame", "name": "Path of Exile", "url": "https://www.pathofexile.com/" },
+  "citation": "https://poedb.tw/jp/Viscera",
+  "image": ["https://mirror.kalandraeye.com/shots/guides/poe1-viscera/en/market-query.webp", "https://mirror.kalandraeye.com/shots/guides/poe1-viscera/en/price-galvanic.webp"],
+  "author": { "@type": "Organization", "name": "Mirror", "url": "https://mirror.kalandraeye.com/en/" },
+  "publisher": { "@type": "Organization", "name": "Mirror", "url": "https://mirror.kalandraeye.com/en/", "logo": { "@type": "ImageObject", "url": "https://mirror.kalandraeye.com/assets/logo.png" } },
+  "isPartOf": { "@type": "WebSite", "name": "Mirror", "url": "https://mirror.kalandraeye.com/en/" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Mirror（英語）", "item": "https://mirror.kalandraeye.com/en/" },
+    { "@type": "ListItem", "position": 2, "name": "ガイド（英語）", "item": "https://mirror.kalandraeye.com/en/guide/" },
+    { "@type": "ListItem", "position": 3, "name": "Covensの臓器価格チェック", "item": "https://mirror.kalandraeye.com/ja/guide/poe1-viscera-price-check.html" }
+  ]
+}
+</script>
+  <link rel="alternate" type="text/markdown" href="https://mirror.kalandraeye.com/ja/guide/poe1-viscera-price-check.md" title="Markdown" />
+  <!-- Google Analytics 4 -->
+  <script>
+    window.GA_ID = "G-CYBLTV2J69";
+    if (window.GA_ID && window.GA_ID.indexOf("G-") === 0) {
+      var gaScript = document.createElement("script");
+      gaScript.async = true;
+      gaScript.src = "https://www.googletagmanager.com/gtag/js?id=" + window.GA_ID;
+      document.head.appendChild(gaScript);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag("js", new Date());
+      gtag("config", window.GA_ID);
+    }
+  </script>
+</head>
+<body>
+  <div class="bg-fx">
+    <div class="aurora a1"></div><div class="aurora a2"></div>
+    <div class="grid-lines"></div>
+    <div class="embers" id="embers"></div>
+  </div>
+
+  <nav class="nav" id="nav" lang="en">
+    <div class="wrap nav-inner">
+      <a class="brand" href="/en/">
+        <img src="/assets/logo.png" alt="Mirror" />
+        <span><span class="cn">Mirror</span>
+          <span class="en">Mirror for POE1 &amp; POE2</span></span>
+      </a>
+      <div class="nav-links">
+        <a class="link" href="/en/client.html"><span>Client</span></a>
+        <a class="link" href="/en/web.html"><span>Web</span></a>
+        <a class="link" href="/en/guide/"><span>Guides</span></a>
+        <a class="btn btn-gold" href="/en/download.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg><span>Download</span></a>
+        <a class="link" href="/en/about.html"><span>About</span></a>
+        <div class="lang-switch">
+          <a href="/guide/poe1-viscera-price-check.html" hreflang="zh-Hans" lang="zh-Hans">简体</a>
+          <a href="/en/guide/poe1-viscera-price-check.html" hreflang="en" lang="en">EN</a>
+          <a href="/ja/guide/poe1-viscera-price-check.html" hreflang="ja" lang="ja" aria-current="true" class="on">日本語</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+<main class="prose-page"><div class="wrap">
+<p class="guide-breadcrumb"><a href="/en/">Mirror（英語）</a> / <a href="/en/guide/">ガイド（英語）</a></p>
+<h1 id="poe1-covens-臓器-viscera-の価格チェックとトレード検索">POE1 Covens：臓器（Viscera）の価格チェックとトレード検索</h1>
+<p>臓器（Viscera）はPOE1の3.30 Covensで追加されたアイテムです。Mirrorでゲーム内から価格を調べたり、Mirror Marketで部位・ベース・モッドの数値を指定して検索したりできます。</p>
+<p>掲載画像は英語版の画面です。操作手順のボタン名も英語UIに合わせています。</p>
+<h2 id="部位-ベース-固定モッドを確認する">部位・ベース・固定モッドを確認する</h2>
+<ul>
+<li><strong>部位</strong>：Head、Arm、Body、Legの4種類です。マーケットではそれぞれ別のカテゴリになっています。</li>
+<li><strong>ベース</strong>：Soldier's Head、Artificial Appendage、Galvanic Tentacleなどのアイテム名です。</li>
+<li><strong>固定モッド（Implicit）</strong>：そのベースに対応する効果です。ベース名に加えて、ティアと数値も確認します。</li>
+</ul>
+<p>ベースと固定モッドの例です。</p>
+<table>
+<thead>
+<tr>
+<th>ベース</th>
+<th>カテゴリ</th>
+<th>固定モッドの例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Soldier's Head（兵士の頭部）</td>
+<td>Head Viscera</td>
+<td>アーマーが23%増加</td>
+</tr>
+<tr>
+<td>Artificial Appendage（人工の肢）</td>
+<td>Arm Viscera</td>
+<td>アタックの効果範囲が17%増加</td>
+</tr>
+<tr>
+<td>Galvanic Tentacle（電気を帯びた触手）</td>
+<td>Leg Viscera</td>
+<td>雷耐性 +27%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>同じベースでも、ティアによって固定モッドの効果が変わることがあります。</strong> Galvanic Tentacleは低・中ティアでは雷耐性 +14–18%、+22–28%ですが、高ティアでは**雷耐性の最大値 +2–3%**になります。固定モッドはベースに紐づいているため、標準では部位と実際の固定モッドで検索し、ベースは指定しません。</p>
+<p>各ティアの効果と範囲は<a href="https://poedb.tw/jp/Viscera">PoEDBの臓器一覧</a>で確認できます。</p>
+<figure class="guide-figure">
+<picture><source type="image/avif" srcset="/shots/guides/poe1-viscera/en/price-appendage.avif"><img src="/shots/guides/poe1-viscera/en/price-appendage.webp" width="460" height="571" decoding="async" alt="Artificial Appendageの価格チェック画面。Arm Visceraの部位と、アタックの効果範囲17%増加の固定モッドが表示されている"></picture>
+<figcaption>上部がベース名、その下のArm Visceraがカテゴリです。青い行に現在の固定モッドが表示されます。</figcaption>
+</figure>
+<h2 id="ゲーム内で価格を調べる">ゲーム内で価格を調べる</h2>
+<ol>
+<li>Mirrorを起動し、<strong>POE1・International・Covens</strong>を選びます。</li>
+<li>ゲーム内で臓器にカーソルを合わせ、<kbd>Ctrl</kbd> + <kbd>E</kbd>を押します。</li>
+<li>ベース、カテゴリ、読み取った固定モッドが表示されます。ベースは初期状態では選択されません。部位と固定モッドで検索し、モッドの現在値が下限になります。</li>
+<li>条件を確認し、<strong>Search</strong>を押します。</li>
+</ol>
+<p>Galvanic Tentacleで雷耐性の下限が<strong>27</strong>の場合、標準の条件ではベースを限定せず、雷耐性27%以上のLeg Visceraを検索します。</p>
+<p>低い数値の臓器も含めたい場合は、下限を27から22に下げて再検索します。アイテムレベルは、必要なときに追加で指定できます。</p>
+<figure class="guide-figure">
+<picture><source type="image/avif" srcset="/shots/guides/poe1-viscera/en/price-galvanic.avif"><img src="/shots/guides/poe1-viscera/en/price-galvanic.webp" width="460" height="622" loading="lazy" decoding="async" alt="Galvanic Tentacleの価格チェック画面。Leg Visceraと雷耐性27%、下限27が表示されている"></picture>
+<figcaption>画像のベース選択状態は旧仕様です。現在の標準検索は部位と固定モッドのみを使います。total Elemental Resistanceは集計条件で、別の固定モッドではありません。</figcaption>
+</figure>
+<h2 id="現在の条件をmirror-marketに渡す">現在の条件をMirror Marketに渡す</h2>
+<p>価格チェック画面の <strong>Mirror</strong> を押すと、現在の部位と選択したモッド条件を<a href="https://trade.kalandraeye.com/">Mirror Market</a>に引き継げます。そこで数値や予算を調整できます。</p>
+<p>検索中はMirrorのクライアントを起動しておいてください。</p>
+<h2 id="マーケットで手動検索する">マーケットで手動検索する</h2>
+<p>ここでは、<strong>雷耐性27%以上、予算30カオスのGalvanic Tentacle</strong>を探します。</p>
+<h3 id="1-ゲーム-リーグ-部位を選ぶ">1. ゲーム・リーグ・部位を選ぶ</h3>
+<p>画面上部で <strong>POE1 → International → Covens</strong> を選びます。</p>
+<p>カテゴリの <strong>League items → Any Viscera</strong> を開き、<strong>Leg Viscera</strong>を選びます。ほかの部位を探す場合はHead、Arm、Bodyを選んでください。</p>
+<h3 id="2-必要な場合だけベースを指定する">2. 必要な場合だけベースを指定する</h3>
+<p>標準の検索条件では <strong>Any Base</strong> のままで構いません。ベースを限定する場合は、左側の <strong>Base</strong> を開き、<strong>Galvanic Tentacle</strong>を検索して選びます。下の画像は、この任意の操作例です。</p>
+<figure class="guide-figure">
+<picture><source type="image/avif" srcset="/shots/guides/poe1-viscera/en/market-base.avif"><img src="/shots/guides/poe1-viscera/en/market-base.webp" width="1400" height="535" loading="lazy" decoding="async" alt="League items、Any Viscera、Leg Visceraを選択し、ベース候補からGalvanic Tentacleを探している画面"></picture>
+<figcaption>ベースの候補は選択した部位に絞られます。英語UIではGalvanic Tentacleと入力します。</figcaption>
+</figure>
+<h3 id="3-固定モッドと下限を追加する">3. 固定モッドと下限を追加する</h3>
+<ol>
+<li><strong>All official stats</strong>を開きます。見当たらない場合は、モッドグループの <strong>…（More kinds of modifier）</strong> を展開します。</li>
+<li>選択画面の右側にあるソースを <strong>Implicit</strong> にします。</li>
+<li>Lightning Resistanceで検索し、<strong>+#% to Lightning Resistance</strong>を選びます。</li>
+<li>追加された条件の <strong>min</strong> に <strong>27</strong> を入力します。</li>
+</ol>
+<p>ベースを選ぶだけでは、モッドの数値条件は追加されません。この欄で指定します。最大耐性のティアを探す場合は、<strong>+#% to maximum Lightning Resistance</strong>を選び、対応する下限を入力します。</p>
+<figure class="guide-figure">
+<picture><source type="image/avif" srcset="/shots/guides/poe1-viscera/en/market-implicit.avif"><img src="/shots/guides/poe1-viscera/en/market-implicit.webp" width="760" height="270" loading="lazy" decoding="async" alt="ソースをImplicitにしたモッド選択画面。Lightning Resistanceとmaximum Lightning Resistanceが別項目になっている"></picture>
+<figcaption>アイテムの実際の効果に合う項目を選びます。雷耐性と雷耐性の最大値は別の条件です。</figcaption>
+</figure>
+<h3 id="4-予算を設定して検索する">4. 予算を設定して検索する</h3>
+<p>価格の上限を <strong>30</strong>、通貨を <strong>Chaos Orb Equivalent</strong> に設定し、<strong>Search</strong>を押します。</p>
+<p>ベースも指定した場合の条件は、<strong>Leg Viscera + Galvanic Tentacle + 雷耐性27%以上 + 30カオス相当以下</strong>です。</p>
+<figure class="guide-figure">
+<picture><source type="image/avif" srcset="/shots/guides/poe1-viscera/en/market-query.avif"><img src="/shots/guides/poe1-viscera/en/market-query.webp" width="1400" height="535" loading="lazy" decoding="async" alt="検索条件の設定例。Galvanic Tentacle、雷耐性の下限27、価格の上限30カオス相当を指定している"></picture>
+<figcaption>ベース、固定モッドの下限、予算を指定した検索フォームです。</figcaption>
+</figure>
+<hr>
+<p><strong>関連ガイド：</strong> <a href="/ja/guide/international-starter.html">Path of Exileの始め方と便利なツール</a> · <a href="/en/guide/price-check.html">価格チェックの使い方（英語）</a></p>
+
+<p class="guide-image-note"><a href="/ja/guide/poe1-viscera-price-check.md" type="text/markdown">Markdown</a></p>
+</div></main>
+
+  <footer lang="en">
+    <div class="wrap">
+      <div class="foot-inner">
+        <a class="brand" href="/en/">
+          <img src="/assets/logo.png" alt="Mirror" style="width:26px;height:26px;border-radius:7px" />
+          <span><span class="cn">Mirror · 魔镜</span></span>
+        </a>
+        <span>© <span id="year">2026</span> Mirror</span>
+      </div>
+      <div class="foot-social">
+        <a class="social-btn discord" href="https://discord.gg/RTqazvQKKE" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.3.5c1.8.4 2.6 1 3.5 1.7a13.3 13.3 0 0 0-4.6-1.1 13.6 13.6 0 0 0-4.6.4c-.5.1-1.2.3-2 .7-.4.2-.7.3-.7.3s.8-.6 2.7-1.1L9 3a19.8 19.8 0 0 0-4.9 1.4C2 8.9 1.3 13.3 1.6 17.6A19.9 19.9 0 0 0 7.7 21l.9-1.3c-1-.3-1.9-.7-2.7-1.2l.6-.4a14.2 14.2 0 0 0 12.2 0l.6.4c-.8.5-1.7.9-2.7 1.2l.9 1.3a19.9 19.9 0 0 0 6-3.4c.5-5-.7-9.3-3.8-13.2zM8.9 15c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6.2 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg>
+          <span>Join Discord</span>
+        </a>
+        <a class="social-btn qq" id="qq-btn" href="#" onclick="copyQQ(event)" title="1057145969">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.395 15.035a39.55 39.55 0 00-.803-2.264l-1.079-2.695c.001-.032.014-.562.014-.836C19.526 4.632 17.351 0 12 0S4.474 4.632 4.474 9.241c0 .274.013.804.014.836l-1.08 2.695a38.97 38.97 0 00-.802 2.264c-1.021 3.283-.69 4.643-.438 4.673.54.065 2.103-2.472 2.103-2.472 0 1.469.756 3.387 2.394 4.771-.612.188-1.363.479-1.845.835-.434.32-.379.646-.301.778.343.578 5.883.369 7.482.189 1.6.18 7.14.389 7.483-.189.078-.132.132-.458-.301-.778-.483-.356-1.233-.646-1.846-.836 1.637-1.384 2.393-3.302 2.393-4.771 0 0 1.563 2.537 2.103 2.472.251-.03.581-1.39-.438-4.673z"/></svg>
+          <span class="qq-label">QQ Group 1057145969</span>
+          <span class="qq-copied">Copied ✓</span>
+        </a>
+      </div>
+      <p class="foot-contact">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        <span>Questions or feedback? Reach out:</span>
+        <a href="mailto:kalandraeye@gmail.com">kalandraeye@gmail.com</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="/assets/shell.js?v=d56964bb7d" defer></script>
+
+</body>
+</html>

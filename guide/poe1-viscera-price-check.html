@@ -1,0 +1,245 @@
+<!doctype html>
+<!--
+  ⚠️ 这个文件是 `node build.mjs` 生成的，**手改会在下一次构建时被覆盖**。
+  要改内容：src/pages/guide/poe1-viscera-price-check.zh.md
+  要改外壳（导航 / 页脚 / head）：src/shell.html + src/site.mjs
+-->
+<html lang="zh-Hans" data-lang="zh">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>POE1 S30 Covens 脏器怎么查价 — 类型、基底与魔镜市集搜索</title>
+  <meta name="description" content="POE1 3.30 Covens 脏器查价图文教程：默认只按类型和基底词缀搜索，不勾选基底；介绍固定词缀档位、魔镜 Ctrl+E 查价，以及市集数值和预算筛选。" />
+  <meta name="keywords" content="POE1脏器查价,S30脏器,Covens,Viscera,脏器基底,脏器固定词缀,電極觸手,人造附肢,士兵之首,魔镜查价,魔镜市集" />
+  <meta name="author" content="Mirror" />
+  <link rel="canonical" href="https://mirror.kalandraeye.com/guide/poe1-viscera-price-check.html" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://mirror.kalandraeye.com/guide/poe1-viscera-price-check.html" />
+  <link rel="alternate" hreflang="en" href="https://mirror.kalandraeye.com/en/guide/poe1-viscera-price-check.html" />
+  <link rel="alternate" hreflang="ja" href="https://mirror.kalandraeye.com/ja/guide/poe1-viscera-price-check.html" />
+  <link rel="alternate" hreflang="x-default" href="https://mirror.kalandraeye.com/guide/poe1-viscera-price-check.html" />
+  <meta name="google-site-verification" content="J3ZrsHxG8KMHLWaDZw06ETZHPgLdtRCabmwIUjJ0CH0" />
+  <meta name="baidu-site-verification" content="codeva-k6TiGLoYPF" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" href="/favicon.png" sizes="512x512" />
+  <link rel="apple-touch-icon" href="/favicon.png" />
+  <meta name="theme-color" content="#08090d" />
+  <link rel="stylesheet" href="/assets/site.css?v=57f1483895" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="魔镜 · Mirror" />
+  <meta property="og:url" content="https://mirror.kalandraeye.com/guide/poe1-viscera-price-check.html" />
+  <meta property="og:title" content="POE1 S30 Covens 脏器怎么查价 — 类型、基底与魔镜市集搜索" />
+  <meta property="og:description" content="POE1 3.30 Covens 脏器查价图文教程：默认只按类型和基底词缀搜索，不勾选基底；介绍固定词缀档位、魔镜 Ctrl+E 查价，以及市集数值和预算筛选。" />
+  <meta property="og:image" content="https://mirror.kalandraeye.com/shots/guides/poe1-viscera/market-query.webp" />
+  <meta property="og:locale" content="zh_CN" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="POE1 S30 Covens 脏器怎么查价 — 类型、基底与魔镜市集搜索" />
+  <meta name="twitter:description" content="POE1 3.30 Covens 脏器查价图文教程：默认只按类型和基底词缀搜索，不勾选基底；介绍固定词缀档位、魔镜 Ctrl+E 查价，以及市集数值和预算筛选。" />
+  <meta name="twitter:image" content="https://mirror.kalandraeye.com/shots/guides/poe1-viscera/market-query.webp" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "POE1 S30 Covens 脏器查价与市集搜索",
+  "description": "魔镜默认按脏器类型和基底词缀查价，不勾选基底；市集可继续调整数值和预算，并按需限定基底。",
+  "inLanguage": "zh-CN",
+  "url": "https://mirror.kalandraeye.com/guide/poe1-viscera-price-check.html",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://mirror.kalandraeye.com/guide/poe1-viscera-price-check.html" },
+  "encoding": { "@type": "MediaObject", "encodingFormat": "text/markdown", "contentUrl": "https://mirror.kalandraeye.com/guide/poe1-viscera-price-check.md" },
+  "datePublished": "2026-11-16",
+  "dateModified": "2026-11-18",
+  "keywords": ["POE1", "3.30", "S30", "Covens", "Viscera", "脏器查价", "魔镜市集"],
+  "about": { "@type": "VideoGame", "name": "Path of Exile", "url": "https://www.pathofexile.com/" },
+  "citation": "https://poedb.tw/cn/Viscera",
+  "image": ["https://mirror.kalandraeye.com/shots/guides/poe1-viscera/market-query.webp", "https://mirror.kalandraeye.com/shots/guides/poe1-viscera/en/price-galvanic.webp"],
+  "author": { "@type": "Organization", "name": "Mirror", "url": "https://mirror.kalandraeye.com/" },
+  "publisher": { "@type": "Organization", "name": "Mirror", "url": "https://mirror.kalandraeye.com/", "logo": { "@type": "ImageObject", "url": "https://mirror.kalandraeye.com/assets/logo.png" } },
+  "isPartOf": { "@type": "WebSite", "name": "魔镜 · Mirror", "url": "https://mirror.kalandraeye.com/" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "魔镜", "item": "https://mirror.kalandraeye.com/" },
+    { "@type": "ListItem", "position": 2, "name": "使用指南", "item": "https://mirror.kalandraeye.com/guide/" },
+    { "@type": "ListItem", "position": 3, "name": "Covens 脏器查价", "item": "https://mirror.kalandraeye.com/guide/poe1-viscera-price-check.html" }
+  ]
+}
+</script>
+  <link rel="alternate" type="text/markdown" href="https://mirror.kalandraeye.com/guide/poe1-viscera-price-check.md" title="Markdown" />
+  <!-- Google Analytics 4 -->
+  <script>
+    window.GA_ID = "G-CYBLTV2J69";
+    if (window.GA_ID && window.GA_ID.indexOf("G-") === 0) {
+      var gaScript = document.createElement("script");
+      gaScript.async = true;
+      gaScript.src = "https://www.googletagmanager.com/gtag/js?id=" + window.GA_ID;
+      document.head.appendChild(gaScript);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag("js", new Date());
+      gtag("config", window.GA_ID);
+    }
+  </script>
+</head>
+<body>
+  <div class="bg-fx">
+    <div class="aurora a1"></div><div class="aurora a2"></div>
+    <div class="grid-lines"></div>
+    <div class="embers" id="embers"></div>
+  </div>
+
+  <nav class="nav" id="nav" lang="zh-Hans">
+    <div class="wrap nav-inner">
+      <a class="brand" href="/">
+        <img src="/assets/logo.png" alt="魔镜" />
+        <span><span class="cn">魔镜</span>
+          <span class="en">Mirror for POE1 &amp; POE2</span></span>
+      </a>
+      <div class="nav-links">
+        <a class="link" href="/client.html"><span>客户端</span></a>
+        <a class="link" href="/web.html"><span>网站</span></a>
+        <a class="link" href="/guide/"><span>使用指南</span></a>
+        <a class="btn btn-gold" href="/download.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg><span>下载</span></a>
+        <a class="link" href="/about.html"><span>关于</span></a>
+        <div class="lang-switch">
+          <a href="/guide/poe1-viscera-price-check.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="true" class="on">简体</a>
+          <a href="/en/guide/poe1-viscera-price-check.html" hreflang="en" lang="en">EN</a>
+          <a href="/ja/guide/poe1-viscera-price-check.html" hreflang="ja" lang="ja">日本語</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+<main class="prose-page"><div class="wrap">
+<p class="guide-breadcrumb"><a href="/">魔镜</a> / <a href="/guide/">使用指南</a></p>
+<h1 id="poe1-s30-covens-脏器查价与市集搜索">POE1 S30 Covens 脏器查价与市集搜索</h1>
+<p>S30 Covens 新增了脏器（Viscera）。用魔镜可以在游戏里直接查价，也可以在市集按部位、基底和词缀数值搜索。</p>
+<h2 id="先看类型-基底和固定词缀">先看类型、基底和固定词缀</h2>
+<ul>
+<li><strong>类型</strong>：头部、上肢、躯干、下肢四种。市集里的对应按钮是「头部脏器」「手部脏器」「身体脏器」「腿部脏器」。</li>
+<li><strong>基底</strong>：物品的名字，例如「士兵之首」「人造附肢」「電極觸手」。</li>
+<li><strong>固定词缀（Implicit）</strong>：基底对应的效果。基底决定效果组，具体还要看档位与数值。</li>
+</ul>
+<p>几个基底与固定词缀的例子：</p>
+<table>
+<thead>
+<tr>
+<th>基底</th>
+<th>类型</th>
+<th>固定词缀示例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>士兵之首</td>
+<td>头部</td>
+<td>增加 23% 护甲</td>
+</tr>
+<tr>
+<td>人造附肢</td>
+<td>上肢</td>
+<td>增加攻击技能 17% 范围效果</td>
+</tr>
+<tr>
+<td>電極觸手</td>
+<td>下肢</td>
+<td>+27% 闪电抗性</td>
+</tr>
+</tbody>
+</table>
+<p><strong>同一基底可能有不同档位的固定效果。</strong> 例如「電極觸手」的低档、中档分别提供 14–18%、22–28% 闪电抗性，高档则是 +2–3% 闪电抗性上限。基底与固定词缀已经绑定，默认按类型和当前固定词缀查价，不额外限定基底。</p>
+<p>各基底的档位和范围可以在 <a href="https://poedb.tw/cn/Viscera">PoEDB 脏器列表</a>查看。</p>
+<figure class="guide-figure">
+<picture><source type="image/avif" srcset="/shots/guides/poe1-viscera/en/price-appendage.avif"><img src="/shots/guides/poe1-viscera/en/price-appendage.webp" width="460" height="571" decoding="async" alt="人造附肢查价浮层：Arm Viscera 上肢类型，固定词缀为增加攻击技能 17% 范围效果"></picture>
+<figcaption>英文浮层示例：顶部是基底 Artificial Appendage，下方 Arm Viscera 是类型，蓝色一行是当前固定词缀。</figcaption>
+</figure>
+<h2 id="在游戏里用魔镜查价">在游戏里用魔镜查价</h2>
+<ol>
+<li>启动魔镜，选好 <strong>POE1、国际服和 Covens</strong>。</li>
+<li>在游戏里把鼠标放到脏器上，按 <kbd>Ctrl</kbd> + <kbd>E</kbd>。</li>
+<li>浮层会显示基底、类型和识别到的固定词缀。默认不勾选基底，只按类型和基底词缀搜索，并把词缀当前数值作为下限。</li>
+<li>确认条件后，点击「搜索」。</li>
+</ol>
+<p>以「電極觸手」为例：默认选择下肢脏器类型，闪电抗性的下限是 <strong>27</strong>，搜索下肢脏器中闪电抗性至少 27% 的物品，无需再勾选基底。</p>
+<p>想纳入数值较低的同类脏器，可以把下限从 27 改成 22，再搜索。物品等级可以按需要另外设置，不必每次都限定。</p>
+<figure class="guide-figure">
+<picture><source type="image/avif" srcset="/shots/guides/poe1-viscera/en/price-galvanic.avif"><img src="/shots/guides/poe1-viscera/en/price-galvanic.webp" width="460" height="622" loading="lazy" decoding="async" alt="電極觸手英文查价浮层，Leg Viscera 类型，闪电抗性 27%，下限设置为 27"></picture>
+<figcaption>图中基底勾选状态为旧版；当前默认只按类型和基底词缀搜索。下方的 total Elemental Resistance 是综合条件，不是额外一条固定词缀。</figcaption>
+</figure>
+<h2 id="把查价条件带到魔镜市集">把查价条件带到魔镜市集</h2>
+<p>点击浮层上的 <strong>「魔镜市集」</strong> 按钮，英文界面对应 <strong>Mirror</strong>，就能把当前类型和已勾选的词缀条件带到<a href="https://trade.kalandraeye.com/">市集</a>，继续调整数值和预算。</p>
+<p>搜索时需要保持魔镜客户端运行。</p>
+<h2 id="在市集手动搜索脏器">在市集手动搜索脏器</h2>
+<p>下面以「闪电抗性至少 27%、预算 30 混沌」的「電極觸手」为例。</p>
+<h3 id="1-选游戏-赛季和类型">1. 选游戏、赛季和类型</h3>
+<p>顶部选择 <strong>POE1 → 国际服 → Covens</strong>。</p>
+<p>在分类栏点击 <strong>联盟物品 → 任何脏器</strong>，再点击 <strong>腿部脏器</strong>。如果搜其他部位，就切到对应的头部、手部或身体按钮。</p>
+<h3 id="2-按需限定基底-可选">2. 按需限定基底（可选）</h3>
+<p>按默认策略搜索时，保持「任意基底」即可。下面演示手动限定基底：打开左侧「基底」选择器，选择 <strong>電極觸手 / Galvanic Tentacle</strong>。可以用中文或英文搜索名字。</p>
+<figure class="guide-figure">
+<picture><source type="image/avif" srcset="/shots/guides/poe1-viscera/market-base.avif"><img src="/shots/guides/poe1-viscera/market-base.webp" width="1400" height="535" loading="lazy" decoding="async" alt="魔镜市集中文脏器分类，已选腿部脏器，在基底选择器中输入 Galvanic 找到電極觸手"></picture>
+<figcaption>选择脏器部位后，基底列表随之缩小。输入 Galvanic，也能找到中文显示的「電極觸手」。</figcaption>
+</figure>
+<h3 id="3-加固定词缀和数值">3. 加固定词缀和数值</h3>
+<ol>
+<li>点击 <strong>全部官方词缀</strong>；没看到时，先展开词缀组里的 <strong>「…」更多词缀种类</strong>。</li>
+<li>在词缀选择器右侧，把来源设为 <strong>基底（Implicit）</strong>。</li>
+<li>搜索「闪电抗性」，选择 <strong>+#% 闪电抗性</strong>。</li>
+<li>在这条条件的 <strong>min</strong> 中填入 <strong>27</strong>。</li>
+</ol>
+<p>选中基底不会自动加入词缀数值条件，需要在这里设置。要找闪电抗性上限档，则选择 <strong>+#% 闪电抗性上限</strong>，并填写对应下限。</p>
+<figure class="guide-figure">
+<picture><source type="image/avif" srcset="/shots/guides/poe1-viscera/market-implicit.avif"><img src="/shots/guides/poe1-viscera/market-implicit.webp" width="760" height="270" loading="lazy" decoding="async" alt="全部官方词缀选择器，来源为基底，列出闪电抗性与闪电抗性上限等不同条件"></picture>
+<figcaption>来源选「基底」，再按物品实际效果选词缀；闪电抗性和闪电抗性上限是两种条件。</figcaption>
+</figure>
+<h3 id="4-设预算并搜索">4. 设预算并搜索</h3>
+<p>价格上限填 <strong>30</strong>，计价选择 <strong>混沌石等价物</strong>，再点击「搜索」。</p>
+<p>手动限定基底后，这组条件就是：<strong>腿部脏器 + 電極觸手基底 + 闪电抗性 ≥ 27% + 价格 ≤ 30 混沌等价</strong>。</p>
+<figure class="guide-figure">
+<picture><source type="image/avif" srcset="/shots/guides/poe1-viscera/market-query.avif"><img src="/shots/guides/poe1-viscera/market-query.webp" width="1400" height="535" loading="lazy" decoding="async" alt="中文市集筛选设置示例：電極觸手、闪电抗性下限 27、混沌等价价格上限 30"></picture>
+<figcaption>市集筛选设置实拍，展示基底、词缀下限和预算的位置。</figcaption>
+</figure>
+<hr>
+<p><strong>相关指南</strong>：<a href="/guide/international-starter.html">国际服入坑与常用工具</a> · <a href="/guide/price-check.html">魔镜查价怎么用</a></p>
+
+<p class="guide-image-note"><a href="/guide/poe1-viscera-price-check.md" type="text/markdown">Markdown</a></p>
+</div></main>
+
+  <footer lang="zh-Hans">
+    <div class="wrap">
+      <div class="foot-inner">
+        <a class="brand" href="/">
+          <img src="/assets/logo.png" alt="魔镜" style="width:26px;height:26px;border-radius:7px" />
+          <span><span class="cn">魔镜 · Mirror</span></span>
+        </a>
+        <span>© <span id="year">2026</span> 魔镜 · <a href="https://beian.miit.gov.cn/" target="_blank" rel="noreferrer" style="color:var(--muted-2)">滇ICP备2025052314号-2</a> · <a href="https://www.beian.gov.cn/portal/registerSystemInfo?recordcode=53010202002415" target="_blank" rel="noreferrer" style="color:var(--muted-2)"><svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" style="vertical-align:-1px;margin-right:3px"><path d="M12 2 4 5v6c0 5 3.4 8.4 8 10 4.6-1.6 8-5 8-10V5l-8-3zm0 2.2 6 2.25V11c0 3.9-2.5 6.7-6 8.05C8.5 17.7 6 14.9 6 11V6.45l6-2.25z"/><path d="M12 7.3 12.85 9l1.95.2-1.45 1.3.42 1.9L12 11.55l-1.77.85.42-1.9L9.2 9.2 11.15 9 12 7.3z"/></svg>滇公网安备53010202002415号</a></span>
+      </div>
+      <div class="foot-social">
+        <a class="social-btn discord" href="https://discord.gg/RTqazvQKKE" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.3.5c1.8.4 2.6 1 3.5 1.7a13.3 13.3 0 0 0-4.6-1.1 13.6 13.6 0 0 0-4.6.4c-.5.1-1.2.3-2 .7-.4.2-.7.3-.7.3s.8-.6 2.7-1.1L9 3a19.8 19.8 0 0 0-4.9 1.4C2 8.9 1.3 13.3 1.6 17.6A19.9 19.9 0 0 0 7.7 21l.9-1.3c-1-.3-1.9-.7-2.7-1.2l.6-.4a14.2 14.2 0 0 0 12.2 0l.6.4c-.8.5-1.7.9-2.7 1.2l.9 1.3a19.9 19.9 0 0 0 6-3.4c.5-5-.7-9.3-3.8-13.2zM8.9 15c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6.2 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg>
+          <span>加入 Discord</span>
+        </a>
+        <a class="social-btn qq" id="qq-btn" href="#" onclick="copyQQ(event)" title="1057145969">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.395 15.035a39.55 39.55 0 00-.803-2.264l-1.079-2.695c.001-.032.014-.562.014-.836C19.526 4.632 17.351 0 12 0S4.474 4.632 4.474 9.241c0 .274.013.804.014.836l-1.08 2.695a38.97 38.97 0 00-.802 2.264c-1.021 3.283-.69 4.643-.438 4.673.54.065 2.103-2.472 2.103-2.472 0 1.469.756 3.387 2.394 4.771-.612.188-1.363.479-1.845.835-.434.32-.379.646-.301.778.343.578 5.883.369 7.482.189 1.6.18 7.14.389 7.483-.189.078-.132.132-.458-.301-.778-.483-.356-1.233-.646-1.846-.836 1.637-1.384 2.393-3.302 2.393-4.771 0 0 1.563 2.537 2.103 2.472.251-.03.581-1.39-.438-4.673z"/></svg>
+          <span class="qq-label">QQ 群 1057145969</span>
+          <span class="qq-copied">已复制群号 ✓</span>
+        </a>
+      </div>
+      <p class="foot-contact">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        <span>有任何问题或建议，欢迎联系：</span>
+        <a href="mailto:kalandraeye@gmail.com">kalandraeye@gmail.com</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="/assets/shell.js?v=d56964bb7d" defer></script>
+
+</body>
+</html>
