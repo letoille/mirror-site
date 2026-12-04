@@ -57,19 +57,26 @@
       .catch(function () {});
   };
 
-  // Optional label only: the native download href remains fixed, even offline.
-  var version = document.getElementById("direct-version");
-  if (version) {
-    fetch("https://pob.kalandraeye.com:8443/client/latest/manifest.json", {
+  // Optional labels only: native links never depend on metadata or JavaScript.
+  var identifier = "(?:0|[1-9]\\d*|[0-9A-Za-z-]*[A-Za-z-][0-9A-Za-z-]*)";
+  var semver = new RegExp("^v?(?:0|[1-9]\\d*)\\.(?:0|[1-9]\\d*)\\.(?:0|[1-9]\\d*)(?:-(" + identifier + "(?:\\." + identifier + ")*))?(?:\\+[0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*)?(?![\\s\\S])");
+  function showVersion(id, base, beta) {
+    var version = document.getElementById(id);
+    if (!version) return;
+    fetch(base + "/latest/manifest.json", {
       credentials: "omit",
       cache: "no-store",
     })
       .then(function (r) { if (!r.ok) throw new Error("manifest unavailable"); return r.json(); })
       .then(function (d) {
-        if (!d || typeof d.version !== "string" || !/^v?(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$/.test(d.version)) return;
+        if (!d || typeof d.version !== "string" || d.version.replace(/^v/, "").length > 60) return;
+        var match = semver.exec(d.version);
+        if (!match || Boolean(match[1]) !== beta) return;
         version.textContent = "v" + d.version.replace(/^v/, "");
         version.hidden = false;
       })
       .catch(function () {});
   }
+  showVersion("direct-version", "https://resources.kalandraeye.com:8443/client", false);
+  showVersion("beta-version", "https://resources.kalandraeye.com:8443/client/beta", true);
 })();

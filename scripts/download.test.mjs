@@ -1,13 +1,17 @@
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { runInNewContext } from "node:vm";
 
 const read = path => readFileSync(new URL("../" + path, import.meta.url), "utf8");
 const script = read("assets/download.js");
-const direct = "https://pob.kalandraeye.com:8443/client/latest/Mirror_setup.zip";
-const manifest = "https://pob.kalandraeye.com:8443/client/latest/manifest.json";
+const direct = "https://resources.kalandraeye.com:8443/client/latest/Mirror_setup.zip";
+const manifest = "https://resources.kalandraeye.com:8443/client/latest/manifest.json";
 const github = "https://github.com/letoille/mirror-site/releases/download/download/Mirror_setup.zip";
+const betaDirect = "https://resources.kalandraeye.com:8443/client/beta/latest/Mirror_setup.zip";
+const betaManifest = "https://resources.kalandraeye.com:8443/client/beta/latest/manifest.json";
+const betaGithub = "https://github.com/letoille/mirror-site/releases/download/download-beta/Mirror_setup.zip";
 const quark = "https://pan.quark.cn/s/88d3ae4da328?pwd=Tx4q";
 const languages = { zh: "", en: "en/", tw: "tw/" };
 const phrases = JSON.parse(read("src/i18n/download.json"));
@@ -33,11 +37,25 @@ for (const [lang, prefix] of Object.entries(languages)) {
       assert.equal((html.match(/id="direct-version"/g) || []).length, 1);
       assert.ok(html.indexOf('id="direct-version"') < html.indexOf('class="dl-methods"'));
       assert.doesNotMatch(methods, /id="direct-version"/);
-      assert.doesNotMatch(html, /dl-apology|Bandwidth costs|暂不提供直接下载|暫不提供直接下載|beta|fastest|高速|最快/i);
+      assert.doesNotMatch(html, /dl-apology|Bandwidth costs|暂不提供直接下载|暫不提供直接下載|fastest|高速|最快/i);
+      const beta = html.match(/<section id="beta"[\s\S]*?<\/section>/)?.[0];
+      assert.ok(beta, 'App beta fallback anchor exists without JavaScript');
+      assert.ok(beta.includes(`id="beta-direct-btn" href="${betaDirect}" onclick="bump('beta-direct')"`));
+      assert.ok(beta.includes(`id="beta-github-btn" href="${betaGithub}" onclick="bump('beta-github')"`));
+      for (const key of ['测试版 Beta', '提前体验新功能，可能不稳定。日常使用请选择上方稳定版。', '下载测试版', '从 GitHub 下载测试版']) assert.ok(beta.includes(phrases[key][lang]));
+      assert.ok(html.indexOf('id="direct-btn"') < html.indexOf('id="beta"'));
+      assert.doesNotMatch(beta, /releases\/download\/download\/|\/client\/latest\/|quark|reveal/);
       assert.match(html, /<script src="\/assets\/download\.js(?:\?v=[a-f0-9]+)?" defer><\/script>/);
     }
   });
 }
+
+test("download pages invalidate the cache when the download script changes", () => {
+  const hash = createHash("sha256").update(script).digest("hex").slice(0, 10);
+  for (const prefix of Object.values(languages)) {
+    assert.ok(read(`${prefix}download.html`).includes(`/assets/download.js?v=${hash}`));
+  }
+});
 
 test("download translations are complete and keep identical markup", () => {
   for (const [key, phrase] of Object.entries(phrases)) {
@@ -66,23 +84,25 @@ function element(attrs = {}) {
   };
 }
 
-function load({ response = { version: "0.6.4" }, failure, counterFailure = false, clipboardFailure = false } = {}) {
+function load({ response = { version: "0.6.4" }, failure, beta = false, betaResponse = { version: "0.6.5-beta.10" }, betaFailure, counterFailure = false, clipboardFailure = false } = {}) {
   const code = element();
   const box = element();
   box.querySelector = selector => selector === "[data-code]" ? code : null;
   const elements = {
     "direct-btn": element({ href: direct }), "direct-version": element(),
     "quark-btn": element(), "code-quark": box, "github-btn": element({ href: github }),
-    "stat-downloads": element()
+    "stat-downloads": element(),
+    ...(beta ? { "beta-version": element(), "beta-direct-btn": element({ href: betaDirect }), "beta-github-btn": element({ href: betaGithub }) } : {})
   };
   const requests = [], events = [], animations = [], copies = [], timers = [];
   const fetch = async (url, options) => {
     requests.push({ url, options });
-    if (url === manifest) {
-      if (failure === "offline") throw new Error("offline");
-      return { ok: failure !== "http", json: async () => {
-        if (failure === "json") throw new SyntaxError("invalid JSON");
-        return response;
+    if (url === manifest || url === betaManifest) {
+      const error = url === betaManifest ? betaFailure : failure;
+      if (error === "offline") throw new Error("offline");
+      return { ok: error !== "http", json: async () => {
+        if (error === "json") throw new SyntaxError("invalid JSON");
+        return url === betaManifest ? betaResponse : response;
       } };
     }
     assert.equal(url, "https://counter.invalid/hit/mirror/downloads");
@@ -108,7 +128,7 @@ function load({ response = { version: "0.6.4" }, failure, counterFailure = false
 
 const settle = () => new Promise(resolve => setImmediate(resolve));
 
-for (const version of ["0.6.4", "v1.2.3"]) {
+for (const version of ["0.6.4", "v1.2.3", "1.2.3+build.5"]) {
   test(`stable manifest ${version} only enhances the label, never trusts its URL`, async () => {
     const ctx = load({ response: { version, url: "https://untrusted.invalid/installer.zip" } });
     await settle();
@@ -122,7 +142,7 @@ for (const version of ["0.6.4", "v1.2.3"]) {
   });
 }
 
-for (const response of [null, {}, { version: 604 }, { version: "0.6.4-beta.1" }, { version: "v1.2.3-rc.1" }, { version: "1.2.3+build" }, { version: "01.2.3" }, { version: "<img src=x>" }]) {
+for (const response of [null, {}, { version: 604 }, { version: "0.6.4-beta.1" }, { version: "v1.2.3-rc.1" }, { version: "1.2.3+" }, { version: "01.2.3" }, { version: "<img src=x>" }]) {
   test(`invalid/prerelease metadata ${JSON.stringify(response)} leaves downloads intact`, async () => {
     const ctx = load({ response });
     await settle();
@@ -157,6 +177,36 @@ for (const failure of ["offline", "http", "json"]) {
     assert.ok(ctx.animations.every(([el, value]) => el === ctx.elements["stat-downloads"] && value === 123));
   });
 }
+
+test("Beta optional label is isolated, anonymous and never replaces native download links", async () => {
+  for (const version of ['0.6.5-beta.10', '1.2.3-rc.1+build.2', '1.2.3-1']) {
+    const ctx = load({ beta: true, betaResponse: { version, url: 'https://untrusted.invalid/file' } });
+    await settle();
+    assert.equal(ctx.elements['beta-version'].textContent, 'v' + version);
+    assert.equal(ctx.elements['beta-version'].hidden, false);
+    assert.equal(ctx.elements['direct-version'].textContent, 'v0.6.4');
+    assert.equal(ctx.elements['beta-direct-btn'].attrs.href, betaDirect);
+    assert.equal(ctx.elements['beta-github-btn'].attrs.href, betaGithub);
+    assert.equal(ctx.requests.length, 2);
+    assert.equal(ctx.requests[1].url, betaManifest);
+    assert.equal(ctx.requests[1].options.credentials, 'omit');
+    assert.equal(ctx.requests[1].options.cache, 'no-store');
+  }
+});
+
+test("Beta metadata failures or wrong-channel versions never send Beta visitors to Stable", async () => {
+  for (const options of [
+    ...['offline', 'http', 'json'].map(betaFailure => ({ betaFailure })),
+    ...[null, {}, { version: '1.2.3' }, { version: '1.2.3+build.5' }, { version: '1.2.3-01' }, { version: '<img src=x>' }].map(betaResponse => ({ betaResponse }))
+  ]) {
+    const ctx = load({ beta: true, ...options });
+    await settle();
+    assert.equal(ctx.elements['beta-version'].hidden, true);
+    assert.equal(ctx.elements['beta-direct-btn'].attrs.href, betaDirect);
+    assert.equal(ctx.elements['beta-github-btn'].attrs.href, betaGithub);
+    assert.equal(ctx.elements['direct-btn'].attrs.href, direct);
+  }
+});
 
 test("counter and clipboard rejection remain non-fatal", async () => {
   const ctx = load({ failure: "offline", counterFailure: true, clipboardFailure: true });

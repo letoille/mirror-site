@@ -64,6 +64,26 @@
     "en": "Download installer",
     "tw": "直接下載安裝包"
   },
+  "测试版 Beta": {
+    "zh": "测试版 Beta",
+    "en": "Beta test release",
+    "tw": "測試版 Beta"
+  },
+  "提前体验新功能，可能不稳定。日常使用请选择上方稳定版。": {
+    "zh": "提前体验新功能，可能不稳定。日常使用请选择上方稳定版。",
+    "en": "Try new features early; this release may be unstable. Choose the stable release above for everyday use.",
+    "tw": "提前體驗新功能，可能不穩定。日常使用請選擇上方穩定版。"
+  },
+  "下载测试版": {
+    "zh": "下载测试版",
+    "en": "Download Beta",
+    "tw": "下載測試版"
+  },
+  "从 GitHub 下载测试版": {
+    "zh": "从 GitHub 下载测试版",
+    "en": "Beta via GitHub",
+    "tw": "從 GitHub 下載測試版"
+  },
   "最新稳定版": {
     "zh": "最新稳定版",
     "en": "Latest stable release",

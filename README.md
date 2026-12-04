@@ -111,7 +111,7 @@ shots/              功能卡配图（见 shots/README.md）
 
 1. 应用仓库发布正式 `v<version>` tag：原 Windows Release 流程构建并打包 `Mirror_setup.zip`；beta／rc 不更新官网包。
 2. 后续 Linux 发布 job 把同一 ZIP 同步到 tx-tk，完整校验后原子更新直连入口，再更新 GitHub `download` Release 备用包。
-3. 官网固定直连是 `https://pob.kalandraeye.com:8443/client/latest/Mirror_setup.zip`，会临时跳转到不可变版本文件；可选版本展示读取同目录 `manifest.json`，离线不影响原生下载链接。下载公开，不需要先登录客户端。
+3. 官网固定直连是 `https://resources.kalandraeye.com:8443/client/latest/Mirror_setup.zip`，会临时跳转到不可变版本文件；可选版本展示读取同目录 `manifest.json`，离线不影响原生下载链接。下载公开，不需要先登录客户端。
 4. 夸克链接／提取码仍在 [`assets/download.js`](assets/download.js) 的 `NETDISK`，网盘是人工维护的备用，不保证与每次正式发布同步。
 5. **每次客户端发版不需要改官网源码。** 只有改页面文案／入口时才按三语流程 `pnpm build`，提交生成的下载页并部署官网。CI 与服务器权限、缓存和保留旧版本约定见应用仓库 `server/DEPLOY.md` 的「官网客户端正式版下载」。
 
