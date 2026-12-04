@@ -36,7 +36,7 @@
 ```bash
 pnpm install     # 只装一个 markdown-it
 pnpm dev         # 改了就重建 + http://127.0.0.1:8765（本地开发用这个）
-pnpm build       # src/pages/** → HTML、sitemap.xml、指南 Markdown 和 llms.txt，并跑自检
+pnpm build       # src/pages/** → HTML、sitemap.xml、指南 Markdown、llms.txt 和 llms-full.txt，并跑自检
 pnpm serve       # 只起服务器，不监听
 pnpm check       # 只跑产物自检
 ```
@@ -104,8 +104,9 @@ shots/              功能卡配图（见 shots/README.md）
 - 指南的 HTML 仍是主页面，正文静态输出，不依赖 JavaScript 加载；标题带稳定的章节锚点。
 - 每篇指南自动导出同路径的 `.md`：例如 `/ja/guide/international-starter.md`。内容直接从文章源码生成，包含规范 HTML 地址与语言，去掉导航和图片容器，并保留截图说明和来源链接。
 - HTML 的 `rel="alternate" type="text/markdown"` 与正文底部的 Markdown 链接指向该版本；入坑指南的 Article 结构化数据也声明 Markdown 编码版本。
-- 根目录 `llms.txt` 自动列出所有已发布指南及语言版本。它是辅助发现入口，不是爬虫权限协议，也不保证模型收录或引用。
-- HTML、`.md`、`llms.txt` 和 sitemap 都是构建产物，需要一起提交。生产 nginx 的 Markdown MIME 与 HTTP canonical 配置见 [DEPLOY.md](DEPLOY.md) 的站点配置示例；本地预览服务器已提供这些响应头。
+- 根目录 `llms.txt` 自动列出所有已发布指南及语言版本；`llms-full.txt` 汇集同一批指南的 Markdown 全文，每篇保留规范 HTML 地址和语言。两者都是辅助阅读与发现入口，不是爬虫权限协议，也不保证模型收录或引用。
+- 剧情与 BD 系列的中英文文章带独立的 Article / BreadcrumbList JSON-LD，标题、说明、语言、截图和 Markdown 地址与正文对应。改正文元数据或配图时同步对应的 `src/jsonld/guide/` 片段；`guide-discovery.test.mjs` 会检查漂移。尚未上线的文章不编造发布日期。
+- HTML、`.md`、`llms.txt`、`llms-full.txt` 和 sitemap 都是构建产物，需要一起提交。生产 nginx 的 Markdown MIME 与 HTTP canonical 配置见 [DEPLOY.md](DEPLOY.md) 的站点配置示例；本地预览服务器已提供这些响应头。
 
 ## 更新安装包
 

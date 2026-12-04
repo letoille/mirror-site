@@ -1,0 +1,307 @@
+<!doctype html>
+<!--
+  ⚠️ 这个文件是 `node build.mjs` 生成的，**手改会在下一次构建时被覆盖**。
+  要改内容：src/pages/guide/campaign-skills.en.md
+  要改外壳（导航 / 页脚 / head）：src/shell.html + src/site.mjs
+-->
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PoB Skill Setups for Leveling — Act Defaults and Switching in Mirror</title>
+  <meta name="description" content="Choose act-by-act skill defaults in Mirror, browse all imported PoB setups in the campaign overlay, duplicate a setup for independent edits and search for gems in game." />
+  <meta name="keywords" content="PoB skill setups,POE2 leveling skills,POE1 leveling skills,act skill defaults,Mirror campaign skills,build skill groups" />
+  <meta name="author" content="Mirror" />
+  <link rel="canonical" href="https://mirror.kalandraeye.com/en/guide/campaign-skills.html" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://mirror.kalandraeye.com/guide/campaign-skills.html" />
+  <link rel="alternate" hreflang="en" href="https://mirror.kalandraeye.com/en/guide/campaign-skills.html" />
+  <link rel="alternate" hreflang="x-default" href="https://mirror.kalandraeye.com/guide/campaign-skills.html" />
+  <meta name="google-site-verification" content="J3ZrsHxG8KMHLWaDZw06ETZHPgLdtRCabmwIUjJ0CH0" />
+  <meta name="baidu-site-verification" content="codeva-k6TiGLoYPF" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" href="/favicon.png" sizes="512x512" />
+  <link rel="apple-touch-icon" href="/favicon.png" />
+  <meta name="theme-color" content="#08090d" />
+  <link rel="stylesheet" href="/assets/site.css?v=57f1483895" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="魔镜 · Mirror" />
+  <meta property="og:url" content="https://mirror.kalandraeye.com/en/guide/campaign-skills.html" />
+  <meta property="og:title" content="PoB Skill Setups for Leveling — Act Defaults and Switching in Mirror" />
+  <meta property="og:description" content="Choose act-by-act skill defaults in Mirror, browse all imported PoB setups in the campaign overlay, duplicate a setup for independent edits and search for gems in game." />
+  <meta property="og:image" content="https://mirror.kalandraeye.com/assets/logo.png" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PoB Skill Setups for Leveling — Act Defaults and Switching in Mirror" />
+  <meta name="twitter:description" content="Choose act-by-act skill defaults in Mirror, browse all imported PoB setups in the campaign overlay, duplicate a setup for independent edits and search for gems in game." />
+  <meta name="twitter:image" content="https://mirror.kalandraeye.com/assets/logo.png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Which PoB Skill Setup Should You Use While Leveling?",
+  "description": "Choose act-by-act skill defaults in Mirror, browse all imported PoB setups in the campaign overlay, duplicate a setup for independent edits and search for gems in game.",
+  "inLanguage": "en",
+  "url": "https://mirror.kalandraeye.com/en/guide/campaign-skills.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://mirror.kalandraeye.com/en/guide/campaign-skills.html"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "text/markdown",
+    "contentUrl": "https://mirror.kalandraeye.com/en/guide/campaign-skills.md"
+  },
+  "keywords": [
+    "PoB skill setups",
+    "POE2 leveling skills",
+    "POE1 leveling skills",
+    "act skill defaults",
+    "Mirror campaign skills",
+    "build skill groups"
+  ],
+  "image": [
+    "https://mirror.kalandraeye.com/shots/guides/campaign/en/poe1-skill-sets.webp",
+    "https://mirror.kalandraeye.com/shots/guides/campaign/en/poe1-overlay-collapsed.webp"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Mirror",
+    "url": "https://mirror.kalandraeye.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Mirror",
+    "url": "https://mirror.kalandraeye.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://mirror.kalandraeye.com/assets/logo.png"
+    }
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Mirror",
+    "url": "https://mirror.kalandraeye.com/en/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Mirror",
+      "item": "https://mirror.kalandraeye.com/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://mirror.kalandraeye.com/en/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Which PoB Skill Setup Should You Use While Leveling?",
+      "item": "https://mirror.kalandraeye.com/en/guide/campaign-skills.html"
+    }
+  ]
+}
+</script>
+  <link rel="alternate" type="text/markdown" href="https://mirror.kalandraeye.com/en/guide/campaign-skills.md" title="Markdown" />
+  <!-- Google Analytics 4 -->
+  <script>
+    window.GA_ID = "G-CYBLTV2J69";
+    if (window.GA_ID && window.GA_ID.indexOf("G-") === 0) {
+      var gaScript = document.createElement("script");
+      gaScript.async = true;
+      gaScript.src = "https://www.googletagmanager.com/gtag/js?id=" + window.GA_ID;
+      document.head.appendChild(gaScript);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag("js", new Date());
+      gtag("config", window.GA_ID);
+    }
+  </script>
+</head>
+<body>
+  <div class="bg-fx">
+    <div class="aurora a1"></div><div class="aurora a2"></div>
+    <div class="grid-lines"></div>
+    <div class="embers" id="embers"></div>
+  </div>
+
+  <nav class="nav" id="nav" lang="en">
+    <div class="wrap nav-inner">
+      <a class="brand" href="/en/">
+        <img src="/assets/logo.png" alt="Mirror" />
+        <span><span class="cn">Mirror</span>
+          <span class="en">Mirror for POE1 &amp; POE2</span></span>
+      </a>
+      <div class="nav-links">
+        <a class="link" href="/en/client.html"><span>Client</span></a>
+        <a class="link" href="/en/web.html"><span>Web</span></a>
+        <a class="link" href="/en/guide/"><span>Guides</span></a>
+        <a class="btn btn-gold" href="/en/download.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg><span>Download</span></a>
+        <a class="link" href="/en/about.html"><span>About</span></a>
+        <div class="lang-switch">
+          <a href="/guide/campaign-skills.html" hreflang="zh-Hans" lang="zh-Hans">简体</a>
+          <a href="/en/guide/campaign-skills.html" hreflang="en" lang="en" aria-current="true" class="on">EN</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+<main class="prose-page"><div class="wrap">
+<h1 id="which-pob-skill-setup-should-you-use-while-leveling">Which PoB Skill Setup Should You Use While Leveling?</h1>
+<p>A PoB may include starting, transition, budget and finished skill setups. Importing it means those setups have been read, but <strong>choosing the one you should use now still depends on your progress and the author's requirements</strong>.</p>
+<p>Mirror lets you choose a default setup for each act and display it in the campaign overlay. You can also browse the other setups beside the game without changing those defaults.</p>
+<p>If you have not imported a build yet, start with the <a href="/en/guide/pob-import.html">PoB import tutorial</a>. These controls work for POE1 and POE2. The screenshots here use a real POE1 import; the games share the management interface, not their gem or act data.</p>
+<h2 id="passive-trees-and-skill-setups-are-separate">Passive trees and skill setups are separate</h2>
+<p>A passive tree describes allocated nodes. A skill setup describes active and support gems. <strong>Having two passive plans does not limit a build to two skill setups.</strong></p>
+<p>Mirror retains all skill setups from an imported PoB. A setup that is not assigned to any act can still be viewed and edited.</p>
+<p>Authors might use names like these:</p>
+<table>
+<thead>
+<tr>
+<th>Example name</th>
+<th>What to check before using it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Early / Starting</td>
+<td>Can you obtain the main gems and meet their requirements yet?</td>
+</tr>
+<tr>
+<td>Campaign</td>
+<td>Does it already assume a particular item or gem?</td>
+</tr>
+<tr>
+<td>Transition</td>
+<td>What must be ready before replacing the old setup?</td>
+</tr>
+<tr>
+<td>Endgame</td>
+<td>Is this an initial mapping setup or an expensive finished build?</td>
+</tr>
+</tbody>
+</table>
+<p>These are naming examples, not rules Mirror uses to infer your progression. Read the author's instructions and check what your character actually has.</p>
+<h2 id="1-check-the-default-for-each-act">1. Check the default for each act</h2>
+<p>Open <strong>Builds</strong>, find your custom build and click its edit icon.</p>
+<p>Choose an act tab and look at <strong>Default skill setup for this chapter</strong>. That choice controls <strong>what the campaign overlay shows by default when you reach this act</strong>.</p>
+<p>For example, an author might supply “Starting,” “Transition” and “Early maps.” Following the guide, you could use:</p>
+<ul>
+<li>Starting for the early acts.</li>
+<li>Transition once you meet the switching conditions.</li>
+<li>Early maps as the endgame default.</li>
+</ul>
+<p>Adjacent acts can share one setup. There is no requirement to choose a different one for every tab.</p>
+<p>If the transition depends on an item rather than an act, do not treat those as equivalent. Keep the earlier setup until you are ready, then update the default.</p>
+<h2 id="2-distinguish-the-act-default-from-the-setup-you-are-editing">2. Distinguish the act default from the setup you are editing</h2>
+<p>For builds with named skill setups, the editor has two separate selectors:</p>
+<ul>
+<li><strong>Default skill setup for this chapter:</strong> what the overlay should show for this act.</li>
+<li><strong>Edit skill setup:</strong> which setup you are inspecting or changing below.</li>
+</ul>
+<p>To look at the finished setup, select it under <strong>Edit skill setup</strong>. Doing so does not silently change the current act's default to the finished setup.</p>
+<figure class="guide-figure">
+<picture><source type="image/avif" srcset="/shots/guides/campaign/en/poe1-skill-sets.avif"><img src="/shots/guides/campaign/en/poe1-skill-sets.webp" width="898" height="713" loading="lazy" decoding="async" alt="English POE1 skill editor showing separate act-default and edit-setup selectors, a setup name and the Duplicate setup and Delete setup buttons"></picture>
+<figcaption>POE1 screenshot: the act default is at the top; the setup being edited is selected below. Duplicate setup belongs to that lower section. The selectors serve different purposes.</figcaption>
+</figure>
+<p>You can edit the setup's name, main skills, supports and group descriptions. Use names that explain a purpose or condition, such as “Campaign clear,” “Boss swap” or “After core item,” rather than “Setup 1” and “Setup 2.”</p>
+<h2 id="3-duplicate-first-if-only-one-act-should-change">3. Duplicate first if only one act should change</h2>
+<p>Suppose Acts 1 and 2 both use the “Starting” setup. Adding a support to it changes what both acts show: they reference <strong>one shared setup</strong>, not two independent copies.</p>
+<p>If only Act 2 should gain that support:</p>
+<ol>
+<li>Select Starting under <strong>Edit skill setup</strong>.</li>
+<li>Click <strong>Duplicate setup</strong>.</li>
+<li>Rename the copy to something like “Act 2 transition.”</li>
+<li>Change the gems in that copy.</li>
+<li>Select Act 2 and assign the copy as its default.</li>
+</ol>
+<p>Act 1 will keep the original setup, while Act 2 uses the modified one.</p>
+<p>Older builds without named skill setups use independent act configurations instead. Not seeing the two selectors above does not by itself mean the build is broken.</p>
+<h2 id="4-write-down-the-actual-switching-conditions">4. Write down the actual switching conditions</h2>
+<p>Each act has a note field. The most useful notes describe something you need to do or check in game:</p>
+<ul>
+<li>Which transition skill to keep using for now.</li>
+<li>Which gem, item or resource requirement must be met before switching.</li>
+<li>Whether a boss needs a support swap.</li>
+<li>Which detail needs checking in the author's original guide.</li>
+</ul>
+<p>“Keep the starting setup until the required gem is available” is actionable. An invented transition level is not. You do not have to fill every act with text.</p>
+<h2 id="5-browse-setups-temporarily-in-the-overlay">5. Browse setups temporarily in the overlay</h2>
+<p>Make the build active and enable the campaign overlay's skill display.</p>
+<p>For builds with named setups, the skill area shows a setup name and navigation arrows:</p>
+<ul>
+<li>Use the arrows to cycle through the available setups.</li>
+<li>Click <strong>Back to chapter</strong> to restore this act's default.</li>
+<li>Browsing changes what you are viewing, not the saved act default.</li>
+</ul>
+<p>The temporary selection survives zone changes within the same act. Changing acts, games or active builds returns to the relevant default.</p>
+<p><strong>Use overlay switching for quick comparisons. To permanently change an act's recommendation, update its default in the main window.</strong></p>
+<figure class="guide-figure">
+<picture><source type="image/avif" srcset="/shots/guides/campaign/en/poe1-overlay-collapsed.avif"><img src="/shots/guides/campaign/en/poe1-overlay-collapsed.webp" width="322" height="308" loading="lazy" decoding="async" alt="POE1 overlay with the skill list collapsed, Act 4 First Lab selected, a 4/19 counter, navigation arrows and Back to chapter"></picture>
+<figcaption>POE1 screenshot: the setup selector remains visible even with the skill list collapsed. Use its arrows to browse, or Back to chapter to restore the default.</figcaption>
+</figure>
+<h2 id="6-use-gem-buttons-to-help-with-searching">6. Use gem buttons to help with searching</h2>
+<p>First open the game's searchable gem or shop interface, then click a gem button in the overlay. Mirror sends the corresponding name in the game's language to the search field.</p>
+<p>This reduces name lookups between a guide and your game, but you still need to check gem level, quality, attributes, support compatibility and availability.</p>
+<p>The button does not buy or equip the gem, and does not guarantee that the current vendor sells it.</p>
+<h2 id="common-questions">Common questions</h2>
+<h3 id="why-does-every-act-use-the-same-setup">Why does every act use the same setup?</h3>
+<p>The source might have only one setup, or several acts might intentionally share it. Check all the options under <strong>Edit skill setup</strong> before deciding whether to change the defaults.</p>
+<h3 id="why-can-i-view-the-finished-setup-but-not-use-it-yet">Why can I view the finished setup but not use it yet?</h3>
+<p>Viewing a setup does not establish that you meet its conditions. Check gem requirements, Spirit or other resources, key items and the author's transition instructions.</p>
+<h3 id="why-did-editing-one-setup-change-other-acts-too">Why did editing one setup change other acts too?</h3>
+<p>Those acts may reference the same setup. Duplicate it first when you want an independent edit, then assign the copy to the intended act.</p>
+<h3 id="what-happens-when-i-delete-a-setup-used-by-an-act">What happens when I delete a setup used by an act?</h3>
+<p>Acts that referenced it fall back to the first remaining setup. Check those defaults after deletion. The interface asks for confirmation before removing a setup.</p>
+<h3 id="why-are-there-no-setup-switching-arrows">Why are there no setup-switching arrows?</h3>
+<p>Check whether the active build has named skill setups. Older builds with independent act configurations do not gain that structure just by opening the overlay.</p>
+<hr>
+<p><strong>Continue reading:</strong> <a href="/en/guide/campaign.html">Campaign overlay setup</a> · <a href="/en/guide/pob-import.html">Import PoB links</a> · <a href="/en/guide/build-planner.html">In-game passive planning</a> · <a href="/en/guide/build-share.html">Make and share a build</a></p>
+
+<p class="guide-image-note"><a href="/en/guide/campaign-skills.md" type="text/markdown">Markdown</a></p>
+</div></main>
+
+  <footer lang="en">
+    <div class="wrap">
+      <div class="foot-inner">
+        <a class="brand" href="/en/">
+          <img src="/assets/logo.png" alt="Mirror" style="width:26px;height:26px;border-radius:7px" />
+          <span><span class="cn">Mirror · 魔镜</span></span>
+        </a>
+        <span>© <span id="year">2026</span> Mirror</span>
+      </div>
+      <div class="foot-social">
+        <a class="social-btn discord" href="https://discord.gg/RTqazvQKKE" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.3.5c1.8.4 2.6 1 3.5 1.7a13.3 13.3 0 0 0-4.6-1.1 13.6 13.6 0 0 0-4.6.4c-.5.1-1.2.3-2 .7-.4.2-.7.3-.7.3s.8-.6 2.7-1.1L9 3a19.8 19.8 0 0 0-4.9 1.4C2 8.9 1.3 13.3 1.6 17.6A19.9 19.9 0 0 0 7.7 21l.9-1.3c-1-.3-1.9-.7-2.7-1.2l.6-.4a14.2 14.2 0 0 0 12.2 0l.6.4c-.8.5-1.7.9-2.7 1.2l.9 1.3a19.9 19.9 0 0 0 6-3.4c.5-5-.7-9.3-3.8-13.2zM8.9 15c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6.2 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg>
+          <span>Join Discord</span>
+        </a>
+        <a class="social-btn qq" id="qq-btn" href="#" onclick="copyQQ(event)" title="1057145969">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.395 15.035a39.55 39.55 0 00-.803-2.264l-1.079-2.695c.001-.032.014-.562.014-.836C19.526 4.632 17.351 0 12 0S4.474 4.632 4.474 9.241c0 .274.013.804.014.836l-1.08 2.695a38.97 38.97 0 00-.802 2.264c-1.021 3.283-.69 4.643-.438 4.673.54.065 2.103-2.472 2.103-2.472 0 1.469.756 3.387 2.394 4.771-.612.188-1.363.479-1.845.835-.434.32-.379.646-.301.778.343.578 5.883.369 7.482.189 1.6.18 7.14.389 7.483-.189.078-.132.132-.458-.301-.778-.483-.356-1.233-.646-1.846-.836 1.637-1.384 2.393-3.302 2.393-4.771 0 0 1.563 2.537 2.103 2.472.251-.03.581-1.39-.438-4.673z"/></svg>
+          <span class="qq-label">QQ Group 1057145969</span>
+          <span class="qq-copied">Copied ✓</span>
+        </a>
+      </div>
+      <p class="foot-contact">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        <span>Questions or feedback? Reach out:</span>
+        <a href="mailto:kalandraeye@gmail.com">kalandraeye@gmail.com</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="/assets/shell.js?v=d56964bb7d" defer></script>
+
+</body>
+</html>

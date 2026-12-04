@@ -1,0 +1,573 @@
+{
+  "source": "User-provided software screenshots",
+  "transformations": "Original dimensions preserved. WebP is lossless; AVIF uses quality 70. Only the specified share-ID regions are covered. No task, skill, passive warning, or other UI state is altered.",
+  "duplicateSources": [
+    {
+      "sourceImage": "19.png",
+      "sameAs": "18.png",
+      "sha256": "24d44bac763f8e2507b98086b8f1f0d9e1e135c5460de3225b4add56a7fbd4f3"
+    }
+  ],
+  "assets": [
+    {
+      "sourceImage": "1.png",
+      "sourceSha256": "bc4433332fe9ed43e8286b514d67b34a362467bfcae30976b0726c8c3b223319",
+      "game": "poe1",
+      "language": "zh",
+      "name": "poe1-overlay-collapsed-no-pin",
+      "width": 322,
+      "height": 268,
+      "redactions": [],
+      "formats": {
+        "webp": {
+          "path": "/shots/guides/campaign/zh/poe1-overlay-collapsed-no-pin.webp",
+          "sha256": "aa9f2e6390f2adde4d2cc6d6dec84609a804173760c94080a90ac13c68115f9f",
+          "bytes": 34828
+        },
+        "avif": {
+          "path": "/shots/guides/campaign/zh/poe1-overlay-collapsed-no-pin.avif",
+          "sha256": "ea83863aa58ceb64394830487afc79d8e3be62d4345729db95887bb78f333f8b",
+          "bytes": 10524
+        }
+      }
+    },
+    {
+      "sourceImage": "2.png",
+      "sourceSha256": "585caa47fa39b30318081445b142d65d79aa7bc36e9b159dbe09007579778bac",
+      "game": "poe1",
+      "language": "en",
+      "name": "poe1-overlay-skills-crop",
+      "width": 320,
+      "height": 692,
+      "redactions": [],
+      "formats": {
+        "webp": {
+          "path": "/shots/guides/campaign/en/poe1-overlay-skills-crop.webp",
+          "sha256": "74c189b3ff34d0502fb1a87b94d7f9918f56c0f4ed311d088e52e578676a8881",
+          "bytes": 130328
+        },
+        "avif": {
+          "path": "/shots/guides/campaign/en/poe1-overlay-skills-crop.avif",
+          "sha256": "8fb0ac52051f8138efeea8f00447517858a984156b8b6f6535dc942e7fe73015",
+          "bytes": 27194
+        }
+      }
+    },
+    {
+      "sourceImage": "3.png",
+      "sourceSha256": "ce3d039b08f7fc1e062674ae69acbfae9720ce49261e3b9ad386e8292b2a97bf",
+      "game": "poe1",
+      "language": "en",
+      "name": "poe1-overlay-collapsed",
+      "width": 322,
+      "height": 308,
+      "redactions": [],
+      "formats": {
+        "webp": {
+          "path": "/shots/guides/campaign/en/poe1-overlay-collapsed.webp",
+          "sha256": "95482393489f0bf65b0ef2cf80eb4eb0bb57d286e54bb3bb30593e6a8ec207cd",
+          "bytes": 56906
+        },
+        "avif": {
+          "path": "/shots/guides/campaign/en/poe1-overlay-collapsed.avif",
+          "sha256": "0de68bd74f88022a5f86f60a1cb596c48be78ff2edb350d315e957202088a2d5",
+          "bytes": 12004
+        }
+      }
+    },
+    {
+      "sourceImage": "4.png",
+      "sourceSha256": "20a94e7f56db31f1482898d26a72c1b7db7af51f7fa010d352f8efae7462d85a",
+      "game": "poe1",
+      "language": "zh",
+      "name": "poe1-overlay-expanded",
+      "width": 322,
+      "height": 644,
+      "redactions": [],
+      "formats": {
+        "webp": {
+          "path": "/shots/guides/campaign/zh/poe1-overlay-expanded.webp",
+          "sha256": "ac0ab33303191262648f5db4733f131aef2bbf9375c7837991e4737c8e5ff3b1",
+          "bytes": 76098
+        },
+        "avif": {
+          "path": "/shots/guides/campaign/zh/poe1-overlay-expanded.avif",
+          "sha256": "f8eea6264177dd79c0673c69dc2665313985f6569a28744eb12c66619c666dbf",
+          "bytes": 25240
+        }
+      }
+    },
+    {
+      "sourceImage": "5.png",
+      "sourceSha256": "e6d6f1e699d328b69974440eb0cd0a817e5e6798cd398e2def7e3a742ca6a5ac",
+      "game": "poe2",
+      "language": "zh",
+      "name": "poe2-overlay-expanded",
+      "width": 322,
+      "height": 523,
+      "redactions": [],
+      "formats": {
+        "webp": {
+          "path": "/shots/guides/campaign/zh/poe2-overlay-expanded.webp",
+          "sha256": "b36f8fac364f0700671ae5788f21f9f6ce0744959ab784135904cbe926bb477d",
+          "bytes": 92686
+        },
+        "avif": {
+          "path": "/shots/guides/campaign/zh/poe2-overlay-expanded.avif",
+          "sha256": "9e8c5fb2d6f4e5555a9ecf03f8a0dfe86955e320fe0ab42954d0ba1fdfc265bb",
+          "bytes": 16007
+        }
+      }
+    },
+    {
+      "sourceImage": "6.png",
+      "sourceSha256": "545d2e8624dc740b03cf8442cb80b7f976fbc83374bac01b304a151cf5152ec8",
+      "game": "poe2",
+      "language": "zh",
+      "name": "poe2-overlay-collapsed",
+      "width": 322,
+      "height": 230,
+      "redactions": [],
+      "formats": {
+        "webp": {
+          "path": "/shots/guides/campaign/zh/poe2-overlay-collapsed.webp",
+          "sha256": "4b51662c2fb0112a44c1de1e786e28d97583da1b8ed54e71d0b7826d932444b8",
+          "bytes": 35638
+        },
+        "avif": {
+          "path": "/shots/guides/campaign/zh/poe2-overlay-collapsed.avif",
+          "sha256": "24d5b51d2cf93d0e75a3fbb522d5e152193bd0e3ed82b16aa995e8bf805a8452",
+          "bytes": 7492
+        }
+      }
+    },
+    {
+      "sourceImage": "7.png",
+      "sourceSha256": "0d817792bf43515feccea8a4f9636771e40fd05f69fa329d17e9070e60816c00",
+      "game": "poe2",
+      "language": "en",
+      "name": "poe2-overlay-collapsed",
+      "width": 322,
+      "height": 251,
+      "redactions": [],
+      "formats": {
+        "webp": {
+          "path": "/shots/guides/campaign/en/poe2-overlay-collapsed.webp",
+          "sha256": "27d2560e6410f9eac426e76909f994a82fd508c0bf226c76143d5147e375d474",
+          "bytes": 14396
+        },
+        "avif": {
+          "path": "/shots/guides/campaign/en/poe2-overlay-collapsed.avif",
+          "sha256": "ad6008793c166a858c2fe34c89a0e6cd08377aa278604f1a94056737c4aabed5",
+          "bytes": 6871
+        }
+      }
+    },
+    {
+      "sourceImage": "8.png",
+      "sourceSha256": "23455b4729c903d2d5dc9d0ad42cdb668492d302388572cd470e85424aac7e02",
+      "game": "poe2",
+      "language": "en",
+      "name": "poe2-overlay-expanded",
+      "width": 322,
+      "height": 544,
+      "redactions": [],
+      "formats": {
+        "webp": {
+          "path": "/shots/guides/campaign/en/poe2-overlay-expanded.webp",
+          "sha256": "33e2b9cd4f35b86e44ac98a9a28b7f0565316473c4736478e91dccdad9a31643",
+          "bytes": 36510
+        },
+        "avif": {
+          "path": "/shots/guides/campaign/en/poe2-overlay-expanded.avif",
+          "sha256": "2a3d79a27ccfc7cc56ab47609d18b97f2a0598c628b5d2361a7bb64ad93b519e",
+          "bytes": 13714
+        }
+      }
+    },
+    {
+      "sourceImage": "9.png",
+      "sourceSha256": "4707bed776ebe882e42633cefadb5aa9b13fe0616dd3bda8c67f6a6c156485ab",
+      "game": "poe2",
+      "language": "zh",
+      "name": "poe2-share-import",
+      "width": 1039,
+      "height": 299,
+      "redactions": [
+        {
+          "left": 255,
+          "top": 86,
+          "width": 230,
+          "height": 19,
+          "purpose": "Hide the share ID in the input; no UI state was changed."
+        }
+      ],
+      "formats": {
+        "webp": {
+          "path": "/shots/guides/campaign/zh/poe2-share-import.webp",
+          "sha256": "85503a3ad90529b47ee4d9e65b6e57319cb107e7eb68e75f33f19c989705c655",
+          "bytes": 22634
+        },
+        "avif": {
+          "path": "/shots/guides/campaign/zh/poe2-share-import.avif",
+          "sha256": "09f0a93541acefcd0f9460fc82ba8537f60eca1c4dc8cc6133d51343f6229866",
+          "bytes": 7007
+        }
+      }
+    },
+    {
+      "sourceImage": "10.png",
+      "sourceSha256": "2d36b57d20d329145a5535b29bf957927c2def99717afc26aae6355f3a4d2c94",
+      "game": "poe2",
+      "language": "zh",
+      "name": "poe2-build-editor",
+      "width": 900,
+      "height": 760,
+      "redactions": [],
+      "formats": {
+        "webp": {
+          "path": "/shots/guides/campaign/zh/poe2-build-editor.webp",
+          "sha256": "531111e5f5a3abdd33858f94521aefcf3ded63f5946ee0db15e6dcfb0e5370b9",
+          "bytes": 64750
+        },
+        "avif": {
+          "path": "/shots/guides/campaign/zh/poe2-build-editor.avif",
+          "sha256": "ac871e15dd14ee11b28bc5a8c931479b07186f45a182d3991fb5d6c016a42d32",
+          "bytes": 25703
+        }
+      }
+    },
+    {
+      "sourceImage": "11.png",
+      "sourceSha256": "7cc2bde311b72546791142b37bd50817ff7dea661937cf776ef053a5ea266a6c",
+      "game": "poe2",
+      "language": "zh",
+      "name": "poe2-passive-editor",
+      "width": 1204,
+      "height": 810,
+      "redactions": [],
+      "formats": {
+        "webp": {
+          "path": "/shots/guides/campaign/zh/poe2-passive-editor.webp",
+          "sha256": "75c19bf2e6fd5f139eebd37c25ca6cd16894f45f657ac57604a58c9e3741ca9d",
+          "bytes": 380654
+        },
+        "avif": {
+          "path": "/shots/guides/campaign/zh/poe2-passive-editor.avif",
+          "sha256": "dbffce175a49ebda7c782f1a16167aa8e9a8bb3d60535ef2b1854c459f967895",
+          "bytes": 90672
+        }
+      }
+    },
+    {
+      "sourceImage": "12.png",
+      "sourceSha256": "7c3892fe6540c53835aee9f2d0d70387bed0be330916ca9daaa6d118b960240c",
+      "game": "poe2",
+      "language": "en",
+      "name": "poe2-share-import",
+      "width": 1054,
+      "height": 227,
+      "redactions": [
+        {
+          "left": 257,
+          "top": 76,
+          "width": 230,
+          "height": 19,
+          "purpose": "Hide the share ID in the input; no UI state was changed."
+        }
+      ],
+      "formats": {
+        "webp": {
+          "path": "/shots/guides/campaign/en/poe2-share-import.webp",
+          "sha256": "7da9ca23fdfbf74e4f4bf062eda4754873bf03c43de6d502ca255c4e6d87279b",
+          "bytes": 17294
+        },
+        "avif": {
+          "path": "/shots/guides/campaign/en/poe2-share-import.avif",
+          "sha256": "198ac4f3bab2a404aa953905c76488d3d0f7455da5fd82f907503c6c18fe8130",
+          "bytes": 5784
+        }
+      }
+    },
+    {
+      "sourceImage": "13.png",
+      "sourceSha256": "59a23b224fc3319b97b736cd52cc96a297846abc6e4b2376cc1c9ad4ba4cca23",
+      "game": "poe2",
+      "language": "en",
+      "name": "poe2-build-editor",
+      "width": 900,
+      "height": 760,
+      "redactions": [],
+      "formats": {
+        "webp": {
+          "path": "/shots/guides/campaign/en/poe2-build-editor.webp",
+          "sha256": "662091462454e11b0d78194eaf60b1afb8268481b8ed2ac7e61921cdca2a7cb8",
+          "bytes": 81792
+        },
+        "avif": {
+          "path": "/shots/guides/campaign/en/poe2-build-editor.avif",
+          "sha256": "5a890aa58d010a03bf4c80502fdca0d448e04ede6763dce43b179d92c6a5c5ad",
+          "bytes": 32444
+        }
+      }
+    },
+    {
+      "sourceImage": "14.png",
+      "sourceSha256": "dc20b634b2d91ad31a3b649a98a9f43c1433034bc40e22609a48345931753c2e",
+      "game": "poe2",
+      "language": "en",
+      "name": "poe2-passive-editor",
+      "width": 1204,
+      "height": 810,
+      "redactions": [],
+      "formats": {
+        "webp": {
+          "path": "/shots/guides/campaign/en/poe2-passive-editor.webp",
+          "sha256": "e0a22091d5dc2b74eca298133e479265d030635e78c08ed18a8887495c1b997e",
+          "bytes": 293736
+        },
+        "avif": {
+          "path": "/shots/guides/campaign/en/poe2-passive-editor.avif",
+          "sha256": "746fe6303fd122b574bef0ae4fe5cf00325e8e723526dd4247ae048464a9332d",
+          "bytes": 70301
+        }
+      }
+    },
+    {
+      "sourceImage": "15.png",
+      "sourceSha256": "a18629e1ee6b2dfbb759095ceecd0bfd745b7a0a21fabb6265b1d027a1ab5dfe",
+      "game": "poe1",
+      "language": "zh",
+      "name": "poe1-pob-import",
+      "width": 1053,
+      "height": 204,
+      "redactions": [
+        {
+          "left": 181,
+          "top": 76,
+          "width": 82,
+          "height": 19,
+          "purpose": "Hide the share ID in the input; no UI state was changed."
+        }
+      ],
+      "formats": {
+        "webp": {
+          "path": "/shots/guides/campaign/zh/poe1-pob-import.webp",
+          "sha256": "1db614786122e6d3f090f94fa5382b61e49d5d3dd18ad3c17ca60c45c09e100d",
+          "bytes": 13684
+        },
+        "avif": {
+          "path": "/shots/guides/campaign/zh/poe1-pob-import.avif",
+          "sha256": "44e291a58df3f98667b918a49086483e89feb1e17247150334e1be20b7b7e705",
+          "bytes": 4476
+        }
+      }
+    },
+    {
+      "sourceImage": "16.png",
+      "sourceSha256": "7552c46e282c2c9d3f8bd37a20fb5c9c138e58643a7913c05128a1c15c3d40dd",
+      "game": "poe1",
+      "language": "zh",
+      "name": "poe1-pob-options",
+      "width": 1037,
+      "height": 510,
+      "redactions": [],
+      "formats": {
+        "webp": {
+          "path": "/shots/guides/campaign/zh/poe1-pob-options.webp",
+          "sha256": "ddeb31294b2a76c50bde76c36ebfa92c82fe05ced3ff4cc726b55b78318b2423",
+          "bytes": 35996
+        },
+        "avif": {
+          "path": "/shots/guides/campaign/zh/poe1-pob-options.avif",
+          "sha256": "13a5b24a0af7ed93d9b1a4db6c211b764aae242239c228489326275f1f8ec7de",
+          "bytes": 12859
+        }
+      }
+    },
+    {
+      "sourceImage": "17.png",
+      "sourceSha256": "afc7c2d6f34a8c722055256d116f4f6817e697d76b00451888b98de14ba580e8",
+      "game": "poe1",
+      "language": "zh",
+      "name": "poe1-skill-sets",
+      "width": 898,
+      "height": 713,
+      "redactions": [],
+      "formats": {
+        "webp": {
+          "path": "/shots/guides/campaign/zh/poe1-skill-sets.webp",
+          "sha256": "c4a42de5ef2e4f19c56e7f1641275c116efd09ac036b4aa7f978ffbad1b1ea89",
+          "bytes": 59896
+        },
+        "avif": {
+          "path": "/shots/guides/campaign/zh/poe1-skill-sets.avif",
+          "sha256": "03ffd57bf34ba165f37e3d6dcdecf21d09cbf10fe03fac1dbcdb2567f950ad46",
+          "bytes": 23530
+        }
+      }
+    },
+    {
+      "sourceImage": "18.png",
+      "sourceSha256": "24d44bac763f8e2507b98086b8f1f0d9e1e135c5460de3225b4add56a7fbd4f3",
+      "game": "poe1",
+      "language": "zh",
+      "name": "poe1-build-editor",
+      "width": 898,
+      "height": 713,
+      "redactions": [],
+      "formats": {
+        "webp": {
+          "path": "/shots/guides/campaign/zh/poe1-build-editor.webp",
+          "sha256": "64d700bcf09794247badfc32665e86b0667710518e02f81ce86e168ff55a8963",
+          "bytes": 43236
+        },
+        "avif": {
+          "path": "/shots/guides/campaign/zh/poe1-build-editor.avif",
+          "sha256": "1e8873ceedbc818663f15a2351222dcf3b9ac7490f17f2ecdcd6b6aaa1ba6893",
+          "bytes": 21048
+        }
+      }
+    },
+    {
+      "sourceImage": "20.png",
+      "sourceSha256": "8de16aeaa45b71f36e92fae46a73f21f95b9522a0f054a7cc705fa217802af15",
+      "game": "poe1",
+      "language": "zh",
+      "name": "poe1-passive-unmatched",
+      "width": 1204,
+      "height": 810,
+      "redactions": [],
+      "formats": {
+        "webp": {
+          "path": "/shots/guides/campaign/zh/poe1-passive-unmatched.webp",
+          "sha256": "66d23a3f14146bfdaa4e5f9a72f440f83da7b491f3bcebd762197dd3db23a843",
+          "bytes": 224978
+        },
+        "avif": {
+          "path": "/shots/guides/campaign/zh/poe1-passive-unmatched.avif",
+          "sha256": "eded7c630ec69ee31bd9acf8e8aad3309b2a91f710363f3dd52a55a721c876b1",
+          "bytes": 53837
+        }
+      }
+    },
+    {
+      "sourceImage": "21.png",
+      "sourceSha256": "8d774c7fdfa8f5a1254f1049ad07024b7ce8b8f11864124892d10c35b3eb71e5",
+      "game": "poe1",
+      "language": "en",
+      "name": "poe1-pob-import",
+      "width": 1047,
+      "height": 205,
+      "redactions": [
+        {
+          "left": 175,
+          "top": 76,
+          "width": 88,
+          "height": 19,
+          "purpose": "Hide the share ID in the input; no UI state was changed."
+        }
+      ],
+      "formats": {
+        "webp": {
+          "path": "/shots/guides/campaign/en/poe1-pob-import.webp",
+          "sha256": "66619bc8e8b23c7f849bc9404a30b65089f16f0851f22ff70043c46f5762bc95",
+          "bytes": 12606
+        },
+        "avif": {
+          "path": "/shots/guides/campaign/en/poe1-pob-import.avif",
+          "sha256": "b8bcb4d8e358b2e445deace6b0823134ca942f36a98d8218b29943b9239bd510",
+          "bytes": 4186
+        }
+      }
+    },
+    {
+      "sourceImage": "22.png",
+      "sourceSha256": "862f320e6a8b7afb7d99b353cfcb8360b3e72a79aac05c074bdb270a5d6a6b59",
+      "game": "poe1",
+      "language": "en",
+      "name": "poe1-pob-options",
+      "width": 1045,
+      "height": 647,
+      "redactions": [],
+      "formats": {
+        "webp": {
+          "path": "/shots/guides/campaign/en/poe1-pob-options.webp",
+          "sha256": "cd8769877d547d0ba73238ba6c2aa8621674bbb4045b04dc603cb53ef3de8b07",
+          "bytes": 47008
+        },
+        "avif": {
+          "path": "/shots/guides/campaign/en/poe1-pob-options.avif",
+          "sha256": "6e0978f1d8a0f557cc108ee0e7475ba1b7c20784f35e67fabbad5174b4989d17",
+          "bytes": 15784
+        }
+      }
+    },
+    {
+      "sourceImage": "23.png",
+      "sourceSha256": "036a82bb8ae5b5d19329e4a38d130909de6fff0c3370aa7b5ba73cb9c52ae24c",
+      "game": "poe1",
+      "language": "en",
+      "name": "poe1-build-editor",
+      "width": 898,
+      "height": 713,
+      "redactions": [],
+      "formats": {
+        "webp": {
+          "path": "/shots/guides/campaign/en/poe1-build-editor.webp",
+          "sha256": "364bfa0742d77d257e859293610eca93eddb6e5a51e558967327d8d7f0cc79e5",
+          "bytes": 42092
+        },
+        "avif": {
+          "path": "/shots/guides/campaign/en/poe1-build-editor.avif",
+          "sha256": "06a37d453ca7933462ee6ded2cd3f21a78c8e5db58a8e613b3f63f734d3b3168",
+          "bytes": 21322
+        }
+      }
+    },
+    {
+      "sourceImage": "24.png",
+      "sourceSha256": "877f366b6e73db425b493fc634a9b1d25dda0839c6679ae4617601855d69fb36",
+      "game": "poe1",
+      "language": "en",
+      "name": "poe1-skill-sets",
+      "width": 898,
+      "height": 713,
+      "redactions": [],
+      "formats": {
+        "webp": {
+          "path": "/shots/guides/campaign/en/poe1-skill-sets.webp",
+          "sha256": "cbbaa30ff5757a2d3d7f1c30f4c42746fd2797e09fdfb2964102d1d6b56228ef",
+          "bytes": 47532
+        },
+        "avif": {
+          "path": "/shots/guides/campaign/en/poe1-skill-sets.avif",
+          "sha256": "35af68ff3b1948d866708960058ebf6bfe03bb0ab582c02fab86b08ec4aa82a1",
+          "bytes": 25765
+        }
+      }
+    },
+    {
+      "sourceImage": "25.png",
+      "sourceSha256": "a7ed7f4fea6a6aec413f5b8797aef4742fa7b87dcb27326770c84be8effc9bc0",
+      "game": "poe1",
+      "language": "en",
+      "name": "poe1-passive-unmatched",
+      "width": 1204,
+      "height": 810,
+      "redactions": [],
+      "formats": {
+        "webp": {
+          "path": "/shots/guides/campaign/en/poe1-passive-unmatched.webp",
+          "sha256": "cae486a559350d8f33102f585b5be8631f1cdcc54be46e025e87514581d14e6a",
+          "bytes": 243916
+        },
+        "avif": {
+          "path": "/shots/guides/campaign/en/poe1-passive-unmatched.avif",
+          "sha256": "68715e8c365efc031222810dfe60c09529ffcb066eb4bb9b1c0f8bf5a1e779f8",
+          "bytes": 57449
+        }
+      }
+    }
+  ]
+}

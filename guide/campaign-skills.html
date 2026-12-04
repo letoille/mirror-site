@@ -1,0 +1,307 @@
+<!doctype html>
+<!--
+  ⚠️ 这个文件是 `node build.mjs` 生成的，**手改会在下一次构建时被覆盖**。
+  要改内容：src/pages/guide/campaign-skills.zh.md
+  要改外壳（导航 / 页脚 / head）：src/shell.html + src/site.mjs
+-->
+<html lang="zh-Hans" data-lang="zh">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PoB里有好几套技能，开荒该用哪套？魔镜章节技能配置教程</title>
+  <meta name="description" content="用魔镜整理PoB开荒、过渡与终局技能：设置各章默认方案，在剧情浮层切换查看，复制方案独立修改，并把宝石名发送到游戏搜索框。" />
+  <meta name="keywords" content="POE2开荒技能,PoB技能方案,BD技能搭配,流放之路2辅助技能,章节技能配置,魔镜技能指引" />
+  <meta name="author" content="Mirror" />
+  <link rel="canonical" href="https://mirror.kalandraeye.com/guide/campaign-skills.html" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://mirror.kalandraeye.com/guide/campaign-skills.html" />
+  <link rel="alternate" hreflang="en" href="https://mirror.kalandraeye.com/en/guide/campaign-skills.html" />
+  <link rel="alternate" hreflang="x-default" href="https://mirror.kalandraeye.com/guide/campaign-skills.html" />
+  <meta name="google-site-verification" content="J3ZrsHxG8KMHLWaDZw06ETZHPgLdtRCabmwIUjJ0CH0" />
+  <meta name="baidu-site-verification" content="codeva-k6TiGLoYPF" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" href="/favicon.png" sizes="512x512" />
+  <link rel="apple-touch-icon" href="/favicon.png" />
+  <meta name="theme-color" content="#08090d" />
+  <link rel="stylesheet" href="/assets/site.css?v=57f1483895" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="魔镜 · Mirror" />
+  <meta property="og:url" content="https://mirror.kalandraeye.com/guide/campaign-skills.html" />
+  <meta property="og:title" content="PoB里有好几套技能，开荒该用哪套？魔镜章节技能配置教程" />
+  <meta property="og:description" content="用魔镜整理PoB开荒、过渡与终局技能：设置各章默认方案，在剧情浮层切换查看，复制方案独立修改，并把宝石名发送到游戏搜索框。" />
+  <meta property="og:image" content="https://mirror.kalandraeye.com/assets/logo.png" />
+  <meta property="og:locale" content="zh_CN" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PoB里有好几套技能，开荒该用哪套？魔镜章节技能配置教程" />
+  <meta name="twitter:description" content="用魔镜整理PoB开荒、过渡与终局技能：设置各章默认方案，在剧情浮层切换查看，复制方案独立修改，并把宝石名发送到游戏搜索框。" />
+  <meta name="twitter:image" content="https://mirror.kalandraeye.com/assets/logo.png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "PoB里有好几套技能，开荒该用哪套？",
+  "description": "用魔镜整理PoB开荒、过渡与终局技能：设置各章默认方案，在剧情浮层切换查看，复制方案独立修改，并把宝石名发送到游戏搜索框。",
+  "inLanguage": "zh-CN",
+  "url": "https://mirror.kalandraeye.com/guide/campaign-skills.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://mirror.kalandraeye.com/guide/campaign-skills.html"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "text/markdown",
+    "contentUrl": "https://mirror.kalandraeye.com/guide/campaign-skills.md"
+  },
+  "keywords": [
+    "POE2开荒技能",
+    "PoB技能方案",
+    "BD技能搭配",
+    "流放之路2辅助技能",
+    "章节技能配置",
+    "魔镜技能指引"
+  ],
+  "image": [
+    "https://mirror.kalandraeye.com/shots/guides/campaign/zh/poe1-skill-sets.webp",
+    "https://mirror.kalandraeye.com/shots/guides/campaign/zh/poe1-overlay-collapsed-no-pin.webp"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Mirror",
+    "url": "https://mirror.kalandraeye.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Mirror",
+    "url": "https://mirror.kalandraeye.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://mirror.kalandraeye.com/assets/logo.png"
+    }
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Mirror",
+    "url": "https://mirror.kalandraeye.com/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "魔镜",
+      "item": "https://mirror.kalandraeye.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "使用指南",
+      "item": "https://mirror.kalandraeye.com/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "PoB里有好几套技能，开荒该用哪套？",
+      "item": "https://mirror.kalandraeye.com/guide/campaign-skills.html"
+    }
+  ]
+}
+</script>
+  <link rel="alternate" type="text/markdown" href="https://mirror.kalandraeye.com/guide/campaign-skills.md" title="Markdown" />
+  <!-- Google Analytics 4 -->
+  <script>
+    window.GA_ID = "G-CYBLTV2J69";
+    if (window.GA_ID && window.GA_ID.indexOf("G-") === 0) {
+      var gaScript = document.createElement("script");
+      gaScript.async = true;
+      gaScript.src = "https://www.googletagmanager.com/gtag/js?id=" + window.GA_ID;
+      document.head.appendChild(gaScript);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag("js", new Date());
+      gtag("config", window.GA_ID);
+    }
+  </script>
+</head>
+<body>
+  <div class="bg-fx">
+    <div class="aurora a1"></div><div class="aurora a2"></div>
+    <div class="grid-lines"></div>
+    <div class="embers" id="embers"></div>
+  </div>
+
+  <nav class="nav" id="nav" lang="zh-Hans">
+    <div class="wrap nav-inner">
+      <a class="brand" href="/">
+        <img src="/assets/logo.png" alt="魔镜" />
+        <span><span class="cn">魔镜</span>
+          <span class="en">Mirror for POE1 &amp; POE2</span></span>
+      </a>
+      <div class="nav-links">
+        <a class="link" href="/client.html"><span>客户端</span></a>
+        <a class="link" href="/web.html"><span>网站</span></a>
+        <a class="link" href="/guide/"><span>使用指南</span></a>
+        <a class="btn btn-gold" href="/download.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg><span>下载</span></a>
+        <a class="link" href="/about.html"><span>关于</span></a>
+        <div class="lang-switch">
+          <a href="/guide/campaign-skills.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="true" class="on">简体</a>
+          <a href="/en/guide/campaign-skills.html" hreflang="en" lang="en">EN</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+<main class="prose-page"><div class="wrap">
+<h1 id="pob里有好几套技能-开荒该用哪套">PoB里有好几套技能，开荒该用哪套？</h1>
+<p>一份 PoB 里可能同时有起步、过渡、低预算和毕业技能。导入成功，只说明这些配置已经读进来；<strong>眼下该照着哪套玩，还需要结合章节和作者写的使用条件。</strong></p>
+<p>魔镜可以为每章设置默认技能方案，再把它显示在剧情浮层里。需要比较其他搭配时，也能在游戏旁临时切换，不必退出游戏翻找。</p>
+<p>如果还没导入构筑，先看<a href="/guide/pob-import.html">PoB 多平台导入教程</a>。本篇操作适用于 POE1 和 POE2，配图采用 POE1 的真实导入配置；两代共用管理方式，章节和宝石仍来自各自的游戏数据。</p>
+<h2 id="先分清-天赋方案-技能方案不是一回事">先分清：天赋方案、技能方案不是一回事</h2>
+<p>天赋方案决定树怎么点，技能方案决定主技能与辅助怎么搭。<strong>有两套天赋，不代表只能保存两套技能。</strong></p>
+<p>导入 PoB 时，魔镜会保留来源中的全部技能方案。即使某套没有关联到任何章节，仍可以查看和编辑。</p>
+<p>作者有时会使用类似这些名字：</p>
+<table>
+<thead>
+<tr>
+<th>方案名示例</th>
+<th>阅读时要确认的事</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Early / 起步</td>
+<td>是否适合当前等级，核心技能是否已经能取得</td>
+</tr>
+<tr>
+<td>Campaign / 剧情</td>
+<td>是否还依赖某颗尚未拿到的宝石或特定装备</td>
+</tr>
+<tr>
+<td>Transition / 过渡</td>
+<td>从旧技能换过去，需要满足哪些条件</td>
+</tr>
+<tr>
+<td>Endgame / 终局</td>
+<td>是刚入图还是高预算毕业，是否适合当前角色</td>
+</tr>
+</tbody>
+</table>
+<p>这些只是常见命名示例，不是魔镜自动判定阶段的规则。判断依据仍是作者的说明和你已经具备的条件。</p>
+<h2 id="第一步-查看每章默认使用什么">第一步：查看每章默认使用什么</h2>
+<p>在客户端进入「开荒BD」，找到自己的构筑，点击编辑图标。</p>
+<p>切换上方章节标签，查看「本章默认技能方案」。它决定：<strong>当剧情浮层跟到这一章时，默认显示哪套技能。</strong></p>
+<p>例如，作者提供了「起步」「过渡」「入图」三套方案，你可以按攻略安排：</p>
+<ul>
+<li>前期章节使用「起步」。</li>
+<li>满足换技能条件后的章节使用「过渡」。</li>
+<li>终局默认使用「入图」。</li>
+</ul>
+<p>这里没有要求每章必须不同。两章都用同一套配置，就直接关联同一个方案。</p>
+<p>如果作者的转型条件是「拿到某件装备后」，而不是「进入第二章」，不要强行把两者当成同一件事。尚未满足条件时，继续使用过渡方案，准备好以后再改默认配置即可。</p>
+<h2 id="第二步-分清默认方案和正在编辑的方案">第二步：分清默认方案和正在编辑的方案</h2>
+<p>对带命名技能方案的 BD，编辑器里有两个不同的选择：</p>
+<ul>
+<li><strong>「本章默认技能方案」</strong>：决定本章的浮层默认显示什么。</li>
+<li><strong>「编辑技能方案」</strong>：决定下方正在查看和修改哪套技能。</li>
+</ul>
+<p>想看看毕业方案里用了什么，只需要在「编辑技能方案」中选择它。这样不会悄悄把当前章节的默认配置也换成毕业方案。</p>
+<figure class="guide-figure">
+<picture><source type="image/avif" srcset="/shots/guides/campaign/zh/poe1-skill-sets.avif"><img src="/shots/guides/campaign/zh/poe1-skill-sets.webp" width="898" height="713" loading="lazy" decoding="async" alt="POE1中文技能编辑界面，上方为本章默认技能方案，下方另有编辑技能方案、方案名称、复制和删除按钮"></picture>
+<figcaption>POE1 实拍：上方选本章默认，下方选正在编辑的方案。「复制方案」也在下方这一块。两处选择解决的是不同问题。</figcaption>
+</figure>
+<p>编辑时可以调整方案名称、主技能、辅助技能和技能组说明。名称尽量写成自己能看懂的用途，比如「剧情清图」「单体替换」「拿到核心装备后」，比「方案 1」「方案 2」更容易在游戏里辨认。</p>
+<h2 id="第三步-只想改某一章-先复制方案">第三步：只想改某一章，先复制方案</h2>
+<p>假设第一、第二章都引用「起步」方案，你在其中加入了一颗辅助，那么两章都会显示这个改动。它们引用的是<strong>同一套方案</strong>，不是两份互不相关的副本。</p>
+<p>如果只想给第二章增加一颗辅助：</p>
+<ol>
+<li>在「编辑技能方案」里选中「起步」。</li>
+<li>点击「复制方案」。</li>
+<li>把副本改名为「第二章过渡」。</li>
+<li>修改副本中的技能搭配。</li>
+<li>切到第二章，将「本章默认技能方案」改为这个副本。</li>
+</ol>
+<p>这样，第一章继续沿用原来的起步配置，第二章才使用新搭配。</p>
+<p>如果你使用的是没有命名技能方案的旧 BD，界面会按章节编辑技能。不要因为没有看到上述两个下拉框，就认为构筑损坏了。</p>
+<h2 id="第四步-写下真正影响换技能的条件">第四步：写下真正影响换技能的条件</h2>
+<p>每章都有说明位置。与其写一大段伤害介绍，更值得记录的是你打开游戏就要做的动作：</p>
+<ul>
+<li>这一阶段继续使用哪颗过渡技能。</li>
+<li>满足什么装备、等级或资源条件后再更换。</li>
+<li>清图和 Boss 时是否需要替换辅助。</li>
+<li>哪个关键说明要回原作者攻略确认。</li>
+</ul>
+<p>例如「拿到所需宝石后再换主技能，之前继续用起步方案」是一条可执行的提醒。不要为了填满章节而写出作者没说过的转型等级。</p>
+<h2 id="第五步-在游戏里临时切换查看">第五步：在游戏里临时切换查看</h2>
+<p>确认该 BD 已设为当前使用，并开启剧情指引的「显示技能组」。</p>
+<p>对于有多套命名方案的 BD，技能区域会显示方案名和左右箭头：</p>
+<ul>
+<li>点击左右箭头，循环查看其他方案。</li>
+<li>点击「回到本章」，恢复这一章配置的默认方案。</li>
+<li>临时切换只改变当前查看内容，不会保存成新的章节默认设置。</li>
+</ul>
+<p>同章换地图时，临时查看的方案会保持；换章节、换游戏或换当前 BD 后，则回到对应的默认方案。</p>
+<p>因此，<strong>浮层切换适合临时比较；长期改变本章推荐配置，要回客户端修改默认关联。</strong></p>
+<figure class="guide-figure">
+<picture><source type="image/avif" srcset="/shots/guides/campaign/zh/poe1-overlay-collapsed-no-pin.avif"><img src="/shots/guides/campaign/zh/poe1-overlay-collapsed-no-pin.webp" width="322" height="268" loading="lazy" decoding="async" alt="POE1中文剧情浮层实拍，技能列表收起，底部显示Mageblood Whispers、18/19、左右箭头与回到本章"></picture>
+<figcaption>POE1 中文实拍：底部的左右箭头切换方案，点击「回到本章」恢复章节默认。这张图中技能列表已收起，方案切换栏仍可见；方案名保留了来源中的英文名称。</figcaption>
+</figure>
+<h2 id="第六步-用宝石按钮帮助搜索">第六步：用宝石按钮帮助搜索</h2>
+<p>先打开游戏中的宝石或商店搜索界面，再点击浮层里的宝石按钮。魔镜会将游戏语言对应的名字发送到游戏搜索框。</p>
+<p>这能减少英文攻略与中文游戏之间对照名字的麻烦，但仍需你确认：宝石等级、品质、属性需求、辅助适配关系和取得方式。</p>
+<p>搜索按钮不会替你买宝石、装备技能或保证当前商店一定出售它。</p>
+<h2 id="常见问题">常见问题</h2>
+<h3 id="所有章节都是同一套技能-是导入错了吗">所有章节都是同一套技能，是导入错了吗？</h3>
+<p>不一定。来源可能只有一套配置，也可能多章本来就使用同一套。先查看「编辑技能方案」里的全部方案，再决定是否需要调整章节默认。</p>
+<h3 id="毕业方案一直能看到-为什么前期用不了">毕业方案一直能看到，为什么前期用不了？</h3>
+<p>能查看不等于已经满足使用条件。检查宝石需求、精魄或其他资源、关键装备，以及作者写的转型条件。魔镜保存的是搭配建议，不会替角色跳过这些门槛。</p>
+<h3 id="改完一套-为什么其他章节也变了">改完一套，为什么其他章节也变了？</h3>
+<p>这些章节可能引用同一套方案。要独立修改，先复制，再把目标章节关联到副本。</p>
+<h3 id="删除技能方案后-原来引用它的章节怎么办">删除技能方案后，原来引用它的章节怎么办？</h3>
+<p>这些章节会改用剩余的第一套方案。删除前确认哪些章节还在使用它，删除后再检查各章默认是否合适。</p>
+<h3 id="游戏里没有方案切换箭头怎么办">游戏里没有方案切换箭头怎么办？</h3>
+<p>先确认这份 BD 是否包含命名技能方案，以及是否已选为当前使用。按章节独立保存技能的旧 BD，不会因为打开浮层就自动变成多方案结构。</p>
+<hr>
+<p><strong>继续阅读：</strong> <a href="/guide/campaign.html">剧情指引入门</a> · <a href="/guide/pob-import.html">PoB 多平台导入</a> · <a href="/guide/build-planner.html">游戏内天赋规划</a> · <a href="/guide/build-share.html">制作与分享自己的 BD</a></p>
+
+<p class="guide-image-note"><a href="/guide/campaign-skills.md" type="text/markdown">Markdown</a></p>
+</div></main>
+
+  <footer lang="zh-Hans">
+    <div class="wrap">
+      <div class="foot-inner">
+        <a class="brand" href="/">
+          <img src="/assets/logo.png" alt="魔镜" style="width:26px;height:26px;border-radius:7px" />
+          <span><span class="cn">魔镜 · Mirror</span></span>
+        </a>
+        <span>© <span id="year">2026</span> 魔镜 · <a href="https://beian.miit.gov.cn/" target="_blank" rel="noreferrer" style="color:var(--muted-2)">滇ICP备2025052314号-2</a> · <a href="https://www.beian.gov.cn/portal/registerSystemInfo?recordcode=53010202002415" target="_blank" rel="noreferrer" style="color:var(--muted-2)"><svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" style="vertical-align:-1px;margin-right:3px"><path d="M12 2 4 5v6c0 5 3.4 8.4 8 10 4.6-1.6 8-5 8-10V5l-8-3zm0 2.2 6 2.25V11c0 3.9-2.5 6.7-6 8.05C8.5 17.7 6 14.9 6 11V6.45l6-2.25z"/><path d="M12 7.3 12.85 9l1.95.2-1.45 1.3.42 1.9L12 11.55l-1.77.85.42-1.9L9.2 9.2 11.15 9 12 7.3z"/></svg>滇公网安备53010202002415号</a></span>
+      </div>
+      <div class="foot-social">
+        <a class="social-btn discord" href="https://discord.gg/RTqazvQKKE" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.3.5c1.8.4 2.6 1 3.5 1.7a13.3 13.3 0 0 0-4.6-1.1 13.6 13.6 0 0 0-4.6.4c-.5.1-1.2.3-2 .7-.4.2-.7.3-.7.3s.8-.6 2.7-1.1L9 3a19.8 19.8 0 0 0-4.9 1.4C2 8.9 1.3 13.3 1.6 17.6A19.9 19.9 0 0 0 7.7 21l.9-1.3c-1-.3-1.9-.7-2.7-1.2l.6-.4a14.2 14.2 0 0 0 12.2 0l.6.4c-.8.5-1.7.9-2.7 1.2l.9 1.3a19.9 19.9 0 0 0 6-3.4c.5-5-.7-9.3-3.8-13.2zM8.9 15c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6.2 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg>
+          <span>加入 Discord</span>
+        </a>
+        <a class="social-btn qq" id="qq-btn" href="#" onclick="copyQQ(event)" title="1057145969">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.395 15.035a39.55 39.55 0 00-.803-2.264l-1.079-2.695c.001-.032.014-.562.014-.836C19.526 4.632 17.351 0 12 0S4.474 4.632 4.474 9.241c0 .274.013.804.014.836l-1.08 2.695a38.97 38.97 0 00-.802 2.264c-1.021 3.283-.69 4.643-.438 4.673.54.065 2.103-2.472 2.103-2.472 0 1.469.756 3.387 2.394 4.771-.612.188-1.363.479-1.845.835-.434.32-.379.646-.301.778.343.578 5.883.369 7.482.189 1.6.18 7.14.389 7.483-.189.078-.132.132-.458-.301-.778-.483-.356-1.233-.646-1.846-.836 1.637-1.384 2.393-3.302 2.393-4.771 0 0 1.563 2.537 2.103 2.472.251-.03.581-1.39-.438-4.673z"/></svg>
+          <span class="qq-label">QQ 群 1057145969</span>
+          <span class="qq-copied">已复制群号 ✓</span>
+        </a>
+      </div>
+      <p class="foot-contact">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        <span>有任何问题或建议，欢迎联系：</span>
+        <a href="mailto:kalandraeye@gmail.com">kalandraeye@gmail.com</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="/assets/shell.js?v=d56964bb7d" defer></script>
+
+</body>
+</html>

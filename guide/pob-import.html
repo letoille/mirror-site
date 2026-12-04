@@ -1,0 +1,315 @@
+<!doctype html>
+<!--
+  ⚠️ 这个文件是 `node build.mjs` 生成的，**手改会在下一次构建时被覆盖**。
+  要改内容：src/pages/guide/pob-import.zh.md
+  要改外壳（导航 / 页脚 / head）：src/shell.html + src/site.mjs
+-->
+<html lang="zh-Hans" data-lang="zh">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PoB链接怎么导入魔镜？pobb.in、pob.codes与编年史BD导入教程</title>
+  <meta name="description" content="把pobb.in、pob.codes、PoEDB、POE2DB、Pastebin的PoB分享链接或PoB代码导入魔镜客户端，选择天赋、章节技能和装备方案，再用于剧情指引与游戏内规划。" />
+  <meta name="keywords" content="PoB导入,PoB短链接,pobb.in怎么用,pob.codes,POE2 BD导入,流放之路2构筑导入,编年史PoB,魔镜BD导入" />
+  <meta name="author" content="Mirror" />
+  <link rel="canonical" href="https://mirror.kalandraeye.com/guide/pob-import.html" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://mirror.kalandraeye.com/guide/pob-import.html" />
+  <link rel="alternate" hreflang="en" href="https://mirror.kalandraeye.com/en/guide/pob-import.html" />
+  <link rel="alternate" hreflang="x-default" href="https://mirror.kalandraeye.com/guide/pob-import.html" />
+  <meta name="google-site-verification" content="J3ZrsHxG8KMHLWaDZw06ETZHPgLdtRCabmwIUjJ0CH0" />
+  <meta name="baidu-site-verification" content="codeva-k6TiGLoYPF" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" href="/favicon.png" sizes="512x512" />
+  <link rel="apple-touch-icon" href="/favicon.png" />
+  <meta name="theme-color" content="#08090d" />
+  <link rel="stylesheet" href="/assets/site.css?v=57f1483895" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="魔镜 · Mirror" />
+  <meta property="og:url" content="https://mirror.kalandraeye.com/guide/pob-import.html" />
+  <meta property="og:title" content="PoB链接怎么导入魔镜？pobb.in、pob.codes与编年史BD导入教程" />
+  <meta property="og:description" content="把pobb.in、pob.codes、PoEDB、POE2DB、Pastebin的PoB分享链接或PoB代码导入魔镜客户端，选择天赋、章节技能和装备方案，再用于剧情指引与游戏内规划。" />
+  <meta property="og:image" content="https://mirror.kalandraeye.com/assets/logo.png" />
+  <meta property="og:locale" content="zh_CN" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PoB链接怎么导入魔镜？pobb.in、pob.codes与编年史BD导入教程" />
+  <meta name="twitter:description" content="把pobb.in、pob.codes、PoEDB、POE2DB、Pastebin的PoB分享链接或PoB代码导入魔镜客户端，选择天赋、章节技能和装备方案，再用于剧情指引与游戏内规划。" />
+  <meta name="twitter:image" content="https://mirror.kalandraeye.com/assets/logo.png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "PoB链接怎么导入魔镜？多平台BD导入教程",
+  "description": "把pobb.in、pob.codes、PoEDB、POE2DB、Pastebin的PoB分享链接或PoB代码导入魔镜客户端，选择天赋、章节技能和装备方案，再用于剧情指引与游戏内规划。",
+  "inLanguage": "zh-CN",
+  "url": "https://mirror.kalandraeye.com/guide/pob-import.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://mirror.kalandraeye.com/guide/pob-import.html"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "text/markdown",
+    "contentUrl": "https://mirror.kalandraeye.com/guide/pob-import.md"
+  },
+  "keywords": [
+    "PoB导入",
+    "PoB短链接",
+    "pobb.in怎么用",
+    "pob.codes",
+    "POE2 BD导入",
+    "流放之路2构筑导入",
+    "编年史PoB",
+    "魔镜BD导入"
+  ],
+  "image": [
+    "https://mirror.kalandraeye.com/shots/guides/campaign/zh/poe1-pob-import.webp",
+    "https://mirror.kalandraeye.com/shots/guides/campaign/zh/poe1-pob-options.webp"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Mirror",
+    "url": "https://mirror.kalandraeye.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Mirror",
+    "url": "https://mirror.kalandraeye.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://mirror.kalandraeye.com/assets/logo.png"
+    }
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Mirror",
+    "url": "https://mirror.kalandraeye.com/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "魔镜",
+      "item": "https://mirror.kalandraeye.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "使用指南",
+      "item": "https://mirror.kalandraeye.com/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "PoB链接怎么导入魔镜？多平台BD导入教程",
+      "item": "https://mirror.kalandraeye.com/guide/pob-import.html"
+    }
+  ]
+}
+</script>
+  <link rel="alternate" type="text/markdown" href="https://mirror.kalandraeye.com/guide/pob-import.md" title="Markdown" />
+  <!-- Google Analytics 4 -->
+  <script>
+    window.GA_ID = "G-CYBLTV2J69";
+    if (window.GA_ID && window.GA_ID.indexOf("G-") === 0) {
+      var gaScript = document.createElement("script");
+      gaScript.async = true;
+      gaScript.src = "https://www.googletagmanager.com/gtag/js?id=" + window.GA_ID;
+      document.head.appendChild(gaScript);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag("js", new Date());
+      gtag("config", window.GA_ID);
+    }
+  </script>
+</head>
+<body>
+  <div class="bg-fx">
+    <div class="aurora a1"></div><div class="aurora a2"></div>
+    <div class="grid-lines"></div>
+    <div class="embers" id="embers"></div>
+  </div>
+
+  <nav class="nav" id="nav" lang="zh-Hans">
+    <div class="wrap nav-inner">
+      <a class="brand" href="/">
+        <img src="/assets/logo.png" alt="魔镜" />
+        <span><span class="cn">魔镜</span>
+          <span class="en">Mirror for POE1 &amp; POE2</span></span>
+      </a>
+      <div class="nav-links">
+        <a class="link" href="/client.html"><span>客户端</span></a>
+        <a class="link" href="/web.html"><span>网站</span></a>
+        <a class="link" href="/guide/"><span>使用指南</span></a>
+        <a class="btn btn-gold" href="/download.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg><span>下载</span></a>
+        <a class="link" href="/about.html"><span>关于</span></a>
+        <div class="lang-switch">
+          <a href="/guide/pob-import.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="true" class="on">简体</a>
+          <a href="/en/guide/pob-import.html" hreflang="en" lang="en">EN</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+<main class="prose-page"><div class="wrap">
+<h1 id="pob链接怎么导入魔镜-多平台bd导入教程">PoB链接怎么导入魔镜？多平台BD导入教程</h1>
+<p>在视频简介、论坛或攻略站找到一份 BD，作者往往会给出一个 PoB 分享链接。你不必照着截图，把每颗宝石和每个天赋重新录入魔镜。</p>
+<p><strong>复制受支持的 PoB 链接，粘贴到客户端的「导入」入口，就可以读取构筑，并选择怎样在剧情中使用它。</strong> 除了短链接，标准 PoB 代码也能使用。</p>
+<p>这篇讲的是把一份构筑导入「开荒BD」，不是读取你账号里的真实角色。两者的用途不同：前者帮助跟着攻略开荒，后者用于角色查看和试装。</p>
+<h2 id="支持哪些平台和输入方式">支持哪些平台和输入方式？</h2>
+<p>当前导入入口支持以下 PoB 分享来源：</p>
+<table>
+<thead>
+<tr>
+<th>来源</th>
+<th>可识别的分享地址形式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="http://pobb.in">pobb.in</a></td>
+<td><code>pobb.in/&lt;分享ID&gt;</code>，以及对应的 <code>/pob/&lt;分享ID&gt;</code> 地址</td>
+</tr>
+<tr>
+<td>pob.codes</td>
+<td><code>pob.codes/b/&lt;分享ID&gt;</code></td>
+</tr>
+<tr>
+<td>PoEDB 编年史</td>
+<td><code>poedb.tw/pob/&lt;分享ID&gt;</code></td>
+</tr>
+<tr>
+<td>POE2DB 编年史</td>
+<td><code>poe2db.tw/pob/&lt;分享ID&gt;</code></td>
+</tr>
+<tr>
+<td>Pastebin</td>
+<td><code>pastebin.com/&lt;分享ID&gt;</code>，以及对应的 raw 地址</td>
+</tr>
+<tr>
+<td>PoB 代码</td>
+<td>作者提供的完整构筑代码</td>
+</tr>
+<tr>
+<td>魔镜本站短链接</td>
+<td><code>trade.kalandraeye.com/bd/&lt;分享ID&gt;</code></td>
+</tr>
+</tbody>
+</table>
+<p>表中写的是地址形式，不是可以直接导入的示例 BD。请复制作者提供的<strong>完整 HTTPS 链接</strong>，包括最后的分享 ID。</p>
+<p>另外要区分三个入口：</p>
+<ul>
+<li><strong>「导入」</strong>：粘贴 PoB 代码、上述受支持的 PoB 分享链接，或魔镜本站 BD 短链接。</li>
+<li><strong>「导入 maxroll BD」</strong>：POE2 的独立攻略页导入入口，接受对应的 maxroll 攻略页链接。</li>
+<li><strong>普通攻略网页地址</strong>：不是 PoB 分享链接，不能因为页面里写了 BD，就直接粘贴到 PoB 导入框。</li>
+</ul>
+<p>如果作者把 PoB 链接放在文章末尾，先进入文章，找到那个分享链接再复制。</p>
+<h2 id="第一步-切换到构筑对应的游戏">第一步：切换到构筑对应的游戏</h2>
+<p>点击魔镜主窗口顶部显示游戏、区服和赛季的选择栏，选对 POE1 或 POE2，再打开左侧「开荒BD」。</p>
+<p>两代游戏的职业、宝石和天赋数据不同，不能互相混用。如果导入时提示游戏不匹配，应先切换游戏，而不是尝试修改链接内容。</p>
+<p>还要看一下作者标注的游戏版本。<strong>能读取一份旧 BD，不代表它仍然适合当前赛季，也不代表旧版天赋一定能输出到当前游戏的规划器。</strong></p>
+<h2 id="第二步-粘贴链接-点击-下一步">第二步：粘贴链接，点击「下一步」</h2>
+<ol>
+<li>在「开荒BD」页面点击「导入」。</li>
+<li>粘贴完整 PoB 分享链接，或完整 PoB 代码。</li>
+<li>点击「下一步」，等待构筑内容读取完成。</li>
+</ol>
+<p>读取后，会出现这份构筑可供选择的内容。不同 BD 包含的信息不同：有的只有一套技能，有的还带多套天赋与装备。</p>
+<figure class="guide-figure">
+<picture><source type="image/avif" srcset="/shots/guides/campaign/zh/poe1-pob-import.avif"><img src="/shots/guides/campaign/zh/poe1-pob-import.webp" width="1053" height="204" loading="lazy" decoding="async" alt="POE1中文客户端的导入框，已粘贴PoEDB的PoB链接，下方有下一步按钮"></picture>
+<figcaption>POE1 实拍：把 PoEDB 的 PoB 分享链接粘贴到「导入」框，点击「下一步」。具体分享 ID 已遮盖，操作时请使用作者提供的完整链接。</figcaption>
+</figure>
+<p><strong>PoB 代码和受支持的外部 PoB 链接导入，本身不要求登录魔镜账号。</strong> 魔镜本站短链接的导入需要登录，二者不要混淆。</p>
+<h2 id="第三步-确认天赋-有多棵时再选择一套">第三步：确认天赋，有多棵时再选择一套</h2>
+<p>预览会显示「最终天赋」。当前导入规则以来源列表中的最后一棵树作为最终天赋；如果来源有多棵树，<strong>还需要从其余选项中选择一套额外天赋，才能完成导入</strong>。</p>
+<ul>
+<li>只有一棵树时，直接使用这一棵。</li>
+<li>恰好两棵树时，额外天赋会自动选好，检查名称即可。</li>
+<li>三棵及以上时，在「额外导入一套天赋」中选择一项；未选择时，「导入 BD」按钮会保持不可用。</li>
+</ul>
+<figure class="guide-figure">
+<picture><source type="image/avif" srcset="/shots/guides/campaign/zh/poe1-pob-options.avif"><img src="/shots/guides/campaign/zh/poe1-pob-options.webp" width="1037" height="510" loading="lazy" decoding="async" alt="POE1 PoB导入预览，包含最终天赋、尚未选择的额外天赋、七档章节技能和装备方案，导入按钮暂不可用"></picture>
+<figcaption>POE1 导入预览：章节配置和装备已显示，但额外天赋仍是「请选择」，因此底部的「导入 BD」还不能点击。POE2 使用相同的选择流程，章节选项按游戏区分。</figcaption>
+</figure>
+<p>不要只看天赋点数，也要看作者给方案起的名字，例如开荒、转型前、特定装备之后等。作者给出的多套方案可能是不同打法，不一定是连续升级阶段。</p>
+<p>导入后，主方案和额外选择的方案作为两套并列天赋使用。<strong>魔镜不会仅凭方案名称，就替你决定到了某个等级必须洗点。</strong></p>
+<p>想把路线显示到游戏天赋树上，后面再按<a href="/guide/build-planner.html">天赋规划器教程</a>操作。</p>
+<h2 id="第四步-为各章选择默认技能">第四步：为各章选择默认技能</h2>
+<p>这是准备拿 BD 开荒时最值得认真看的一步。</p>
+<p>如果来源只有一套技能，所有章节会使用这一套。如果有多套，就在「关联章节技能」中，选择每章默认展示哪套方案：</p>
+<ul>
+<li>早期章节选适合起步的技能方案。</li>
+<li>后续章节按作者说明切到进阶方案。</li>
+<li>终局选择适合入图或后续玩法的配置，不要仅因为名字里有 Endgame 就忽略装备条件。</li>
+</ul>
+<p>多章可以共用一套方案，不需要为了填满表格强行选不同配置。<strong>全部技能方案都会保留，没被设为某章默认的方案，也能在剧情浮层里切换查看。</strong></p>
+<p>如果作者只给了毕业配置，魔镜不会凭空补出一份可靠的开荒攻略。这时应寻找作者的开荒说明，或者在导入后添加自己的过渡配置。具体见<a href="/guide/campaign-skills.html">章节技能配置教程</a>。</p>
+<h2 id="第五步-选择装备方案-完成导入">第五步：选择装备方案，完成导入</h2>
+<p>有些 PoB 会提供多套装备，例如开荒、低预算、毕业或其他用途。出现「装备方案」选项时，选择你实际准备参考的一套。</p>
+<p>不要默认列表最后一套就是角色毕业装备；它也可能是作者为其他用途保存的配置。</p>
+<p>检查完天赋、技能与装备选择后，点击「导入 BD」。构筑会出现在你的列表中。可以给它改一个自己容易辨认的名字，例如「电系开荒－过渡版」，避免以后和不同预算的版本混在一起。</p>
+<p><strong>导入并不等于已经设为当前使用。</strong> 回到列表，点击这个 BD 的名称，确认「当前」栏显示的正是它。</p>
+<h2 id="第六步-在剧情浮层里查看">第六步：在剧情浮层里查看</h2>
+<p>回到游戏，通过魔镜悬浮图标开启「剧情指引」，并在组件设置中打开「显示技能组」。进入对应章节后，即可查看关联的默认技能配置。</p>
+<p>多套方案可以在浮层里临时切换。任务指引的开启与游戏目录识别，见<a href="/guide/campaign.html">剧情指引入门</a>。</p>
+<p>至此，这份链接不再只是收藏夹里的攻略：你已经可以在游戏旁查看技能，并继续把支持的天赋规划写入游戏。</p>
+<h2 id="常见问题">常见问题</h2>
+<h3 id="提示无法导入代码或链接-怎么办">提示无法导入代码或链接，怎么办？</h3>
+<p>先检查是不是表中支持的分享链接，是否完整，以及是否来自对应游戏。不要把聊天中的省略号、中文句号或说明文字一起复制进去。</p>
+<p>如果网页本身也打不开，可能是网络或来源服务不可用。能从作者那里拿到标准 PoB 代码时，也可以改用代码导入。</p>
+<h3 id="同样是短链接-为什么魔镜的需要登录">同样是短链接，为什么魔镜的需要登录？</h3>
+<p>外部 PoB 链接提供的是 PoB 构筑；魔镜本站链接保存的是完整剧情 BD，包括章节说明和配置关系。本站分享与导入使用魔镜账号，链接创建后有效期为 90 天。</p>
+<h3 id="导入按钮不可用-是链接不支持吗">导入按钮不可用，是链接不支持吗？</h3>
+<p>不一定。如果已经进入预览，先检查多棵天赋时是否选好了额外一套，以及出现的装备方案选项是否已选好。如果还没进入预览，再看输入框是否为空、页面是否提示已达到自定义 BD 数量上限。</p>
+<p>新建、复制和导入都占用自定义名额；内置 BD 不占用。达到上限时，可以清理不再需要的自定义配置，或按客户端提示了解更多额度。</p>
+<h3 id="导入后为什么没有自动显示作者的文字攻略">导入后为什么没有自动显示作者的文字攻略？</h3>
+<p>PoB 分享主要承载构筑数据，不等于作者整篇攻略。转型条件、操作手法和预算说明，仍应结合原文阅读。你可以把最重要的几句话整理进章节说明，并保留作者来源。</p>
+<h3 id="能直接分享给使用原版-pob-的朋友吗">能直接分享给使用原版 PoB 的朋友吗？</h3>
+<p>使用「复制 PoB 代码」。魔镜本站短链接是魔镜剧情 BD 的分享格式，不是原版 PoB 可以直接读取的链接。两种分享方式见<a href="/guide/build-share.html">制作与分享 BD</a>。</p>
+<hr>
+<p><strong>继续阅读：</strong> <a href="/guide/campaign.html">开启剧情指引</a> · <a href="/guide/campaign-skills.html">章节技能怎么选</a> · <a href="/guide/build-planner.html">把天赋路线显示到游戏里</a> · <a href="/guide/build-share.html">自定义与分享 BD</a></p>
+
+<p class="guide-image-note"><a href="/guide/pob-import.md" type="text/markdown">Markdown</a></p>
+</div></main>
+
+  <footer lang="zh-Hans">
+    <div class="wrap">
+      <div class="foot-inner">
+        <a class="brand" href="/">
+          <img src="/assets/logo.png" alt="魔镜" style="width:26px;height:26px;border-radius:7px" />
+          <span><span class="cn">魔镜 · Mirror</span></span>
+        </a>
+        <span>© <span id="year">2026</span> 魔镜 · <a href="https://beian.miit.gov.cn/" target="_blank" rel="noreferrer" style="color:var(--muted-2)">滇ICP备2025052314号-2</a> · <a href="https://www.beian.gov.cn/portal/registerSystemInfo?recordcode=53010202002415" target="_blank" rel="noreferrer" style="color:var(--muted-2)"><svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" style="vertical-align:-1px;margin-right:3px"><path d="M12 2 4 5v6c0 5 3.4 8.4 8 10 4.6-1.6 8-5 8-10V5l-8-3zm0 2.2 6 2.25V11c0 3.9-2.5 6.7-6 8.05C8.5 17.7 6 14.9 6 11V6.45l6-2.25z"/><path d="M12 7.3 12.85 9l1.95.2-1.45 1.3.42 1.9L12 11.55l-1.77.85.42-1.9L9.2 9.2 11.15 9 12 7.3z"/></svg>滇公网安备53010202002415号</a></span>
+      </div>
+      <div class="foot-social">
+        <a class="social-btn discord" href="https://discord.gg/RTqazvQKKE" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.3.5c1.8.4 2.6 1 3.5 1.7a13.3 13.3 0 0 0-4.6-1.1 13.6 13.6 0 0 0-4.6.4c-.5.1-1.2.3-2 .7-.4.2-.7.3-.7.3s.8-.6 2.7-1.1L9 3a19.8 19.8 0 0 0-4.9 1.4C2 8.9 1.3 13.3 1.6 17.6A19.9 19.9 0 0 0 7.7 21l.9-1.3c-1-.3-1.9-.7-2.7-1.2l.6-.4a14.2 14.2 0 0 0 12.2 0l.6.4c-.8.5-1.7.9-2.7 1.2l.9 1.3a19.9 19.9 0 0 0 6-3.4c.5-5-.7-9.3-3.8-13.2zM8.9 15c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6.2 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg>
+          <span>加入 Discord</span>
+        </a>
+        <a class="social-btn qq" id="qq-btn" href="#" onclick="copyQQ(event)" title="1057145969">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.395 15.035a39.55 39.55 0 00-.803-2.264l-1.079-2.695c.001-.032.014-.562.014-.836C19.526 4.632 17.351 0 12 0S4.474 4.632 4.474 9.241c0 .274.013.804.014.836l-1.08 2.695a38.97 38.97 0 00-.802 2.264c-1.021 3.283-.69 4.643-.438 4.673.54.065 2.103-2.472 2.103-2.472 0 1.469.756 3.387 2.394 4.771-.612.188-1.363.479-1.845.835-.434.32-.379.646-.301.778.343.578 5.883.369 7.482.189 1.6.18 7.14.389 7.483-.189.078-.132.132-.458-.301-.778-.483-.356-1.233-.646-1.846-.836 1.637-1.384 2.393-3.302 2.393-4.771 0 0 1.563 2.537 2.103 2.472.251-.03.581-1.39-.438-4.673z"/></svg>
+          <span class="qq-label">QQ 群 1057145969</span>
+          <span class="qq-copied">已复制群号 ✓</span>
+        </a>
+      </div>
+      <p class="foot-contact">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        <span>有任何问题或建议，欢迎联系：</span>
+        <a href="mailto:kalandraeye@gmail.com">kalandraeye@gmail.com</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="/assets/shell.js?v=d56964bb7d" defer></script>
+
+</body>
+</html>

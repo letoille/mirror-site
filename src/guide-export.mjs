@@ -55,6 +55,16 @@ export function llmIndex(entries, origin) {
   for (const entry of [...entries].sort((a, b) => a.canonical.localeCompare(b.canonical))) {
     lines.push(`- [${entry.title} (${entry.language})](${entry.markdown}): ${entry.description} HTML: ${entry.canonical}`);
   }
-  lines.push("", "## Discovery", "", `- [Sitemap](${origin}/sitemap.xml)`, "");
+  lines.push("", "## Discovery", "", `- [Complete guide text](${origin}/llms-full.txt): All guide languages in one file, with each article's canonical HTML URL and language.`, `- [Sitemap](${origin}/sitemap.xml)`, "");
   return lines.join("\n");
+}
+
+/** A source-derived full-text reading option, not an indexing or access-control protocol. */
+export function llmFullText(entries) {
+  const documents = [...entries].sort((a, b) => a.canonical.localeCompare(b.canonical)).map(entry => {
+    if (typeof entry.body !== "string" || !entry.body.trim()) throw new Error(`Missing guide text: ${entry.canonical}`);
+    return entry.body.trim();
+  });
+  return "# Mirror Guides\n\n> Complete guide text in all available languages. Each article identifies its canonical HTML URL and language. This file is a reading aid, not a promise of search indexing or AI citation.\n\n" +
+    documents.map(body => `---\n\n${body}`).join("\n\n") + "\n";
 }

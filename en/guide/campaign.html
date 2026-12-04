@@ -1,0 +1,275 @@
+<!doctype html>
+<!--
+  ⚠️ 这个文件是 `node build.mjs` 生成的，**手改会在下一次构建时被覆盖**。
+  要改内容：src/pages/guide/campaign.en.md
+  要改外壳（导航 / 页脚 / head）：src/shell.html + src/site.mjs
+-->
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>POE2 Campaign Guide — Zone Objectives and Leveling Skills with Mirror</title>
+  <meta name="description" content="Set up Mirror's Path of Exile 2 campaign overlay, follow zone objectives and reward reminders, choose a built-in or imported build, and display the right skills for each act." />
+  <meta name="keywords" content="POE2 campaign guide,Path of Exile 2 leveling guide,campaign overlay,leveling skills,Mirror campaign guide,PoB build import" />
+  <meta name="author" content="Mirror" />
+  <link rel="canonical" href="https://mirror.kalandraeye.com/en/guide/campaign.html" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://mirror.kalandraeye.com/guide/campaign.html" />
+  <link rel="alternate" hreflang="en" href="https://mirror.kalandraeye.com/en/guide/campaign.html" />
+  <link rel="alternate" hreflang="x-default" href="https://mirror.kalandraeye.com/guide/campaign.html" />
+  <meta name="google-site-verification" content="J3ZrsHxG8KMHLWaDZw06ETZHPgLdtRCabmwIUjJ0CH0" />
+  <meta name="baidu-site-verification" content="codeva-k6TiGLoYPF" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" href="/favicon.png" sizes="512x512" />
+  <link rel="apple-touch-icon" href="/favicon.png" />
+  <meta name="theme-color" content="#08090d" />
+  <link rel="stylesheet" href="/assets/site.css?v=57f1483895" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="魔镜 · Mirror" />
+  <meta property="og:url" content="https://mirror.kalandraeye.com/en/guide/campaign.html" />
+  <meta property="og:title" content="POE2 Campaign Guide — Zone Objectives and Leveling Skills with Mirror" />
+  <meta property="og:description" content="Set up Mirror's Path of Exile 2 campaign overlay, follow zone objectives and reward reminders, choose a built-in or imported build, and display the right skills for each act." />
+  <meta property="og:image" content="https://mirror.kalandraeye.com/assets/logo.png" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="POE2 Campaign Guide — Zone Objectives and Leveling Skills with Mirror" />
+  <meta name="twitter:description" content="Set up Mirror's Path of Exile 2 campaign overlay, follow zone objectives and reward reminders, choose a built-in or imported build, and display the right skills for each act." />
+  <meta name="twitter:image" content="https://mirror.kalandraeye.com/assets/logo.png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "POE2 Campaign Guide: Zone Objectives and Leveling Skills",
+  "description": "Set up Mirror's Path of Exile 2 campaign overlay, follow zone objectives and reward reminders, choose a built-in or imported build, and display the right skills for each act.",
+  "inLanguage": "en",
+  "url": "https://mirror.kalandraeye.com/en/guide/campaign.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://mirror.kalandraeye.com/en/guide/campaign.html"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "text/markdown",
+    "contentUrl": "https://mirror.kalandraeye.com/en/guide/campaign.md"
+  },
+  "keywords": [
+    "POE2 campaign guide",
+    "Path of Exile 2 leveling guide",
+    "campaign overlay",
+    "leveling skills",
+    "Mirror campaign guide",
+    "PoB build import"
+  ],
+  "image": [
+    "https://mirror.kalandraeye.com/shots/guides/campaign/en/poe2-overlay-expanded.webp",
+    "https://mirror.kalandraeye.com/shots/guides/campaign/en/poe2-overlay-collapsed.webp",
+    "https://mirror.kalandraeye.com/shots/guides/campaign/en/poe1-overlay-collapsed.webp"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Mirror",
+    "url": "https://mirror.kalandraeye.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Mirror",
+    "url": "https://mirror.kalandraeye.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://mirror.kalandraeye.com/assets/logo.png"
+    }
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Mirror",
+    "url": "https://mirror.kalandraeye.com/en/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Mirror",
+      "item": "https://mirror.kalandraeye.com/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://mirror.kalandraeye.com/en/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "POE2 Campaign Guide: Zone Objectives and Leveling Skills",
+      "item": "https://mirror.kalandraeye.com/en/guide/campaign.html"
+    }
+  ]
+}
+</script>
+  <link rel="alternate" type="text/markdown" href="https://mirror.kalandraeye.com/en/guide/campaign.md" title="Markdown" />
+  <!-- Google Analytics 4 -->
+  <script>
+    window.GA_ID = "G-CYBLTV2J69";
+    if (window.GA_ID && window.GA_ID.indexOf("G-") === 0) {
+      var gaScript = document.createElement("script");
+      gaScript.async = true;
+      gaScript.src = "https://www.googletagmanager.com/gtag/js?id=" + window.GA_ID;
+      document.head.appendChild(gaScript);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag("js", new Date());
+      gtag("config", window.GA_ID);
+    }
+  </script>
+</head>
+<body>
+  <div class="bg-fx">
+    <div class="aurora a1"></div><div class="aurora a2"></div>
+    <div class="grid-lines"></div>
+    <div class="embers" id="embers"></div>
+  </div>
+
+  <nav class="nav" id="nav" lang="en">
+    <div class="wrap nav-inner">
+      <a class="brand" href="/en/">
+        <img src="/assets/logo.png" alt="Mirror" />
+        <span><span class="cn">Mirror</span>
+          <span class="en">Mirror for POE1 &amp; POE2</span></span>
+      </a>
+      <div class="nav-links">
+        <a class="link" href="/en/client.html"><span>Client</span></a>
+        <a class="link" href="/en/web.html"><span>Web</span></a>
+        <a class="link" href="/en/guide/"><span>Guides</span></a>
+        <a class="btn btn-gold" href="/en/download.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg><span>Download</span></a>
+        <a class="link" href="/en/about.html"><span>About</span></a>
+        <div class="lang-switch">
+          <a href="/guide/campaign.html" hreflang="zh-Hans" lang="zh-Hans">简体</a>
+          <a href="/en/guide/campaign.html" hreflang="en" lang="en" aria-current="true" class="on">EN</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+<main class="prose-page"><div class="wrap">
+<h1 id="poe2-campaign-guide-zone-objectives-and-leveling-skills">POE2 Campaign Guide: Zone Objectives and Leveling Skills</h1>
+<p>You enter a new zone and wonder where to go next. Your browser guide is already on the next act, while your character is still finishing the previous one. And the build you found has another page of skills to keep track of.</p>
+<p>Mirror's campaign overlay puts two things beside the game: <strong>what to do in the current zone, and which skills your selected build uses in this act.</strong> Objectives follow your location; skill recommendations come from a built-in build or one you import.</p>
+<p>This guide gets the overlay working first. If you already have a PoB share link, continue with the <a href="/en/guide/pob-import.html">PoB import tutorial</a>.</p>
+<blockquote>
+<p>These steps use Path of Exile 2 on Windows. Mirror also has a ten-act POE1 campaign guide, but each game uses its own zones, objectives, gems and builds. Select the correct game before you start.</p>
+</blockquote>
+<h2 id="1-start-mirror-and-select-your-game">1. Start Mirror and select your game</h2>
+<p>Install Mirror from the <a href="/en/download.html">download page</a>. At the top of the main window, open the selector showing the game, realm and league. Choose POE2 and your realm, then enter the game with your character.</p>
+<p>Mirror automatically looks for the selected game's log. Normally, you do not need to locate a log file or copy its contents anywhere.</p>
+<p>If the game is not detected, go to <strong>Settings → Game Directory</strong>, click <strong>Choose</strong>, and select the game's <strong>installation folder</strong>. For an installation at <code>D:\Games\Path of Exile 2</code>, choose that folder, not its <code>logs</code> subfolder.</p>
+<p>This is where the game is installed. The Windows Documents folder used by the <a href="/en/guide/build-planner.html">in-game build planner</a> is a separate location.</p>
+<h2 id="2-turn-on-the-campaign-overlay">2. Turn on the campaign overlay</h2>
+<p>Click the floating Mirror icon beside the game to open its control panel, then enable the campaign guide. Right-clicking the icon opens component management directly.</p>
+<p>Move the overlay somewhere that does not cover your character, skill bar or minimap. Its component settings let you adjust opacity, font size and whether skill groups are shown.</p>
+<p>Aim for something you can read at a glance. The overlay shows information for <strong>your current zone</strong>, rather than trying to fit an entire act on screen.</p>
+<figure class="guide-figure">
+<picture><source type="image/avif" srcset="/shots/guides/campaign/en/poe2-overlay-expanded.avif"><img src="/shots/guides/campaign/en/poe2-overlay-expanded.webp" width="322" height="544" loading="lazy" decoding="async" alt="English POE2 campaign overlay in The Grelwood, showing zone objectives and seven expanded skill groups"></picture>
+<figcaption>POE2 screenshot: zone objectives at the top, the selected build's skills below. This demonstrates the display, not that the character already meets every skill's requirements.</figcaption>
+</figure>
+<p>When you only need the objectives, click the <strong>Skills</strong> heading to collapse the skill list. You do not have to turn off the whole guide.</p>
+<figure class="guide-figure">
+<picture><source type="image/avif" srcset="/shots/guides/campaign/en/poe2-overlay-collapsed.avif"><img src="/shots/guides/campaign/en/poe2-overlay-collapsed.webp" width="322" height="251" loading="lazy" decoding="async" alt="English POE2 overlay in The Grelwood with its skill list collapsed and zone objectives still visible"></picture>
+<figcaption>With skills collapsed, the objectives remain visible in a shorter panel. Expand the list again whenever you want to check your links.</figcaption>
+</figure>
+<h2 id="3-read-the-current-zone-s-objectives">3. Read the current zone's objectives</h2>
+<p>When you enter a supported campaign zone, the overlay shows a short guide: who to talk to, what to kill or collect, and where to head next.</p>
+<p>Read the priority objectives first, then decide whether to complete the optional ones:</p>
+<ul>
+<li><strong>Priority objectives:</strong> story progression and important rewards or unlocks prioritized by the guide.</li>
+<li><strong>Optional objectives:</strong> content you can choose to do depending on your leveling goals.</li>
+<li><strong>Reward reminders:</strong> prompts to check a reward, not confirmation that Mirror has detected whether you claimed it.</li>
+</ul>
+<p>These categories express the guide's leveling priorities, not the game's mandatory quest flags. Skip anything you have already completed.</p>
+<p><strong>This is a zone-aware guide, not automatic navigation or quest-completion detection.</strong> You still find exits and navigate the map yourself.</p>
+<h2 id="4-choose-an-active-build">4. Choose an active build</h2>
+<p>Objectives answer “where do I go?” A build's skill groups answer “what do I use in this act?” You can use both together, or just follow the objectives.</p>
+<p>For a first try, choose a built-in build:</p>
+<ol>
+<li>Open <strong>Builds</strong> in the main window's sidebar.</li>
+<li>Find your class and ascendancy in the built-in list.</li>
+<li>Use <strong>Show skills</strong> to check its act-by-act setups and notes.</li>
+<li>Click the build's name to make it active.</li>
+</ol>
+<p>The <strong>Active</strong> bar should show the build you selected. <strong>Opening the details is not the same as activating it.</strong> If the overlay has no skills, first check that a build is actually selected.</p>
+<p>To use your own guide, click <strong>Import</strong>. Mirror accepts PoB share links from several hosts; see <a href="/en/guide/pob-import.html">how to import a PoB link</a>.</p>
+<h2 id="5-use-the-skill-recommendations-in-game">5. Use the skill recommendations in game</h2>
+<p>Once a build is active, the campaign overlay shows the skills configured for the current act. Use them to check your main and support gems rather than copying an endgame setup before you are ready.</p>
+<p>For an imported build with multiple named skill setups, use the arrows to browse them and <strong>Back to chapter</strong> to return to the act's default. The <a href="/en/guide/campaign-skills.html">skill setup tutorial</a> explains how to choose those defaults.</p>
+<p>To find a gem by name, first open an appropriate searchable gem or shop interface in the game, then click its gem button in the overlay. Mirror sends the name in the game's language to the search field. <strong>It helps with searching; it does not buy, cut or equip gems.</strong></p>
+<h2 id="a-simple-routine-for-each-new-zone">A simple routine for each new zone</h2>
+<p>Check three things as you move through the campaign:</p>
+<ol>
+<li>Which priority objectives and reward reminders are listed here?</li>
+<li>Does this act call for a skill change?</li>
+<li>If you have passive points to spend, what does your selected in-game plan show?</li>
+</ol>
+<p>Objectives, skills and passives each have a useful place to look, without putting a whole build guide in one panel.</p>
+<h2 id="poe1-the-same-overlay-with-its-own-ten-act-guide">POE1: the same overlay, with its own ten-act guide</h2>
+<p>After switching to POE1, the overlay uses POE1 objectives, zones and gems. This screenshot shows Act 4 objectives alongside the selected skill setup.</p>
+<figure class="guide-figure">
+<picture><source type="image/avif" srcset="/shots/guides/campaign/en/poe1-overlay-collapsed.avif"><img src="/shots/guides/campaign/en/poe1-overlay-collapsed.webp" width="322" height="308" loading="lazy" decoding="async" alt="POE1 overlay with English Act 4 objectives, an optional crafting recipe and the Act 4 First Lab skill setup selector"></picture>
+<figcaption>POE1 screenshot: objectives and an optional crafting recipe above a collapsed skill list. The setup name “Act 4 First Lab” comes from this PoB. The captured zone label retains the text supplied by the game session.</figcaption>
+</figure>
+<p>The same controls for enabling the overlay, collapsing skills and activating a build apply to POE1. The objectives and gem recommendations remain game-specific.</p>
+<h2 id="common-questions">Common questions</h2>
+<h3 id="why-has-the-guide-not-updated-to-my-current-zone">Why has the guide not updated to my current zone?</h3>
+<p>Check that Mirror has the correct game selected. In <strong>Settings → Game Directory</strong>, confirm that it found the right installation, or choose that folder manually. Then change zones in the game and check again.</p>
+<p>Some zones may not have a guide entry. A missing entry alone is not a reason to reinstall Mirror.</p>
+<h3 id="why-do-objectives-appear-but-no-skills">Why do objectives appear but no skills?</h3>
+<p>Check that a build is active, the overlay's skill-group display is enabled, and the build has skills for this act. Zone objectives do not require a selected build, so seeing objectives alone is possible.</p>
+<h3 id="why-did-the-skills-stay-the-same-after-i-changed-zones">Why did the skills stay the same after I changed zones?</h3>
+<p>Changing zones is not necessarily changing acts. A build usually keeps the same setup through an act, and adjacent acts may also share one setup.</p>
+<h3 id="can-i-edit-a-built-in-build">Can I edit a built-in build?</h3>
+<p>Use <strong>Copy to my builds</strong>, then edit your copy. You do not need to recreate it from scratch. See <a href="/en/guide/build-share.html">making and sharing a leveling build</a>.</p>
+<hr>
+<p><strong>Continue reading:</strong> <a href="/en/guide/pob-import.html">Import PoB links</a> · <a href="/en/guide/campaign-skills.html">Act skill setups</a> · <a href="/en/guide/build-planner.html">In-game passive planning</a> · <a href="/en/guide/build-share.html">Make and share a build</a></p>
+
+<p class="guide-image-note"><a href="/en/guide/campaign.md" type="text/markdown">Markdown</a></p>
+</div></main>
+
+  <footer lang="en">
+    <div class="wrap">
+      <div class="foot-inner">
+        <a class="brand" href="/en/">
+          <img src="/assets/logo.png" alt="Mirror" style="width:26px;height:26px;border-radius:7px" />
+          <span><span class="cn">Mirror · 魔镜</span></span>
+        </a>
+        <span>© <span id="year">2026</span> Mirror</span>
+      </div>
+      <div class="foot-social">
+        <a class="social-btn discord" href="https://discord.gg/RTqazvQKKE" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.3.5c1.8.4 2.6 1 3.5 1.7a13.3 13.3 0 0 0-4.6-1.1 13.6 13.6 0 0 0-4.6.4c-.5.1-1.2.3-2 .7-.4.2-.7.3-.7.3s.8-.6 2.7-1.1L9 3a19.8 19.8 0 0 0-4.9 1.4C2 8.9 1.3 13.3 1.6 17.6A19.9 19.9 0 0 0 7.7 21l.9-1.3c-1-.3-1.9-.7-2.7-1.2l.6-.4a14.2 14.2 0 0 0 12.2 0l.6.4c-.8.5-1.7.9-2.7 1.2l.9 1.3a19.9 19.9 0 0 0 6-3.4c.5-5-.7-9.3-3.8-13.2zM8.9 15c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6.2 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg>
+          <span>Join Discord</span>
+        </a>
+        <a class="social-btn qq" id="qq-btn" href="#" onclick="copyQQ(event)" title="1057145969">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.395 15.035a39.55 39.55 0 00-.803-2.264l-1.079-2.695c.001-.032.014-.562.014-.836C19.526 4.632 17.351 0 12 0S4.474 4.632 4.474 9.241c0 .274.013.804.014.836l-1.08 2.695a38.97 38.97 0 00-.802 2.264c-1.021 3.283-.69 4.643-.438 4.673.54.065 2.103-2.472 2.103-2.472 0 1.469.756 3.387 2.394 4.771-.612.188-1.363.479-1.845.835-.434.32-.379.646-.301.778.343.578 5.883.369 7.482.189 1.6.18 7.14.389 7.483-.189.078-.132.132-.458-.301-.778-.483-.356-1.233-.646-1.846-.836 1.637-1.384 2.393-3.302 2.393-4.771 0 0 1.563 2.537 2.103 2.472.251-.03.581-1.39-.438-4.673z"/></svg>
+          <span class="qq-label">QQ Group 1057145969</span>
+          <span class="qq-copied">Copied ✓</span>
+        </a>
+      </div>
+      <p class="foot-contact">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        <span>Questions or feedback? Reach out:</span>
+        <a href="mailto:kalandraeye@gmail.com">kalandraeye@gmail.com</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="/assets/shell.js?v=d56964bb7d" defer></script>
+
+</body>
+</html>

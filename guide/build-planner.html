@@ -1,0 +1,278 @@
+<!doctype html>
+<!--
+  ⚠️ 这个文件是 `node build.mjs` 生成的，**手改会在下一次构建时被覆盖**。
+  要改内容：src/pages/guide/build-planner.zh.md
+  要改外壳（导航 / 页脚 / head）：src/shell.html + src/site.mjs
+-->
+<html lang="zh-Hans" data-lang="zh">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PoB天赋怎么显示到游戏里？POE2天赋规划器与.build使用教程 — 魔镜</title>
+  <meta name="description" content="选中魔镜剧情BD，把支持的天赋与技能配置写入POE2游戏规划器。了解.build文件位置、游戏里如何选择规划、主备选方案区别，以及找不到文件时的检查步骤。" />
+  <meta name="keywords" content="POE2天赋规划器,PoB天赋导入游戏,流放之路2天赋树,build文件,天赋走线,开荒天赋,魔镜BD规划" />
+  <meta name="author" content="Mirror" />
+  <link rel="canonical" href="https://mirror.kalandraeye.com/guide/build-planner.html" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://mirror.kalandraeye.com/guide/build-planner.html" />
+  <link rel="alternate" hreflang="en" href="https://mirror.kalandraeye.com/en/guide/build-planner.html" />
+  <link rel="alternate" hreflang="x-default" href="https://mirror.kalandraeye.com/guide/build-planner.html" />
+  <meta name="google-site-verification" content="J3ZrsHxG8KMHLWaDZw06ETZHPgLdtRCabmwIUjJ0CH0" />
+  <meta name="baidu-site-verification" content="codeva-k6TiGLoYPF" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" href="/favicon.png" sizes="512x512" />
+  <link rel="apple-touch-icon" href="/favicon.png" />
+  <meta name="theme-color" content="#08090d" />
+  <link rel="stylesheet" href="/assets/site.css?v=57f1483895" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="魔镜 · Mirror" />
+  <meta property="og:url" content="https://mirror.kalandraeye.com/guide/build-planner.html" />
+  <meta property="og:title" content="PoB天赋怎么显示到游戏里？POE2天赋规划器与.build使用教程 — 魔镜" />
+  <meta property="og:description" content="选中魔镜剧情BD，把支持的天赋与技能配置写入POE2游戏规划器。了解.build文件位置、游戏里如何选择规划、主备选方案区别，以及找不到文件时的检查步骤。" />
+  <meta property="og:image" content="https://mirror.kalandraeye.com/assets/logo.png" />
+  <meta property="og:locale" content="zh_CN" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PoB天赋怎么显示到游戏里？POE2天赋规划器与.build使用教程 — 魔镜" />
+  <meta name="twitter:description" content="选中魔镜剧情BD，把支持的天赋与技能配置写入POE2游戏规划器。了解.build文件位置、游戏里如何选择规划、主备选方案区别，以及找不到文件时的检查步骤。" />
+  <meta name="twitter:image" content="https://mirror.kalandraeye.com/assets/logo.png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "PoB天赋怎么显示到游戏里？POE2天赋规划器使用教程",
+  "description": "选中魔镜剧情BD，把支持的天赋与技能配置写入POE2游戏规划器。了解.build文件位置、游戏里如何选择规划、主备选方案区别，以及找不到文件时的检查步骤。",
+  "inLanguage": "zh-CN",
+  "url": "https://mirror.kalandraeye.com/guide/build-planner.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://mirror.kalandraeye.com/guide/build-planner.html"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "text/markdown",
+    "contentUrl": "https://mirror.kalandraeye.com/guide/build-planner.md"
+  },
+  "keywords": [
+    "POE2天赋规划器",
+    "PoB天赋导入游戏",
+    "流放之路2天赋树",
+    "build文件",
+    "天赋走线",
+    "开荒天赋",
+    "魔镜BD规划"
+  ],
+  "image": [
+    "https://mirror.kalandraeye.com/shots/guides/campaign/zh/poe2-passive-editor.webp",
+    "https://mirror.kalandraeye.com/shots/guides/campaign/zh/poe1-passive-unmatched.webp"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Mirror",
+    "url": "https://mirror.kalandraeye.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Mirror",
+    "url": "https://mirror.kalandraeye.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://mirror.kalandraeye.com/assets/logo.png"
+    }
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Mirror",
+    "url": "https://mirror.kalandraeye.com/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "魔镜",
+      "item": "https://mirror.kalandraeye.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "使用指南",
+      "item": "https://mirror.kalandraeye.com/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "PoB天赋怎么显示到游戏里？POE2天赋规划器使用教程",
+      "item": "https://mirror.kalandraeye.com/guide/build-planner.html"
+    }
+  ]
+}
+</script>
+  <link rel="alternate" type="text/markdown" href="https://mirror.kalandraeye.com/guide/build-planner.md" title="Markdown" />
+  <!-- Google Analytics 4 -->
+  <script>
+    window.GA_ID = "G-CYBLTV2J69";
+    if (window.GA_ID && window.GA_ID.indexOf("G-") === 0) {
+      var gaScript = document.createElement("script");
+      gaScript.async = true;
+      gaScript.src = "https://www.googletagmanager.com/gtag/js?id=" + window.GA_ID;
+      document.head.appendChild(gaScript);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag("js", new Date());
+      gtag("config", window.GA_ID);
+    }
+  </script>
+</head>
+<body>
+  <div class="bg-fx">
+    <div class="aurora a1"></div><div class="aurora a2"></div>
+    <div class="grid-lines"></div>
+    <div class="embers" id="embers"></div>
+  </div>
+
+  <nav class="nav" id="nav" lang="zh-Hans">
+    <div class="wrap nav-inner">
+      <a class="brand" href="/">
+        <img src="/assets/logo.png" alt="魔镜" />
+        <span><span class="cn">魔镜</span>
+          <span class="en">Mirror for POE1 &amp; POE2</span></span>
+      </a>
+      <div class="nav-links">
+        <a class="link" href="/client.html"><span>客户端</span></a>
+        <a class="link" href="/web.html"><span>网站</span></a>
+        <a class="link" href="/guide/"><span>使用指南</span></a>
+        <a class="btn btn-gold" href="/download.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg><span>下载</span></a>
+        <a class="link" href="/about.html"><span>关于</span></a>
+        <div class="lang-switch">
+          <a href="/guide/build-planner.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="true" class="on">简体</a>
+          <a href="/en/guide/build-planner.html" hreflang="en" lang="en">EN</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+<main class="prose-page"><div class="wrap">
+<h1 id="pob天赋怎么显示到游戏里-poe2天赋规划器使用教程">PoB天赋怎么显示到游戏里？POE2天赋规划器使用教程</h1>
+<p>照着攻略点天赋，最麻烦的往往不是找到了哪棵树，而是反复在网页截图和游戏之间对照：现在走到哪里了，下一个大点在哪里，转型后的路线又是哪一份。</p>
+<p>魔镜可以把当前选中的剧情 BD 写成游戏规划器使用的 <strong><code>.build</code> 文件</strong>。在《流放之路2》里选择这份规划后，就能直接对着游戏天赋树查看路线。</p>
+<p>这篇以 POE2 为例。它讲的是把规划显示出来，<strong>不是自动分配天赋，也不是把 PoB 的整套计算界面放进游戏。</strong></p>
+<h2 id="先准备一份带天赋的-bd">先准备一份带天赋的 BD</h2>
+<p>有两种起步方式：</p>
+<ul>
+<li>在客户端「开荒BD」里选择带天赋的内置构筑。</li>
+<li><a href="/guide/pob-import.html">导入一份受支持的 PoB 分享链接或代码</a>，确认它包含天赋。</li>
+</ul>
+<p>如果只是自己创建了几个技能组，却没有配置天赋，就不会凭空得到一条加点路线。可以在 BD 编辑器的「天赋走线」中补充规划。</p>
+<figure class="guide-figure">
+<picture><source type="image/avif" srcset="/shots/guides/campaign/zh/poe2-passive-editor.avif"><img src="/shots/guides/campaign/zh/poe2-passive-editor.webp" width="1204" height="810" loading="lazy" decoding="async" alt="POE2中文客户端天赋编辑器实拍，顶部有通用、武器I、武器II与搜索框，下方显示已分配路线"></picture>
+<figcaption>POE2 客户端天赋编辑器实拍。上方可以切换通用与武器组查看规划；这不是游戏内规划器画面，进入游戏后的操作见下文。</figcaption>
+</figure>
+<h2 id="第一步-把-bd-设为当前使用">第一步：把 BD 设为当前使用</h2>
+<p>在「开荒BD」列表里，点击想用的 BD 名称。页面上的「当前」栏应显示这份构筑。</p>
+<p><strong>导入、打开详情和设为当前使用，是三个不同动作。</strong> 如果只是看了技能配置，或者刚完成导入，还要确认当前选择。</p>
+<p>选中 BD 后，魔镜会尝试把支持的规划写入所选游戏的目录；编辑当前 BD 时，也会更新对应文件。一般不需要自己创建 JSON 文件或复制天赋节点编号。</p>
+<h2 id="第二步-在客户端确认规划器文件">第二步：在客户端确认规划器文件</h2>
+<p>在同一页面下方查看「构筑规划器文件」。如果条目较多，先展开列表；需要重新读取时，点击「重新扫描」。</p>
+<p>生成的名字通常类似：</p>
+<pre><code class="language-text">[魔镜] 我的开荒BD.build
+</code></pre>
+<p>如果 BD 还有一套备选天赋，通常会另有一份：</p>
+<pre><code class="language-text">[魔镜] 我的开荒BD - 后期.build
+</code></pre>
+<p>在列表里看到文件，说明文件已经出现在对应规划器目录，<strong>不等于游戏已经选中它</strong>。下一步需要在游戏里选择。</p>
+<p>如果整块文件列表都没出现，先检查对应游戏是否已运行过、文档目录是否存在，以及当前 BD 是否能生成受支持的规划。</p>
+<h2 id="第三步-在游戏中选择这份规划">第三步：在游戏中选择这份规划</h2>
+<p>回到 POE2：</p>
+<ol>
+<li>按 <kbd>P</kbd> 打开天赋树；修改过游戏按键的玩家，使用自己的天赋树快捷键。</li>
+<li>打开天赋界面左上角的蓝色规划器图标。</li>
+<li>在列表中找到刚才那份带「[魔镜]」的构筑名称。</li>
+<li>选择它，查看规划的天赋路线。</li>
+</ol>
+<p>以后加点时，可以在同一张游戏天赋树上对照路线，不必只靠另一张网页截图认形状。<strong>实际点哪个节点、何时洗点，仍由你在游戏中完成。</strong></p>
+<p>如果列表里没有刚生成的名称，先关闭并重新打开规划器，再回客户端核对文件是否生成。</p>
+<h2 id="开荒树和后期树-为什么可能有两份">开荒树和后期树，为什么可能有两份？</h2>
+<p>不是所有构筑都能从 1 级沿着一条路线点到毕业。有些 BD 要等核心装备或技能到手，才适合退点转型。</p>
+<p>魔镜可以保存主、备选两套天赋，并各写一份规划文件。你可以给备选起一个更清楚的名字，例如「转型后」，在准备好以后手动选择。</p>
+<p>要区分两种情况：</p>
+<ul>
+<li><strong>主、备选方案</strong>：两份并列的规划，由玩家选择，不会因为升了一级就自动互换。</li>
+<li><strong>来源已有的等级分段</strong>：部分内置或攻略导入 BD 带有分段数据，支持时可在同一规划中按等级展示；并不是所有 PoB 都有这类数据。</li>
+</ul>
+<p>普通 PoB 导入中的多棵天赋，不能直接理解为一条完整的升级路线。作者可能只是提供了不同预算或不同玩法。</p>
+<h2 id="build文件到底放在哪里">.build文件到底放在哪里？</h2>
+<p>POE2 通常使用以下文档目录：</p>
+<pre><code class="language-text">Windows 文档\My Games\Path of Exile 2\BuildPlanner\
+</code></pre>
+<p>它<strong>不是游戏安装目录</strong>。即使游戏装在 D 盘，规划器文件仍可能位于 Windows 文档目录；如果启用了 OneDrive 文档备份，也可能在重定向后的文档位置。</p>
+<p>魔镜会向系统查询文档目录，并识别对应游戏文件夹。手动排查时，也要找游戏实际使用的那一份，不要因为看见本机有个 <code>Documents</code> 文件夹，就认为它一定是游戏读取的位置。</p>
+<h2 id="为什么有些-pob-能导入-却不能完整写进游戏">为什么有些 PoB 能导入，却不能完整写进游戏？</h2>
+<p><strong>PoB 构筑和游戏规划器是两种不同格式。</strong> 导入魔镜能够保存的信息，不一定都有游戏内的对应表达方式。</p>
+<p>常见情况包括：</p>
+<ul>
+<li>旧版本天赋树与当前游戏节点不匹配。</li>
+<li>游戏规划器尚不支持的宝石或技能组合。</li>
+<li>来源中的装备和特殊配置，不能原样变成游戏里的完整物品。</li>
+</ul>
+<p>因此，看到「规划器同步未完成」时，应先检查来源版本与 BD 内容，不要把「PoB 导入成功」当作所有数据都已进入游戏的证明。对应问题也不意味着需要删除原始构筑重新开始。</p>
+<figure class="guide-figure">
+<picture><source type="image/avif" srcset="/shots/guides/campaign/zh/poe1-passive-unmatched.avif"><img src="/shots/guides/campaign/zh/poe1-passive-unmatched.webp" width="1204" height="810" loading="lazy" decoding="async" alt="POE1中文天赋编辑器的兼容性提示实拍，树上方明确显示有34个天赋未识别匹配"></picture>
+<figcaption>POE1 的边界示例：图中明确提示「有 34 个天赋未识别匹配」。这张图用于说明应查看哪里，不表示该构筑已完整匹配或可以完整同步；遇到提示先核对来源版本和配置。</figcaption>
+</figure>
+<h2 id="常见问题">常见问题</h2>
+<h3 id="客户端有文件-游戏里没有-先查什么">客户端有文件，游戏里没有，先查什么？</h3>
+<p>依次确认：魔镜选的是 POE2、文件写入的是游戏实际使用的文档目录、游戏里打开了正确的规划器列表。不要把安装目录里的文件夹和文档目录混为一谈。</p>
+<h3 id="改了bd名字-为什么列表里看起来不一样">改了BD名字，为什么列表里看起来不一样？</h3>
+<p>魔镜生成的文件会带自己的前缀，过长的名字也可能被缩短。优先给构筑起一个简短、容易分辨的名字。修改后重新扫描客户端列表，再到游戏中选择对应条目。</p>
+<h3 id="规划器会替我洗点-换技能或购买装备吗">规划器会替我洗点、换技能或购买装备吗？</h3>
+<p>不会。它显示规划和说明，实际角色操作仍由你完成。</p>
+<h3 id="可以把不需要的规划文件删掉吗">可以把不需要的规划文件删掉吗？</h3>
+<p>可以在「构筑规划器文件」列表中删除对应条目。列表也会显示其他来源的文件，先看清名称和「非本程序写入」标记，不要把自己仍在使用的规划删掉。</p>
+<h3 id="poe1也能按这篇原样操作吗">POE1也能按这篇原样操作吗？</h3>
+<p>魔镜也提供 POE1 剧情 BD 的规划文件导出，但本文的游戏界面操作以 POE2 为例。两代使用独立目录，且部分内容的导出限制不同；POE1 不应照搬 POE2 的截图或忽略客户端错误提示。</p>
+<hr>
+<p><strong>继续阅读：</strong> <a href="/guide/campaign.html">剧情指引入门</a> · <a href="/guide/pob-import.html">PoB 多平台导入</a> · <a href="/guide/campaign-skills.html">章节技能配置</a> · <a href="/guide/build-share.html">自定义与分享 BD</a></p>
+
+<p class="guide-image-note"><a href="/guide/build-planner.md" type="text/markdown">Markdown</a></p>
+</div></main>
+
+  <footer lang="zh-Hans">
+    <div class="wrap">
+      <div class="foot-inner">
+        <a class="brand" href="/">
+          <img src="/assets/logo.png" alt="魔镜" style="width:26px;height:26px;border-radius:7px" />
+          <span><span class="cn">魔镜 · Mirror</span></span>
+        </a>
+        <span>© <span id="year">2026</span> 魔镜 · <a href="https://beian.miit.gov.cn/" target="_blank" rel="noreferrer" style="color:var(--muted-2)">滇ICP备2025052314号-2</a> · <a href="https://www.beian.gov.cn/portal/registerSystemInfo?recordcode=53010202002415" target="_blank" rel="noreferrer" style="color:var(--muted-2)"><svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" style="vertical-align:-1px;margin-right:3px"><path d="M12 2 4 5v6c0 5 3.4 8.4 8 10 4.6-1.6 8-5 8-10V5l-8-3zm0 2.2 6 2.25V11c0 3.9-2.5 6.7-6 8.05C8.5 17.7 6 14.9 6 11V6.45l6-2.25z"/><path d="M12 7.3 12.85 9l1.95.2-1.45 1.3.42 1.9L12 11.55l-1.77.85.42-1.9L9.2 9.2 11.15 9 12 7.3z"/></svg>滇公网安备53010202002415号</a></span>
+      </div>
+      <div class="foot-social">
+        <a class="social-btn discord" href="https://discord.gg/RTqazvQKKE" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.3.5c1.8.4 2.6 1 3.5 1.7a13.3 13.3 0 0 0-4.6-1.1 13.6 13.6 0 0 0-4.6.4c-.5.1-1.2.3-2 .7-.4.2-.7.3-.7.3s.8-.6 2.7-1.1L9 3a19.8 19.8 0 0 0-4.9 1.4C2 8.9 1.3 13.3 1.6 17.6A19.9 19.9 0 0 0 7.7 21l.9-1.3c-1-.3-1.9-.7-2.7-1.2l.6-.4a14.2 14.2 0 0 0 12.2 0l.6.4c-.8.5-1.7.9-2.7 1.2l.9 1.3a19.9 19.9 0 0 0 6-3.4c.5-5-.7-9.3-3.8-13.2zM8.9 15c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6.2 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg>
+          <span>加入 Discord</span>
+        </a>
+        <a class="social-btn qq" id="qq-btn" href="#" onclick="copyQQ(event)" title="1057145969">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.395 15.035a39.55 39.55 0 00-.803-2.264l-1.079-2.695c.001-.032.014-.562.014-.836C19.526 4.632 17.351 0 12 0S4.474 4.632 4.474 9.241c0 .274.013.804.014.836l-1.08 2.695a38.97 38.97 0 00-.802 2.264c-1.021 3.283-.69 4.643-.438 4.673.54.065 2.103-2.472 2.103-2.472 0 1.469.756 3.387 2.394 4.771-.612.188-1.363.479-1.845.835-.434.32-.379.646-.301.778.343.578 5.883.369 7.482.189 1.6.18 7.14.389 7.483-.189.078-.132.132-.458-.301-.778-.483-.356-1.233-.646-1.846-.836 1.637-1.384 2.393-3.302 2.393-4.771 0 0 1.563 2.537 2.103 2.472.251-.03.581-1.39-.438-4.673z"/></svg>
+          <span class="qq-label">QQ 群 1057145969</span>
+          <span class="qq-copied">已复制群号 ✓</span>
+        </a>
+      </div>
+      <p class="foot-contact">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        <span>有任何问题或建议，欢迎联系：</span>
+        <a href="mailto:kalandraeye@gmail.com">kalandraeye@gmail.com</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="/assets/shell.js?v=d56964bb7d" defer></script>
+
+</body>
+</html>

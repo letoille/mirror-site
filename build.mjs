@@ -34,7 +34,7 @@ import { join, dirname, relative, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import MarkdownIt from "markdown-it";
 import * as S from "./src/site.mjs";
-import { guideMarkdown, llmIndex } from "./src/guide-export.mjs";
+import { guideMarkdown, llmIndex, llmFullText } from "./src/guide-export.mjs";
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const SRC = join(ROOT, "src", "pages");
@@ -401,14 +401,16 @@ for (const [route, langs] of pages) {
       const [meta, source] = parseFront(readFileSync(langs[lang].file, "utf8"));
       const canonical = S.ORIGIN + urlFor(route, lang);
       const markdown = canonical.replace(/\.html$/, ".md");
-      writeFileSync(out.replace(/\.html$/, ".md"), guideMarkdown(source, { canonical, language: S.HTML_LANG[lang], title: meta.title }));
-      guideEntries.push({ canonical, markdown, language: S.HTML_LANG[lang], title: meta.title, description: meta.description || "" });
+      const body = guideMarkdown(source, { canonical, language: S.HTML_LANG[lang], title: meta.title });
+      writeFileSync(out.replace(/\.html$/, ".md"), body);
+      guideEntries.push({ canonical, markdown, body, language: S.HTML_LANG[lang], title: meta.title, description: meta.description || "" });
     }
     n++;
   }
 }
 writeFileSync(join(ROOT, "sitemap.xml"), sitemap(pages));
 writeFileSync(join(ROOT, "llms.txt"), llmIndex(guideEntries, S.ORIGIN));
+writeFileSync(join(ROOT, "llms-full.txt"), llmFullText(guideEntries));
 
 const drift = [...pages].flatMap(([route, langs]) => checkDrift(route, langs));
 if (drift.length) {
@@ -419,7 +421,7 @@ if (drift.length) {
 const missing = [...pages].filter(([, l]) => !l.zh).map(([r]) => r);
 if (missing.length) console.warn(`⚠️  没有简中版本的页面（简中是裸路径，缺了就没有 canonical 那一份）：${missing.join(", ")}`);
 
-console.log(`✓ ${n} 份 HTML（${pages.size} 条路由）+ sitemap.xml + ${guideEntries.length} 份 Markdown + llms.txt`);
+console.log(`✓ ${n} 份 HTML（${pages.size} 条路由）+ sitemap.xml + ${guideEntries.length} 份 Markdown + llms.txt + llms-full.txt`);
 if (!WATCH) {
   for (const [route, langs] of [...pages].sort()) {
     console.log(`    ${route.padEnd(28)} ${S.LANGS.filter((l) => langs[l]).join(" ")}`);

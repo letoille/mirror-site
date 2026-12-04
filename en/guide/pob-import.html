@@ -1,0 +1,315 @@
+<!doctype html>
+<!--
+  ⚠️ 这个文件是 `node build.mjs` 生成的，**手改会在下一次构建时被覆盖**。
+  要改内容：src/pages/guide/pob-import.en.md
+  要改外壳（导航 / 页脚 / head）：src/shell.html + src/site.mjs
+-->
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Import PoB Links into Mirror — pobb.in, pob.codes, PoEDB and Pastebin</title>
+  <meta name="description" content="Import a PoB share link or code into Mirror, choose passive trees, act skill defaults and an equipment setup, then use the build in the campaign overlay and supported in-game plans." />
+  <meta name="keywords" content="import PoB link,pobb.in import,pob.codes,PoEDB PoB,POE2 build import,Pastebin PoB,Mirror build guide" />
+  <meta name="author" content="Mirror" />
+  <link rel="canonical" href="https://mirror.kalandraeye.com/en/guide/pob-import.html" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://mirror.kalandraeye.com/guide/pob-import.html" />
+  <link rel="alternate" hreflang="en" href="https://mirror.kalandraeye.com/en/guide/pob-import.html" />
+  <link rel="alternate" hreflang="x-default" href="https://mirror.kalandraeye.com/guide/pob-import.html" />
+  <meta name="google-site-verification" content="J3ZrsHxG8KMHLWaDZw06ETZHPgLdtRCabmwIUjJ0CH0" />
+  <meta name="baidu-site-verification" content="codeva-k6TiGLoYPF" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" href="/favicon.png" sizes="512x512" />
+  <link rel="apple-touch-icon" href="/favicon.png" />
+  <meta name="theme-color" content="#08090d" />
+  <link rel="stylesheet" href="/assets/site.css?v=57f1483895" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="魔镜 · Mirror" />
+  <meta property="og:url" content="https://mirror.kalandraeye.com/en/guide/pob-import.html" />
+  <meta property="og:title" content="Import PoB Links into Mirror — pobb.in, pob.codes, PoEDB and Pastebin" />
+  <meta property="og:description" content="Import a PoB share link or code into Mirror, choose passive trees, act skill defaults and an equipment setup, then use the build in the campaign overlay and supported in-game plans." />
+  <meta property="og:image" content="https://mirror.kalandraeye.com/assets/logo.png" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Import PoB Links into Mirror — pobb.in, pob.codes, PoEDB and Pastebin" />
+  <meta name="twitter:description" content="Import a PoB share link or code into Mirror, choose passive trees, act skill defaults and an equipment setup, then use the build in the campaign overlay and supported in-game plans." />
+  <meta name="twitter:image" content="https://mirror.kalandraeye.com/assets/logo.png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Import PoB Links into Mirror",
+  "description": "Import a PoB share link or code into Mirror, choose passive trees, act skill defaults and an equipment setup, then use the build in the campaign overlay and supported in-game plans.",
+  "inLanguage": "en",
+  "url": "https://mirror.kalandraeye.com/en/guide/pob-import.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://mirror.kalandraeye.com/en/guide/pob-import.html"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "text/markdown",
+    "contentUrl": "https://mirror.kalandraeye.com/en/guide/pob-import.md"
+  },
+  "keywords": [
+    "import PoB link",
+    "pobb.in import",
+    "pob.codes",
+    "PoEDB PoB",
+    "POE2 build import",
+    "Pastebin PoB",
+    "Mirror build guide"
+  ],
+  "image": [
+    "https://mirror.kalandraeye.com/shots/guides/campaign/en/poe1-pob-import.webp",
+    "https://mirror.kalandraeye.com/shots/guides/campaign/en/poe1-pob-options.webp"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Mirror",
+    "url": "https://mirror.kalandraeye.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Mirror",
+    "url": "https://mirror.kalandraeye.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://mirror.kalandraeye.com/assets/logo.png"
+    }
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Mirror",
+    "url": "https://mirror.kalandraeye.com/en/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Mirror",
+      "item": "https://mirror.kalandraeye.com/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://mirror.kalandraeye.com/en/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How to Import PoB Links into Mirror",
+      "item": "https://mirror.kalandraeye.com/en/guide/pob-import.html"
+    }
+  ]
+}
+</script>
+  <link rel="alternate" type="text/markdown" href="https://mirror.kalandraeye.com/en/guide/pob-import.md" title="Markdown" />
+  <!-- Google Analytics 4 -->
+  <script>
+    window.GA_ID = "G-CYBLTV2J69";
+    if (window.GA_ID && window.GA_ID.indexOf("G-") === 0) {
+      var gaScript = document.createElement("script");
+      gaScript.async = true;
+      gaScript.src = "https://www.googletagmanager.com/gtag/js?id=" + window.GA_ID;
+      document.head.appendChild(gaScript);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag("js", new Date());
+      gtag("config", window.GA_ID);
+    }
+  </script>
+</head>
+<body>
+  <div class="bg-fx">
+    <div class="aurora a1"></div><div class="aurora a2"></div>
+    <div class="grid-lines"></div>
+    <div class="embers" id="embers"></div>
+  </div>
+
+  <nav class="nav" id="nav" lang="en">
+    <div class="wrap nav-inner">
+      <a class="brand" href="/en/">
+        <img src="/assets/logo.png" alt="Mirror" />
+        <span><span class="cn">Mirror</span>
+          <span class="en">Mirror for POE1 &amp; POE2</span></span>
+      </a>
+      <div class="nav-links">
+        <a class="link" href="/en/client.html"><span>Client</span></a>
+        <a class="link" href="/en/web.html"><span>Web</span></a>
+        <a class="link" href="/en/guide/"><span>Guides</span></a>
+        <a class="btn btn-gold" href="/en/download.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg><span>Download</span></a>
+        <a class="link" href="/en/about.html"><span>About</span></a>
+        <div class="lang-switch">
+          <a href="/guide/pob-import.html" hreflang="zh-Hans" lang="zh-Hans">简体</a>
+          <a href="/en/guide/pob-import.html" hreflang="en" lang="en" aria-current="true" class="on">EN</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+<main class="prose-page"><div class="wrap">
+<h1 id="how-to-import-pob-links-into-mirror">How to Import PoB Links into Mirror</h1>
+<p>Build authors often put a Path of Building link in a video description, forum post or written guide. You do not need to enter every gem and passive from its screenshots by hand.</p>
+<p><strong>Paste a supported PoB share link into Mirror's Import box, inspect the build, and choose how to use it through the campaign.</strong> Standard PoB codes work too.</p>
+<p>This imports a guide build into <strong>Builds</strong>. It does not fetch the character on your game account: importing a build for leveling and loading your own character for analysis are different operations.</p>
+<h2 id="supported-hosts-and-input-formats">Supported hosts and input formats</h2>
+<p>The import box accepts these sources:</p>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Supported share URL form</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="http://pobb.in">pobb.in</a></td>
+<td><code>pobb.in/&lt;share-id&gt;</code> or its <code>/pob/&lt;share-id&gt;</code> address</td>
+</tr>
+<tr>
+<td>pob.codes</td>
+<td><code>pob.codes/b/&lt;share-id&gt;</code></td>
+</tr>
+<tr>
+<td>PoEDB</td>
+<td><code>poedb.tw/pob/&lt;share-id&gt;</code></td>
+</tr>
+<tr>
+<td>POE2DB</td>
+<td><code>poe2db.tw/pob/&lt;share-id&gt;</code></td>
+</tr>
+<tr>
+<td>Pastebin</td>
+<td><code>pastebin.com/&lt;share-id&gt;</code> or its raw address</td>
+</tr>
+<tr>
+<td>PoB code</td>
+<td>The complete build code supplied by the author</td>
+</tr>
+<tr>
+<td>Mirror share link</td>
+<td><code>trade.kalandraeye.com/bd/&lt;share-id&gt;</code></td>
+</tr>
+</tbody>
+</table>
+<p>These are URL patterns, not working example builds. Copy the author's <strong>complete HTTPS link</strong>, including the share ID.</p>
+<p>There are also distinct import routes:</p>
+<ul>
+<li><strong>Import:</strong> for PoB codes, supported PoB share links and Mirror's own build links.</li>
+<li><strong>Import from maxroll:</strong> a separate POE2-only action for supported maxroll build-guide pages.</li>
+<li><strong>An ordinary guide page:</strong> not automatically a PoB link just because it describes a build.</li>
+</ul>
+<p>If a written guide contains a PoB link, open the guide and copy that share link, rather than the article's URL.</p>
+<h2 id="1-select-the-build-s-game">1. Select the build's game</h2>
+<p>Open the game, realm and league selector at the top of Mirror's main window. Choose POE1 or POE2 as appropriate, then open <strong>Builds</strong> in the sidebar.</p>
+<p>The games use separate classes, gems and passive data. If Mirror reports a game mismatch, switch games instead of trying to edit the link.</p>
+<p>Check the author's stated game version too. <strong>Reading an old build does not establish that it still works in the current league, or that its old passive tree can be exported to the current game's planner.</strong></p>
+<h2 id="2-paste-the-link-and-click-continue">2. Paste the link and click Continue</h2>
+<ol>
+<li>Click <strong>Import</strong> in the Builds page.</li>
+<li>Paste the complete PoB share link or code.</li>
+<li>Click <strong>Continue</strong> and wait for Mirror to read it.</li>
+</ol>
+<p>The next step presents the choices available in that build. Some have a single skill setup; others include several trees and equipment sets.</p>
+<figure class="guide-figure">
+<picture><source type="image/avif" srcset="/shots/guides/campaign/en/poe1-pob-import.avif"><img src="/shots/guides/campaign/en/poe1-pob-import.webp" width="1047" height="205" loading="lazy" decoding="async" alt="English POE1 build import box with a PoEDB PoB link and the Continue button; its share ID is covered"></picture>
+<figcaption>POE1 screenshot: paste the PoEDB PoB link into Import, then click Continue. The specific share ID is covered here; use the complete link provided by the author.</figcaption>
+</figure>
+<p><strong>Importing a PoB code or a supported external PoB link does not itself require a Mirror account.</strong> Importing Mirror's own share links does require signing in.</p>
+<h2 id="3-check-the-final-tree-and-select-an-additional-tree-when-required">3. Check the final tree and select an additional tree when required</h2>
+<p>The preview shows <strong>Final passive tree</strong>. Mirror currently uses the last tree in the source list as the final tree. If there is more than one tree, <strong>you must also select one of the remaining trees before importing</strong>.</p>
+<ul>
+<li>One tree: it is used directly.</li>
+<li>Two trees: the additional tree is selected automatically; check its name.</li>
+<li>Three or more trees: choose an <strong>Additional passive tree</strong>. Leaving it unselected keeps <strong>Import BD</strong> disabled.</li>
+</ul>
+<figure class="guide-figure">
+<picture><source type="image/avif" srcset="/shots/guides/campaign/en/poe1-pob-options.avif"><img src="/shots/guides/campaign/en/poe1-pob-options.webp" width="1045" height="647" loading="lazy" decoding="async" alt="English POE1 import preview with an additional passive tree selected, chapter skill defaults, an equipment setup and an enabled Import BD button"></picture>
+<figcaption>POE1 preview with the additional tree and equipment selected, so Import BD is available. The chapter defaults can be changed before importing. POE2 uses the same selection flow with its own act options.</figcaption>
+</figure>
+<p>Read the author's tree names and conditions, not just the point counts. A tree might be for leveling, before a respec or after acquiring a particular item. Multiple trees are not necessarily consecutive leveling stages.</p>
+<p>The main and additional trees become <strong>two alternative plans</strong>. Mirror does not infer a mandatory respec level from their names.</p>
+<p>To display a supported plan in the game's tree, follow the <a href="/en/guide/build-planner.html">build planner tutorial</a> after importing.</p>
+<h2 id="4-choose-a-default-skill-setup-for-each-act">4. Choose a default skill setup for each act</h2>
+<p>This is the step worth checking carefully if you want to level with the build.</p>
+<p>With a single skill setup, every act uses that setup. With several setups, use <strong>Chapter skills</strong> to decide which one each act should display by default:</p>
+<ul>
+<li>Choose an appropriate starting setup for early acts.</li>
+<li>Move to later setups when the author's requirements are met.</li>
+<li>For endgame, distinguish an initial mapping setup from an expensive finished build.</li>
+</ul>
+<p>Several acts can share the same setup. There is no need to assign different ones just to fill every field.</p>
+<p><strong>All skill setups are retained.</strong> Even a setup that is not an act default can still be browsed in the campaign overlay.</p>
+<p>If the author supplied only an endgame setup, Mirror cannot invent a reliable leveling guide from it. Read the author's leveling instructions or add your own transition setup after importing. See <a href="/en/guide/campaign-skills.html">act defaults and skill setups</a>.</p>
+<h2 id="5-choose-equipment-and-finish-importing">5. Choose equipment and finish importing</h2>
+<p>A PoB may contain leveling, budget, finished or other equipment sets. When <strong>Equipment setup</strong> appears, choose the set you actually intend to follow.</p>
+<p>Do not assume the last equipment set is always the character's endgame gear. Authors sometimes save sets for other purposes.</p>
+<p>After checking trees, skills and equipment, click <strong>Import BD</strong>. The build will appear in your list. Give it a recognizable name if needed, such as “Lightning leveling - transition,” so you can distinguish it from other versions.</p>
+<p><strong>Importing does not automatically make the build active.</strong> Click its name in the list and confirm that the <strong>Active</strong> bar shows it.</p>
+<h2 id="6-view-it-in-the-campaign-overlay">6. View it in the campaign overlay</h2>
+<p>Back in game, use the floating Mirror icon to enable the campaign guide and make sure its skill display is enabled. The overlay can then show the default setup associated with your current act.</p>
+<p>Browse other setups temporarily using the overlay's arrows. For enabling the guide and checking game detection, see <a href="/en/guide/campaign.html">campaign overlay setup</a>.</p>
+<p>The build is now something you can consult beside the game, rather than just a saved browser link. You can also export supported passive plans to the game.</p>
+<h2 id="common-questions">Common questions</h2>
+<h3 id="why-does-mirror-say-the-code-or-link-cannot-be-imported">Why does Mirror say the code or link cannot be imported?</h3>
+<p>Check that it is a supported, complete share link for the correct game. Do not include an ellipsis, punctuation or surrounding chat text.</p>
+<p>If the source page itself is unavailable, the host or network may be the problem. When the author provides a standard PoB code, you can try importing that instead.</p>
+<h3 id="why-do-mirror-links-need-a-sign-in-when-other-pob-links-do-not">Why do Mirror links need a sign-in when other PoB links do not?</h3>
+<p>An external PoB link provides a PoB build. A Mirror link stores a complete campaign build, including chapter notes and setup associations. Creating or importing a Mirror link uses your Mirror account; the link expires 90 days after creation.</p>
+<h3 id="does-a-disabled-import-button-mean-the-link-is-unsupported">Does a disabled Import button mean the link is unsupported?</h3>
+<p>Not necessarily. In the preview, check that an additional tree has been selected when required and that the equipment choice is filled in. Before the preview, check whether the input is empty or the page reports your custom-build limit.</p>
+<p>Creating, copying and importing builds all use custom-build slots. Built-in builds do not. If you have reached the limit, remove unused custom builds or follow the client's information about additional capacity.</p>
+<h3 id="why-did-the-author-s-written-guide-not-appear-automatically">Why did the author's written guide not appear automatically?</h3>
+<p>A PoB share contains build data, not the entire article. Transition conditions, playstyle and budget advice still need to be read at the source. You can add the most useful reminders to chapter notes and retain the author's link.</p>
+<h3 id="how-do-i-send-it-to-someone-using-standalone-pob">How do I send it to someone using standalone PoB?</h3>
+<p>Use <strong>Copy PoB code</strong>. Mirror's website share link is a Mirror campaign-build format, not a link standalone PoB can import directly. See <a href="/en/guide/build-share.html">build sharing options</a>.</p>
+<hr>
+<p><strong>Continue reading:</strong> <a href="/en/guide/campaign.html">Campaign overlay setup</a> · <a href="/en/guide/campaign-skills.html">Act skill setups</a> · <a href="/en/guide/build-planner.html">In-game passive planning</a> · <a href="/en/guide/build-share.html">Edit and share builds</a></p>
+
+<p class="guide-image-note"><a href="/en/guide/pob-import.md" type="text/markdown">Markdown</a></p>
+</div></main>
+
+  <footer lang="en">
+    <div class="wrap">
+      <div class="foot-inner">
+        <a class="brand" href="/en/">
+          <img src="/assets/logo.png" alt="Mirror" style="width:26px;height:26px;border-radius:7px" />
+          <span><span class="cn">Mirror · 魔镜</span></span>
+        </a>
+        <span>© <span id="year">2026</span> Mirror</span>
+      </div>
+      <div class="foot-social">
+        <a class="social-btn discord" href="https://discord.gg/RTqazvQKKE" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.3.5c1.8.4 2.6 1 3.5 1.7a13.3 13.3 0 0 0-4.6-1.1 13.6 13.6 0 0 0-4.6.4c-.5.1-1.2.3-2 .7-.4.2-.7.3-.7.3s.8-.6 2.7-1.1L9 3a19.8 19.8 0 0 0-4.9 1.4C2 8.9 1.3 13.3 1.6 17.6A19.9 19.9 0 0 0 7.7 21l.9-1.3c-1-.3-1.9-.7-2.7-1.2l.6-.4a14.2 14.2 0 0 0 12.2 0l.6.4c-.8.5-1.7.9-2.7 1.2l.9 1.3a19.9 19.9 0 0 0 6-3.4c.5-5-.7-9.3-3.8-13.2zM8.9 15c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6.2 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg>
+          <span>Join Discord</span>
+        </a>
+        <a class="social-btn qq" id="qq-btn" href="#" onclick="copyQQ(event)" title="1057145969">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.395 15.035a39.55 39.55 0 00-.803-2.264l-1.079-2.695c.001-.032.014-.562.014-.836C19.526 4.632 17.351 0 12 0S4.474 4.632 4.474 9.241c0 .274.013.804.014.836l-1.08 2.695a38.97 38.97 0 00-.802 2.264c-1.021 3.283-.69 4.643-.438 4.673.54.065 2.103-2.472 2.103-2.472 0 1.469.756 3.387 2.394 4.771-.612.188-1.363.479-1.845.835-.434.32-.379.646-.301.778.343.578 5.883.369 7.482.189 1.6.18 7.14.389 7.483-.189.078-.132.132-.458-.301-.778-.483-.356-1.233-.646-1.846-.836 1.637-1.384 2.393-3.302 2.393-4.771 0 0 1.563 2.537 2.103 2.472.251-.03.581-1.39-.438-4.673z"/></svg>
+          <span class="qq-label">QQ Group 1057145969</span>
+          <span class="qq-copied">Copied ✓</span>
+        </a>
+      </div>
+      <p class="foot-contact">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        <span>Questions or feedback? Reach out:</span>
+        <a href="mailto:kalandraeye@gmail.com">kalandraeye@gmail.com</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="/assets/shell.js?v=d56964bb7d" defer></script>
+
+</body>
+</html>

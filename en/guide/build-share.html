@@ -1,0 +1,299 @@
+<!doctype html>
+<!--
+  ⚠️ 这个文件是 `node build.mjs` 生成的，**手改会在下一次构建时被覆盖**。
+  要改内容：src/pages/guide/build-share.en.md
+  要改外壳（导航 / 页脚 / head）：src/shell.html + src/site.mjs
+-->
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Make and Share a Leveling Build — Skills, Passive Trees and Mirror Links</title>
+  <meta name="description" content="Copy a built-in build or import PoB, edit act skills and notes, add an alternative passive tree, then share a Mirror build link or standard PoB code with friends and guide readers." />
+  <meta name="keywords" content="share leveling build,PoB sharing,Mirror build link,custom build guide,POE2 leveling build,passive planning,act skill setups" />
+  <meta name="author" content="Mirror" />
+  <link rel="canonical" href="https://mirror.kalandraeye.com/en/guide/build-share.html" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://mirror.kalandraeye.com/guide/build-share.html" />
+  <link rel="alternate" hreflang="en" href="https://mirror.kalandraeye.com/en/guide/build-share.html" />
+  <link rel="alternate" hreflang="x-default" href="https://mirror.kalandraeye.com/guide/build-share.html" />
+  <meta name="google-site-verification" content="J3ZrsHxG8KMHLWaDZw06ETZHPgLdtRCabmwIUjJ0CH0" />
+  <meta name="baidu-site-verification" content="codeva-k6TiGLoYPF" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" href="/favicon.png" sizes="512x512" />
+  <link rel="apple-touch-icon" href="/favicon.png" />
+  <meta name="theme-color" content="#08090d" />
+  <link rel="stylesheet" href="/assets/site.css?v=57f1483895" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="魔镜 · Mirror" />
+  <meta property="og:url" content="https://mirror.kalandraeye.com/en/guide/build-share.html" />
+  <meta property="og:title" content="Make and Share a Leveling Build — Skills, Passive Trees and Mirror Links" />
+  <meta property="og:description" content="Copy a built-in build or import PoB, edit act skills and notes, add an alternative passive tree, then share a Mirror build link or standard PoB code with friends and guide readers." />
+  <meta property="og:image" content="https://mirror.kalandraeye.com/assets/logo.png" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Make and Share a Leveling Build — Skills, Passive Trees and Mirror Links" />
+  <meta name="twitter:description" content="Copy a built-in build or import PoB, edit act skills and notes, add an alternative passive tree, then share a Mirror build link or standard PoB code with friends and guide readers." />
+  <meta name="twitter:image" content="https://mirror.kalandraeye.com/assets/logo.png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Make and Share a Leveling Build in Mirror",
+  "description": "Copy a built-in build or import PoB, edit act skills and notes, add an alternative passive tree, then share a Mirror build link or standard PoB code with friends and guide readers.",
+  "inLanguage": "en",
+  "url": "https://mirror.kalandraeye.com/en/guide/build-share.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://mirror.kalandraeye.com/en/guide/build-share.html"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "text/markdown",
+    "contentUrl": "https://mirror.kalandraeye.com/en/guide/build-share.md"
+  },
+  "keywords": [
+    "share leveling build",
+    "PoB sharing",
+    "Mirror build link",
+    "custom build guide",
+    "POE2 leveling build",
+    "passive planning",
+    "act skill setups"
+  ],
+  "image": [
+    "https://mirror.kalandraeye.com/shots/guides/campaign/en/poe2-build-editor.webp",
+    "https://mirror.kalandraeye.com/shots/guides/campaign/en/poe2-share-import.webp"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Mirror",
+    "url": "https://mirror.kalandraeye.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Mirror",
+    "url": "https://mirror.kalandraeye.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://mirror.kalandraeye.com/assets/logo.png"
+    }
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Mirror",
+    "url": "https://mirror.kalandraeye.com/en/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Mirror",
+      "item": "https://mirror.kalandraeye.com/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://mirror.kalandraeye.com/en/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How to Make and Share a Leveling Build in Mirror",
+      "item": "https://mirror.kalandraeye.com/en/guide/build-share.html"
+    }
+  ]
+}
+</script>
+  <link rel="alternate" type="text/markdown" href="https://mirror.kalandraeye.com/en/guide/build-share.md" title="Markdown" />
+  <!-- Google Analytics 4 -->
+  <script>
+    window.GA_ID = "G-CYBLTV2J69";
+    if (window.GA_ID && window.GA_ID.indexOf("G-") === 0) {
+      var gaScript = document.createElement("script");
+      gaScript.async = true;
+      gaScript.src = "https://www.googletagmanager.com/gtag/js?id=" + window.GA_ID;
+      document.head.appendChild(gaScript);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag("js", new Date());
+      gtag("config", window.GA_ID);
+    }
+  </script>
+</head>
+<body>
+  <div class="bg-fx">
+    <div class="aurora a1"></div><div class="aurora a2"></div>
+    <div class="grid-lines"></div>
+    <div class="embers" id="embers"></div>
+  </div>
+
+  <nav class="nav" id="nav" lang="en">
+    <div class="wrap nav-inner">
+      <a class="brand" href="/en/">
+        <img src="/assets/logo.png" alt="Mirror" />
+        <span><span class="cn">Mirror</span>
+          <span class="en">Mirror for POE1 &amp; POE2</span></span>
+      </a>
+      <div class="nav-links">
+        <a class="link" href="/en/client.html"><span>Client</span></a>
+        <a class="link" href="/en/web.html"><span>Web</span></a>
+        <a class="link" href="/en/guide/"><span>Guides</span></a>
+        <a class="btn btn-gold" href="/en/download.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg><span>Download</span></a>
+        <a class="link" href="/en/about.html"><span>About</span></a>
+        <div class="lang-switch">
+          <a href="/guide/build-share.html" hreflang="zh-Hans" lang="zh-Hans">简体</a>
+          <a href="/en/guide/build-share.html" hreflang="en" lang="en" aria-current="true" class="on">EN</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+<main class="prose-page"><div class="wrap">
+<h1 id="how-to-make-and-share-a-leveling-build-in-mirror">How to Make and Share a Leveling Build in Mirror</h1>
+<p>A build guide may be a good starting point, but you might want to change a support to one you already have, add a transition reminder, or keep track of a skill swap for a particular act. Then you may want to send that version to a friend.</p>
+<p>A custom Mirror build brings together <strong>act skills, short notes and main or alternative passive plans</strong>. Start by copying a built-in build or importing the author's PoB rather than entering everything from scratch.</p>
+<p>This guide uses POE2 examples. POE1 has its own build list and data; do not mix gems or trees between the two games.</p>
+<h2 id="1-choose-a-starting-point">1. Choose a starting point</h2>
+<h3 id="copy-a-built-in-build">Copy a built-in build</h3>
+<p>Open <strong>Builds</strong>, find a suitable built-in entry and click <strong>Copy to my builds</strong>. Edit the copy in your own list.</p>
+<p>The built-in version remains unchanged, so you can distinguish it from your modifications.</p>
+<h3 id="import-an-existing-pob">Import an existing PoB</h3>
+<p>Click <strong>Import</strong>, paste a supported PoB share link or code, and confirm the trees, act defaults and equipment choice. See the <a href="/en/guide/pob-import.html">PoB import tutorial</a> for supported hosts and the complete flow.</p>
+<h3 id="start-a-new-build">Start a new build</h3>
+<p>Click <strong>+ New Build</strong>, select the class or ascendancy, then add its name, skills and passives.</p>
+<p>For a first attempt, copying or importing is usually easier. Change one or two things you actually need, then check them, rather than trying to enter an entire finished guide at once.</p>
+<blockquote>
+<p>New, copied and imported builds all use custom-build slots. Built-in entries do not. If an action is unavailable, check the capacity message on the page.</p>
+</blockquote>
+<h2 id="2-give-it-a-recognizable-name">2. Give it a recognizable name</h2>
+<p>The name should help you and the recipient find the right version. A playstyle plus a purpose is usually enough, for example:</p>
+<ul>
+<li>Cold leveling - campaign transition</li>
+<li>Minion leveling - budget</li>
+<li>Bow leveling - before core item</li>
+</ul>
+<p>Use the general note to record the source, intended version and key conditions. If it is based on someone else's guide, retain the author and source link and explain your changes. An edited copy should not be presented as an entirely original guide.</p>
+<h2 id="3-organize-skills-and-notes-by-act">3. Organize skills and notes by act</h2>
+<p>Select each act tab in the editor and check the active skills, supports and group purposes. Add groups when needed and use short descriptions such as clearing, single target, movement or resource maintenance.</p>
+<figure class="guide-figure">
+<picture><source type="image/avif" srcset="/shots/guides/campaign/en/poe2-build-editor.avif"><img src="/shots/guides/campaign/en/poe2-build-editor.webp" width="900" height="760" loading="lazy" decoding="async" alt="English POE2 build editor with main and alternative trees, act tabs, a chapter note and active-support skill groups"></picture>
+<figcaption>POE2 act-based build editor: passive plans at the top, then act tabs, a note and skill groups. Imported builds with named PoB skill setups also have setup-selection controls.</figcaption>
+</figure>
+<p>Useful act notes explain actions and conditions:</p>
+<ul>
+<li>Which transition skill to keep for now.</li>
+<li>What must be acquired before a swap.</li>
+<li>Whether a boss calls for a support change.</li>
+<li>Which detail needs checking in the original guide.</li>
+</ul>
+<p>Do not present an expensive finished setup as mandatory for a character just entering maps.</p>
+<h3 id="builds-with-named-skill-setups">Builds with named skill setups</h3>
+<p>Choose the setup under <strong>Edit skill setup</strong>, then use <strong>Default skill setup for this chapter</strong> to decide what each act displays.</p>
+<p>Several acts can reference one setup. To change only one act, use <strong>Duplicate setup</strong> and assign that act to the copy. Otherwise, edits affect every act referencing the shared setup.</p>
+<h3 id="builds-with-independent-act-configurations">Builds with independent act configurations</h3>
+<p>Edit the skills directly in the relevant act tab. When you first open an unconfigured later act, the editor may use an earlier configuration as a starting point. Check it and make the changes that act needs.</p>
+<p>See <a href="/en/guide/campaign-skills.html">act defaults and skill setups</a> for the full example.</p>
+<h2 id="4-add-main-and-alternative-passive-plans">4. Add main and alternative passive plans</h2>
+<p>Select a class or ascendancy, then open <strong>Passives</strong>. Inspect or change the nodes, and click <strong>Save</strong> inside the tree window to apply the plan.</p>
+<p>After configuring the main tree, you can add an <strong>Alt tree</strong>. It starts as a copy of the main plan so you only need to change the differences. Give it a useful name such as “After respec.”</p>
+<p><strong>Main and alternative trees are choices for the player, not two stages that automatically switch at a level.</strong> Record the actual transition condition in a note instead of inventing a level the author never specified.</p>
+<p>If the source already has staged passive routes, the editor opens the main plan's final stage. Saving that tree reduces the main plan to a single stage. Preserve an original copy first if you want to keep its existing progression.</p>
+<p>Clearing the main tree also removes the alternative. To adjust only the later plan, edit the alternative rather than clearing the main one.</p>
+<h2 id="5-check-it-in-game-before-sharing">5. Check it in game before sharing</h2>
+<p>Names and skill edits save automatically. Pause briefly after editing and check for any save error before exporting.</p>
+<p>Try the result yourself:</p>
+<ol>
+<li>Click the build's name in the list to activate it.</li>
+<li>Open the campaign guide and check the current act's skills.</li>
+<li>For named setups, try the arrows and <strong>Back to chapter</strong>.</li>
+<li>If you need an in-game passive plan, check its file and select it in the game.</li>
+</ol>
+<p>This checks that your configuration is selected correctly. It does not establish the build's strength or that every skill, gear requirement and version assumption has been tested.</p>
+<h2 id="6-choose-the-right-sharing-format">6. Choose the right sharing format</h2>
+<p>Open <strong>Export BD</strong> beside the build row. There are two different outputs.</p>
+<h3 id="for-another-mirror-user-create-website-link">For another Mirror user: Create website link</h3>
+<p>Choose <strong>Create website link</strong>, then copy the result.</p>
+<p>The link stores the campaign build as it was when you created it, including chapter notes, skill associations and passive plans. The recipient signs into Mirror and pastes it into <strong>Builds → Import</strong>.</p>
+<figure class="guide-figure">
+<picture><source type="image/avif" srcset="/shots/guides/campaign/en/poe2-share-import.avif"><img src="/shots/guides/campaign/en/poe2-share-import.webp" width="1054" height="227" loading="lazy" decoding="async" alt="English POE2 client with a Mirror website build link pasted into Import; the specific share ID is covered"></picture>
+<figcaption>This is the recipient's import screen, not the link-creation screen. The sender creates and copies the link; the recipient signs in and pastes it here. The share ID is covered in the screenshot.</figcaption>
+</figure>
+<p>Keep these details in mind:</p>
+<ul>
+<li>Creating and importing Mirror links require a Mirror account sign-in.</li>
+<li>A link expires 90 days after creation. The result shows its expiry date, and visits do not extend it.</li>
+<li>Editing your local build does not update an existing link. Create a new link to distribute a new version.</li>
+<li>A recipient's imported build is their own copy. Your later edits do not automatically change it.</li>
+</ul>
+<h3 id="for-a-standalone-pob-user-copy-pob-code">For a standalone PoB user: Copy PoB code</h3>
+<p>Choose <strong>Copy PoB code</strong> and send the standard code to the recipient for the matching game's PoB.</p>
+<p><strong>A Mirror website link cannot be pasted into standalone PoB as a PoB share link.</strong> A standard PoB code is also not an identical substitute for the complete Mirror campaign-build format. Use the Mirror link when you need to preserve Mirror-specific chapter notes and configuration.</p>
+<p>If export reports that a change cannot be represented without losing information, do not send an old code as though it contains the update. Use a Mirror link or check the unsupported change first.</p>
+<h2 id="include-a-few-lines-of-context">Include a few lines of context</h2>
+<p>A link does not replace usage instructions. When sending it to a friend or adding it to a guide, fill in the relevant parts of this short template:</p>
+<pre><code class="language-text">Game and version:
+Intended stage: campaign / before respec / early maps
+Starting requirements:
+When to change skills or select the alternative tree:
+Original author and reference:
+Mirror build link:
+</code></pre>
+<p>Only include conditions you have checked. Remove anything irrelevant instead of inventing requirements or damage figures to make the template look complete.</p>
+<h2 id="common-questions">Common questions</h2>
+<h3 id="copying-failed-was-the-export-created">Copying failed. Was the export created?</h3>
+<p>If the result box already contains a link or code, you can select and copy it manually. Generating the output and writing it to the clipboard are separate operations.</p>
+<h3 id="why-does-opening-the-share-page-not-download-the-whole-build">Why does opening the share page not download the whole build?</h3>
+<p>The share page provides client instructions. The recipient signs in and imports the link in Mirror, rather than downloading the build anonymously from the page.</p>
+<h3 id="does-an-expired-link-remove-the-local-build">Does an expired link remove the local build?</h3>
+<p>No. Expiry does not remove copies already imported. Create a new link if you need to distribute the build again.</p>
+<h3 id="does-sharing-the-build-guarantee-the-same-damage-for-a-friend">Does sharing the build guarantee the same damage for a friend?</h3>
+<p>No. Gear, gem levels, configuration and game versions may differ. You are sharing a build and guidance, not a damage guarantee for every character.</p>
+<hr>
+<p><strong>Continue reading:</strong> <a href="/en/guide/campaign.html">Campaign overlay setup</a> · <a href="/en/guide/pob-import.html">Import PoB links</a> · <a href="/en/guide/campaign-skills.html">Act skill setups</a> · <a href="/en/guide/build-planner.html">In-game passive planning</a></p>
+
+<p class="guide-image-note"><a href="/en/guide/build-share.md" type="text/markdown">Markdown</a></p>
+</div></main>
+
+  <footer lang="en">
+    <div class="wrap">
+      <div class="foot-inner">
+        <a class="brand" href="/en/">
+          <img src="/assets/logo.png" alt="Mirror" style="width:26px;height:26px;border-radius:7px" />
+          <span><span class="cn">Mirror · 魔镜</span></span>
+        </a>
+        <span>© <span id="year">2026</span> Mirror</span>
+      </div>
+      <div class="foot-social">
+        <a class="social-btn discord" href="https://discord.gg/RTqazvQKKE" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.3.5c1.8.4 2.6 1 3.5 1.7a13.3 13.3 0 0 0-4.6-1.1 13.6 13.6 0 0 0-4.6.4c-.5.1-1.2.3-2 .7-.4.2-.7.3-.7.3s.8-.6 2.7-1.1L9 3a19.8 19.8 0 0 0-4.9 1.4C2 8.9 1.3 13.3 1.6 17.6A19.9 19.9 0 0 0 7.7 21l.9-1.3c-1-.3-1.9-.7-2.7-1.2l.6-.4a14.2 14.2 0 0 0 12.2 0l.6.4c-.8.5-1.7.9-2.7 1.2l.9 1.3a19.9 19.9 0 0 0 6-3.4c.5-5-.7-9.3-3.8-13.2zM8.9 15c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6.2 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg>
+          <span>Join Discord</span>
+        </a>
+        <a class="social-btn qq" id="qq-btn" href="#" onclick="copyQQ(event)" title="1057145969">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.395 15.035a39.55 39.55 0 00-.803-2.264l-1.079-2.695c.001-.032.014-.562.014-.836C19.526 4.632 17.351 0 12 0S4.474 4.632 4.474 9.241c0 .274.013.804.014.836l-1.08 2.695a38.97 38.97 0 00-.802 2.264c-1.021 3.283-.69 4.643-.438 4.673.54.065 2.103-2.472 2.103-2.472 0 1.469.756 3.387 2.394 4.771-.612.188-1.363.479-1.845.835-.434.32-.379.646-.301.778.343.578 5.883.369 7.482.189 1.6.18 7.14.389 7.483-.189.078-.132.132-.458-.301-.778-.483-.356-1.233-.646-1.846-.836 1.637-1.384 2.393-3.302 2.393-4.771 0 0 1.563 2.537 2.103 2.472.251-.03.581-1.39-.438-4.673z"/></svg>
+          <span class="qq-label">QQ Group 1057145969</span>
+          <span class="qq-copied">Copied ✓</span>
+        </a>
+      </div>
+      <p class="foot-contact">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        <span>Questions or feedback? Reach out:</span>
+        <a href="mailto:kalandraeye@gmail.com">kalandraeye@gmail.com</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="/assets/shell.js?v=d56964bb7d" defer></script>
+
+</body>
+</html>

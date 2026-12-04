@@ -1,0 +1,2864 @@
+# Mirror Guides
+
+> Complete guide text in all available languages. Each article identifies its canonical HTML URL and language. This file is a reading aid, not a promise of search indexing or AI citation.
+
+---
+
+# How to Show a Passive Plan in POE2's In-Game Planner
+
+> Canonical: https://mirror.kalandraeye.com/en/guide/build-planner.html
+> Language: en
+
+Following a passive screenshot often means switching between the browser and game to work out which branch you are on, which notable comes next and which tree belongs to your post-respec setup.
+
+Mirror can write the selected campaign build to a **`.build` file** for the game's planner. Select that plan in Path of Exile 2 to consult the route on the game's own passive tree.
+
+This guide uses POE2. It explains how to display a plan, **not how to allocate points automatically or run the full PoB interface inside the game**.
+
+## Start with a build that includes passives
+
+You can either:
+
+- Select a built-in build with passives in **Builds**.
+- [Import a supported PoB link or code](https://mirror.kalandraeye.com/en/guide/pob-import.html) and check that it includes a passive tree.
+
+A custom build containing only a few skill groups does not automatically gain a passive route. Add a plan through the build editor's **Passives** control if needed.
+
+![English POE2 passive editor in Mirror, with Common, Weapon I and Weapon II tabs, search and an allocated route](https://mirror.kalandraeye.com/shots/guides/campaign/en/poe2-passive-editor.webp)
+
+Mirror's POE2 passive editor, with common and weapon-set tabs. This is the client editor, not the game's planner. The steps for selecting the plan in game are below.
+
+## 1. Make the build active
+
+Click the build's name in **Builds** and check that it appears in the **Active** bar.
+
+**Importing, opening details and activating a build are different actions.** If you have only inspected the skills or just finished importing, confirm the active selection too.
+
+Mirror attempts to write the supported plan when you select a build. Editing the active build also updates its files. You normally do not need to create JSON files or copy passive node IDs yourself.
+
+## 2. Check the planner files in Mirror
+
+Look for **Build Planner files** below the build list. Expand the list if it is folded, or use **Rescan** to read it again.
+
+Generated files use Mirror's fixed prefix, followed by your build name. For example:
+
+[魔镜] My leveling build.build
+
+A build with an alternative passive plan normally has another file, such as:
+
+[魔镜] My leveling build - Late.build
+
+The prefix remains the same even in the English interface. The build and alternative-plan names help you distinguish the entries.
+
+Seeing a file in this list means it exists in the relevant planner directory. **It does not mean the game has selected it.** That happens in the next step.
+
+If the file section is absent, check that you have run the game, that its Documents folder exists, and that the selected build can produce a supported plan.
+
+## 3. Select the plan in game
+
+In POE2:
+
+1. Press `P` to open the passive tree, or use your custom binding.
+2. Open the blue planner icon at the top left of that interface.
+3. Find the entry matching the file you checked in Mirror.
+4. Select it to view the planned route.
+
+You can now compare your points with the plan on the same game tree, rather than relying only on an external screenshot. **Spending points and deciding when to respec remain your actions.**
+
+If the new entry is missing, close and reopen the planner, then check in Mirror that its file was generated.
+
+## Why might leveling and later trees be separate files?
+
+Some builds cannot follow one uninterrupted route from level 1 to their finished setup. They may need a key item or skill before a respec makes sense.
+
+Mirror can keep a main tree and an alternative tree, writing one file for each. Give the alternative a useful name such as “After respec” and select it manually when you are ready.
+
+Distinguish these two cases:
+
+- **Main and alternative plans:** separate choices, not trees that automatically switch when you gain a level.
+- **Level ranges already present in a source:** some built-in or guide-imported builds carry staged routes, which can be represented by level where supported. Not every PoB has this information.
+
+Several trees in an ordinary PoB import do not automatically constitute a complete leveling progression. They might represent different budgets or playstyles.
+
+## Where are .build files stored?
+
+POE2 normally uses:
+
+```text
+Windows Documents\My Games\Path of Exile 2\BuildPlanner\
+```
+
+This is **not the game installation folder**. The game can be installed on another drive while planner files remain under Documents. With OneDrive folder backup enabled, Documents may be redirected there.
+
+Mirror asks the operating system for the Documents location and looks for the selected game's folder. When checking manually, find the directory the game actually uses, not just any folder named Documents.
+
+## Why can a PoB import succeed but planner export fail?
+
+**A PoB document and an in-game plan are different formats.** Not every piece of information that Mirror retains has an equivalent representation in the game's planner.
+
+Examples include:
+
+- A tree from an older version whose nodes do not match the current game.
+- Gems or skill combinations the planner does not support.
+- Equipment and special configurations that cannot be represented as complete in-game items.
+
+If Mirror reports that planner synchronization did not complete, check the source version and build contents. A successful PoB import does not prove that everything was written into the game, but it also does not mean you must delete the original build and start over.
+
+![English POE1 passive editor with an explicit warning that 34 passives could not be matched](https://mirror.kalandraeye.com/shots/guides/campaign/en/poe1-passive-unmatched.webp)
+
+POE1 compatibility example: “34 passives could not be matched” is visible above the tree. This illustrates where to check a warning, not a fully matched or fully exportable build. Check the source version and configuration when you see one.
+
+## Common questions
+
+### The file is in Mirror but not in the game. What should I check first?
+
+Check the selected game, the Documents folder the game uses, and the planner list you opened. Do not confuse the installation folder with the planner's Documents directory.
+
+### Why does the file name differ slightly from my build name?
+
+Mirror adds its prefix, and long names may be shortened. Use a short, recognizable build name. After renaming, rescan the list and select the corresponding entry in game.
+
+### Does this respec my character, swap skills or buy gear?
+
+No. The planner displays guidance. You make changes to the actual character yourself.
+
+### Can I delete plans I no longer need?
+
+Yes, through **Build Planner files**. The list can also contain files from other sources, marked **not ours**. Check the name and ownership label before removing anything you still use.
+
+### Can I follow these exact in-game steps in POE1?
+
+Mirror also exports supported POE1 campaign plans, but the in-game instructions here are for POE2. The games use separate directories and have different export limitations. Do not treat a POE2 screenshot as POE1 instructions or ignore an export error.
+
+---
+
+**Continue reading:** [Campaign overlay setup](https://mirror.kalandraeye.com/en/guide/campaign.html) · [Import PoB links](https://mirror.kalandraeye.com/en/guide/pob-import.html) · [Act skill setups](https://mirror.kalandraeye.com/en/guide/campaign-skills.html) · [Edit and share builds](https://mirror.kalandraeye.com/en/guide/build-share.html)
+
+---
+
+# How to Make and Share a Leveling Build in Mirror
+
+> Canonical: https://mirror.kalandraeye.com/en/guide/build-share.html
+> Language: en
+
+A build guide may be a good starting point, but you might want to change a support to one you already have, add a transition reminder, or keep track of a skill swap for a particular act. Then you may want to send that version to a friend.
+
+A custom Mirror build brings together **act skills, short notes and main or alternative passive plans**. Start by copying a built-in build or importing the author's PoB rather than entering everything from scratch.
+
+This guide uses POE2 examples. POE1 has its own build list and data; do not mix gems or trees between the two games.
+
+## 1. Choose a starting point
+
+### Copy a built-in build
+
+Open **Builds**, find a suitable built-in entry and click **Copy to my builds**. Edit the copy in your own list.
+
+The built-in version remains unchanged, so you can distinguish it from your modifications.
+
+### Import an existing PoB
+
+Click **Import**, paste a supported PoB share link or code, and confirm the trees, act defaults and equipment choice. See the [PoB import tutorial](https://mirror.kalandraeye.com/en/guide/pob-import.html) for supported hosts and the complete flow.
+
+### Start a new build
+
+Click **+ New Build**, select the class or ascendancy, then add its name, skills and passives.
+
+For a first attempt, copying or importing is usually easier. Change one or two things you actually need, then check them, rather than trying to enter an entire finished guide at once.
+
+> New, copied and imported builds all use custom-build slots. Built-in entries do not. If an action is unavailable, check the capacity message on the page.
+
+## 2. Give it a recognizable name
+
+The name should help you and the recipient find the right version. A playstyle plus a purpose is usually enough, for example:
+
+- Cold leveling - campaign transition
+- Minion leveling - budget
+- Bow leveling - before core item
+
+Use the general note to record the source, intended version and key conditions. If it is based on someone else's guide, retain the author and source link and explain your changes. An edited copy should not be presented as an entirely original guide.
+
+## 3. Organize skills and notes by act
+
+Select each act tab in the editor and check the active skills, supports and group purposes. Add groups when needed and use short descriptions such as clearing, single target, movement or resource maintenance.
+
+![English POE2 build editor with main and alternative trees, act tabs, a chapter note and active-support skill groups](https://mirror.kalandraeye.com/shots/guides/campaign/en/poe2-build-editor.webp)
+
+POE2 act-based build editor: passive plans at the top, then act tabs, a note and skill groups. Imported builds with named PoB skill setups also have setup-selection controls.
+
+Useful act notes explain actions and conditions:
+
+- Which transition skill to keep for now.
+- What must be acquired before a swap.
+- Whether a boss calls for a support change.
+- Which detail needs checking in the original guide.
+
+Do not present an expensive finished setup as mandatory for a character just entering maps.
+
+### Builds with named skill setups
+
+Choose the setup under **Edit skill setup**, then use **Default skill setup for this chapter** to decide what each act displays.
+
+Several acts can reference one setup. To change only one act, use **Duplicate setup** and assign that act to the copy. Otherwise, edits affect every act referencing the shared setup.
+
+### Builds with independent act configurations
+
+Edit the skills directly in the relevant act tab. When you first open an unconfigured later act, the editor may use an earlier configuration as a starting point. Check it and make the changes that act needs.
+
+See [act defaults and skill setups](https://mirror.kalandraeye.com/en/guide/campaign-skills.html) for the full example.
+
+## 4. Add main and alternative passive plans
+
+Select a class or ascendancy, then open **Passives**. Inspect or change the nodes, and click **Save** inside the tree window to apply the plan.
+
+After configuring the main tree, you can add an **Alt tree**. It starts as a copy of the main plan so you only need to change the differences. Give it a useful name such as “After respec.”
+
+**Main and alternative trees are choices for the player, not two stages that automatically switch at a level.** Record the actual transition condition in a note instead of inventing a level the author never specified.
+
+If the source already has staged passive routes, the editor opens the main plan's final stage. Saving that tree reduces the main plan to a single stage. Preserve an original copy first if you want to keep its existing progression.
+
+Clearing the main tree also removes the alternative. To adjust only the later plan, edit the alternative rather than clearing the main one.
+
+## 5. Check it in game before sharing
+
+Names and skill edits save automatically. Pause briefly after editing and check for any save error before exporting.
+
+Try the result yourself:
+
+1. Click the build's name in the list to activate it.
+2. Open the campaign guide and check the current act's skills.
+3. For named setups, try the arrows and **Back to chapter**.
+4. If you need an in-game passive plan, check its file and select it in the game.
+
+This checks that your configuration is selected correctly. It does not establish the build's strength or that every skill, gear requirement and version assumption has been tested.
+
+## 6. Choose the right sharing format
+
+Open **Export BD** beside the build row. There are two different outputs.
+
+### For another Mirror user: Create website link
+
+Choose **Create website link**, then copy the result.
+
+The link stores the campaign build as it was when you created it, including chapter notes, skill associations and passive plans. The recipient signs into Mirror and pastes it into **Builds → Import**.
+
+![English POE2 client with a Mirror website build link pasted into Import; the specific share ID is covered](https://mirror.kalandraeye.com/shots/guides/campaign/en/poe2-share-import.webp)
+
+This is the recipient's import screen, not the link-creation screen. The sender creates and copies the link; the recipient signs in and pastes it here. The share ID is covered in the screenshot.
+
+Keep these details in mind:
+
+- Creating and importing Mirror links require a Mirror account sign-in.
+- A link expires 90 days after creation. The result shows its expiry date, and visits do not extend it.
+- Editing your local build does not update an existing link. Create a new link to distribute a new version.
+- A recipient's imported build is their own copy. Your later edits do not automatically change it.
+
+### For a standalone PoB user: Copy PoB code
+
+Choose **Copy PoB code** and send the standard code to the recipient for the matching game's PoB.
+
+**A Mirror website link cannot be pasted into standalone PoB as a PoB share link.** A standard PoB code is also not an identical substitute for the complete Mirror campaign-build format. Use the Mirror link when you need to preserve Mirror-specific chapter notes and configuration.
+
+If export reports that a change cannot be represented without losing information, do not send an old code as though it contains the update. Use a Mirror link or check the unsupported change first.
+
+## Include a few lines of context
+
+A link does not replace usage instructions. When sending it to a friend or adding it to a guide, fill in the relevant parts of this short template:
+
+```text
+Game and version:
+Intended stage: campaign / before respec / early maps
+Starting requirements:
+When to change skills or select the alternative tree:
+Original author and reference:
+Mirror build link:
+```
+
+Only include conditions you have checked. Remove anything irrelevant instead of inventing requirements or damage figures to make the template look complete.
+
+## Common questions
+
+### Copying failed. Was the export created?
+
+If the result box already contains a link or code, you can select and copy it manually. Generating the output and writing it to the clipboard are separate operations.
+
+### Why does opening the share page not download the whole build?
+
+The share page provides client instructions. The recipient signs in and imports the link in Mirror, rather than downloading the build anonymously from the page.
+
+### Does an expired link remove the local build?
+
+No. Expiry does not remove copies already imported. Create a new link if you need to distribute the build again.
+
+### Does sharing the build guarantee the same damage for a friend?
+
+No. Gear, gem levels, configuration and game versions may differ. You are sharing a build and guidance, not a damage guarantee for every character.
+
+---
+
+**Continue reading:** [Campaign overlay setup](https://mirror.kalandraeye.com/en/guide/campaign.html) · [Import PoB links](https://mirror.kalandraeye.com/en/guide/pob-import.html) · [Act skill setups](https://mirror.kalandraeye.com/en/guide/campaign-skills.html) · [In-game passive planning](https://mirror.kalandraeye.com/en/guide/build-planner.html)
+
+---
+
+# Which PoB Skill Setup Should You Use While Leveling?
+
+> Canonical: https://mirror.kalandraeye.com/en/guide/campaign-skills.html
+> Language: en
+
+A PoB may include starting, transition, budget and finished skill setups. Importing it means those setups have been read, but **choosing the one you should use now still depends on your progress and the author's requirements**.
+
+Mirror lets you choose a default setup for each act and display it in the campaign overlay. You can also browse the other setups beside the game without changing those defaults.
+
+If you have not imported a build yet, start with the [PoB import tutorial](https://mirror.kalandraeye.com/en/guide/pob-import.html). These controls work for POE1 and POE2. The screenshots here use a real POE1 import; the games share the management interface, not their gem or act data.
+
+## Passive trees and skill setups are separate
+
+A passive tree describes allocated nodes. A skill setup describes active and support gems. **Having two passive plans does not limit a build to two skill setups.**
+
+Mirror retains all skill setups from an imported PoB. A setup that is not assigned to any act can still be viewed and edited.
+
+Authors might use names like these:
+
+| Example name | What to check before using it |
+| --- | --- |
+| Early / Starting | Can you obtain the main gems and meet their requirements yet? |
+| Campaign | Does it already assume a particular item or gem? |
+| Transition | What must be ready before replacing the old setup? |
+| Endgame | Is this an initial mapping setup or an expensive finished build? |
+
+These are naming examples, not rules Mirror uses to infer your progression. Read the author's instructions and check what your character actually has.
+
+## 1. Check the default for each act
+
+Open **Builds**, find your custom build and click its edit icon.
+
+Choose an act tab and look at **Default skill setup for this chapter**. That choice controls **what the campaign overlay shows by default when you reach this act**.
+
+For example, an author might supply “Starting,” “Transition” and “Early maps.” Following the guide, you could use:
+
+- Starting for the early acts.
+- Transition once you meet the switching conditions.
+- Early maps as the endgame default.
+
+Adjacent acts can share one setup. There is no requirement to choose a different one for every tab.
+
+If the transition depends on an item rather than an act, do not treat those as equivalent. Keep the earlier setup until you are ready, then update the default.
+
+## 2. Distinguish the act default from the setup you are editing
+
+For builds with named skill setups, the editor has two separate selectors:
+
+- **Default skill setup for this chapter:** what the overlay should show for this act.
+- **Edit skill setup:** which setup you are inspecting or changing below.
+
+To look at the finished setup, select it under **Edit skill setup**. Doing so does not silently change the current act's default to the finished setup.
+
+![English POE1 skill editor showing separate act-default and edit-setup selectors, a setup name and the Duplicate setup and Delete setup buttons](https://mirror.kalandraeye.com/shots/guides/campaign/en/poe1-skill-sets.webp)
+
+POE1 screenshot: the act default is at the top; the setup being edited is selected below. Duplicate setup belongs to that lower section. The selectors serve different purposes.
+
+You can edit the setup's name, main skills, supports and group descriptions. Use names that explain a purpose or condition, such as “Campaign clear,” “Boss swap” or “After core item,” rather than “Setup 1” and “Setup 2.”
+
+## 3. Duplicate first if only one act should change
+
+Suppose Acts 1 and 2 both use the “Starting” setup. Adding a support to it changes what both acts show: they reference **one shared setup**, not two independent copies.
+
+If only Act 2 should gain that support:
+
+1. Select Starting under **Edit skill setup**.
+2. Click **Duplicate setup**.
+3. Rename the copy to something like “Act 2 transition.”
+4. Change the gems in that copy.
+5. Select Act 2 and assign the copy as its default.
+
+Act 1 will keep the original setup, while Act 2 uses the modified one.
+
+Older builds without named skill setups use independent act configurations instead. Not seeing the two selectors above does not by itself mean the build is broken.
+
+## 4. Write down the actual switching conditions
+
+Each act has a note field. The most useful notes describe something you need to do or check in game:
+
+- Which transition skill to keep using for now.
+- Which gem, item or resource requirement must be met before switching.
+- Whether a boss needs a support swap.
+- Which detail needs checking in the author's original guide.
+
+“Keep the starting setup until the required gem is available” is actionable. An invented transition level is not. You do not have to fill every act with text.
+
+## 5. Browse setups temporarily in the overlay
+
+Make the build active and enable the campaign overlay's skill display.
+
+For builds with named setups, the skill area shows a setup name and navigation arrows:
+
+- Use the arrows to cycle through the available setups.
+- Click **Back to chapter** to restore this act's default.
+- Browsing changes what you are viewing, not the saved act default.
+
+The temporary selection survives zone changes within the same act. Changing acts, games or active builds returns to the relevant default.
+
+**Use overlay switching for quick comparisons. To permanently change an act's recommendation, update its default in the main window.**
+
+![POE1 overlay with the skill list collapsed, Act 4 First Lab selected, a 4/19 counter, navigation arrows and Back to chapter](https://mirror.kalandraeye.com/shots/guides/campaign/en/poe1-overlay-collapsed.webp)
+
+POE1 screenshot: the setup selector remains visible even with the skill list collapsed. Use its arrows to browse, or Back to chapter to restore the default.
+
+## 6. Use gem buttons to help with searching
+
+First open the game's searchable gem or shop interface, then click a gem button in the overlay. Mirror sends the corresponding name in the game's language to the search field.
+
+This reduces name lookups between a guide and your game, but you still need to check gem level, quality, attributes, support compatibility and availability.
+
+The button does not buy or equip the gem, and does not guarantee that the current vendor sells it.
+
+## Common questions
+
+### Why does every act use the same setup?
+
+The source might have only one setup, or several acts might intentionally share it. Check all the options under **Edit skill setup** before deciding whether to change the defaults.
+
+### Why can I view the finished setup but not use it yet?
+
+Viewing a setup does not establish that you meet its conditions. Check gem requirements, Spirit or other resources, key items and the author's transition instructions.
+
+### Why did editing one setup change other acts too?
+
+Those acts may reference the same setup. Duplicate it first when you want an independent edit, then assign the copy to the intended act.
+
+### What happens when I delete a setup used by an act?
+
+Acts that referenced it fall back to the first remaining setup. Check those defaults after deletion. The interface asks for confirmation before removing a setup.
+
+### Why are there no setup-switching arrows?
+
+Check whether the active build has named skill setups. Older builds with independent act configurations do not gain that structure just by opening the overlay.
+
+---
+
+**Continue reading:** [Campaign overlay setup](https://mirror.kalandraeye.com/en/guide/campaign.html) · [Import PoB links](https://mirror.kalandraeye.com/en/guide/pob-import.html) · [In-game passive planning](https://mirror.kalandraeye.com/en/guide/build-planner.html) · [Make and share a build](https://mirror.kalandraeye.com/en/guide/build-share.html)
+
+---
+
+# POE2 Campaign Guide: Zone Objectives and Leveling Skills
+
+> Canonical: https://mirror.kalandraeye.com/en/guide/campaign.html
+> Language: en
+
+You enter a new zone and wonder where to go next. Your browser guide is already on the next act, while your character is still finishing the previous one. And the build you found has another page of skills to keep track of.
+
+Mirror's campaign overlay puts two things beside the game: **what to do in the current zone, and which skills your selected build uses in this act.** Objectives follow your location; skill recommendations come from a built-in build or one you import.
+
+This guide gets the overlay working first. If you already have a PoB share link, continue with the [PoB import tutorial](https://mirror.kalandraeye.com/en/guide/pob-import.html).
+
+> These steps use Path of Exile 2 on Windows. Mirror also has a ten-act POE1 campaign guide, but each game uses its own zones, objectives, gems and builds. Select the correct game before you start.
+
+## 1. Start Mirror and select your game
+
+Install Mirror from the [download page](https://mirror.kalandraeye.com/en/download.html). At the top of the main window, open the selector showing the game, realm and league. Choose POE2 and your realm, then enter the game with your character.
+
+Mirror automatically looks for the selected game's log. Normally, you do not need to locate a log file or copy its contents anywhere.
+
+If the game is not detected, go to **Settings → Game Directory**, click **Choose**, and select the game's **installation folder**. For an installation at `D:\Games\Path of Exile 2`, choose that folder, not its `logs` subfolder.
+
+This is where the game is installed. The Windows Documents folder used by the [in-game build planner](https://mirror.kalandraeye.com/en/guide/build-planner.html) is a separate location.
+
+## 2. Turn on the campaign overlay
+
+Click the floating Mirror icon beside the game to open its control panel, then enable the campaign guide. Right-clicking the icon opens component management directly.
+
+Move the overlay somewhere that does not cover your character, skill bar or minimap. Its component settings let you adjust opacity, font size and whether skill groups are shown.
+
+Aim for something you can read at a glance. The overlay shows information for **your current zone**, rather than trying to fit an entire act on screen.
+
+![English POE2 campaign overlay in The Grelwood, showing zone objectives and seven expanded skill groups](https://mirror.kalandraeye.com/shots/guides/campaign/en/poe2-overlay-expanded.webp)
+
+POE2 screenshot: zone objectives at the top, the selected build's skills below. This demonstrates the display, not that the character already meets every skill's requirements.
+
+When you only need the objectives, click the **Skills** heading to collapse the skill list. You do not have to turn off the whole guide.
+
+![English POE2 overlay in The Grelwood with its skill list collapsed and zone objectives still visible](https://mirror.kalandraeye.com/shots/guides/campaign/en/poe2-overlay-collapsed.webp)
+
+With skills collapsed, the objectives remain visible in a shorter panel. Expand the list again whenever you want to check your links.
+
+## 3. Read the current zone's objectives
+
+When you enter a supported campaign zone, the overlay shows a short guide: who to talk to, what to kill or collect, and where to head next.
+
+Read the priority objectives first, then decide whether to complete the optional ones:
+
+- **Priority objectives:** story progression and important rewards or unlocks prioritized by the guide.
+- **Optional objectives:** content you can choose to do depending on your leveling goals.
+- **Reward reminders:** prompts to check a reward, not confirmation that Mirror has detected whether you claimed it.
+
+These categories express the guide's leveling priorities, not the game's mandatory quest flags. Skip anything you have already completed.
+
+**This is a zone-aware guide, not automatic navigation or quest-completion detection.** You still find exits and navigate the map yourself.
+
+## 4. Choose an active build
+
+Objectives answer “where do I go?” A build's skill groups answer “what do I use in this act?” You can use both together, or just follow the objectives.
+
+For a first try, choose a built-in build:
+
+1. Open **Builds** in the main window's sidebar.
+2. Find your class and ascendancy in the built-in list.
+3. Use **Show skills** to check its act-by-act setups and notes.
+4. Click the build's name to make it active.
+
+The **Active** bar should show the build you selected. **Opening the details is not the same as activating it.** If the overlay has no skills, first check that a build is actually selected.
+
+To use your own guide, click **Import**. Mirror accepts PoB share links from several hosts; see [how to import a PoB link](https://mirror.kalandraeye.com/en/guide/pob-import.html).
+
+## 5. Use the skill recommendations in game
+
+Once a build is active, the campaign overlay shows the skills configured for the current act. Use them to check your main and support gems rather than copying an endgame setup before you are ready.
+
+For an imported build with multiple named skill setups, use the arrows to browse them and **Back to chapter** to return to the act's default. The [skill setup tutorial](https://mirror.kalandraeye.com/en/guide/campaign-skills.html) explains how to choose those defaults.
+
+To find a gem by name, first open an appropriate searchable gem or shop interface in the game, then click its gem button in the overlay. Mirror sends the name in the game's language to the search field. **It helps with searching; it does not buy, cut or equip gems.**
+
+## A simple routine for each new zone
+
+Check three things as you move through the campaign:
+
+1. Which priority objectives and reward reminders are listed here?
+2. Does this act call for a skill change?
+3. If you have passive points to spend, what does your selected in-game plan show?
+
+Objectives, skills and passives each have a useful place to look, without putting a whole build guide in one panel.
+
+## POE1: the same overlay, with its own ten-act guide
+
+After switching to POE1, the overlay uses POE1 objectives, zones and gems. This screenshot shows Act 4 objectives alongside the selected skill setup.
+
+![POE1 overlay with English Act 4 objectives, an optional crafting recipe and the Act 4 First Lab skill setup selector](https://mirror.kalandraeye.com/shots/guides/campaign/en/poe1-overlay-collapsed.webp)
+
+POE1 screenshot: objectives and an optional crafting recipe above a collapsed skill list. The setup name “Act 4 First Lab” comes from this PoB. The captured zone label retains the text supplied by the game session.
+
+The same controls for enabling the overlay, collapsing skills and activating a build apply to POE1. The objectives and gem recommendations remain game-specific.
+
+## Common questions
+
+### Why has the guide not updated to my current zone?
+
+Check that Mirror has the correct game selected. In **Settings → Game Directory**, confirm that it found the right installation, or choose that folder manually. Then change zones in the game and check again.
+
+Some zones may not have a guide entry. A missing entry alone is not a reason to reinstall Mirror.
+
+### Why do objectives appear but no skills?
+
+Check that a build is active, the overlay's skill-group display is enabled, and the build has skills for this act. Zone objectives do not require a selected build, so seeing objectives alone is possible.
+
+### Why did the skills stay the same after I changed zones?
+
+Changing zones is not necessarily changing acts. A build usually keeps the same setup through an act, and adjacent acts may also share one setup.
+
+### Can I edit a built-in build?
+
+Use **Copy to my builds**, then edit your copy. You do not need to recreate it from scratch. See [making and sharing a leveling build](https://mirror.kalandraeye.com/en/guide/build-share.html).
+
+---
+
+**Continue reading:** [Import PoB links](https://mirror.kalandraeye.com/en/guide/pob-import.html) · [Act skill setups](https://mirror.kalandraeye.com/en/guide/campaign-skills.html) · [In-game passive planning](https://mirror.kalandraeye.com/en/guide/build-planner.html) · [Make and share a build](https://mirror.kalandraeye.com/en/guide/build-share.html)
+
+---
+
+# Getting Started with Path of Exile: Downloads, Essential Tools, and Trading
+
+> Canonical: https://mirror.kalandraeye.com/en/guide/international-starter.html
+> Language: en
+
+Alongside the game client, a loot filter, a price checker, and a trading interface are useful additions to your setup. This guide covers downloads, essential tools, and reference sites for both Path of Exile 1 and Path of Exile 2.
+
+We develop Mirror, which is used for the price-checking, filter, and trading examples below.
+
+## 1. Create an account and download the game
+
+- [Path of Exile 1: pathofexile.com](https://www.pathofexile.com/)
+- [Path of Exile 2: pathofexile2.com](https://pathofexile2.com/)
+
+Use **Create Account** on the relevant official site, then download the client. Check the site's current access requirements before purchasing anything.
+
+![Path of Exile 1 website header with Create Account at the upper left and the PC client entry at the right](https://mirror.kalandraeye.com/shots/guides/international-starter/poe1-entry.webp)
+
+POE1: Create Account is at the upper left. Use the PC button for the Windows client.
+
+![Path of Exile 2 Downloads page with a Windows installer button](https://mirror.kalandraeye.com/shots/guides/international-starter/poe2-download.webp)
+
+POE2: choose Windows on the official [download page](https://pathofexile2.com/download).
+
+For a first character, consider the current league's standard, non-hardcore mode. If you want to trade with other players, do not select Solo Self-Found (SSF).
+
+## 2. Essential tools
+
+Price checking, loot filters, trading, and regex searches often involve separate tools. Mirror brings most of these into one app and supports both POE1 and POE2.
+
+[Download Mirror](https://mirror.kalandraeye.com/en/download.html), then select your game, realm, and language.
+
+### Price checking
+
+With Mirror running, hover over an item in the game and press `Ctrl` + `E` to open the price-check overlay. Review its modifiers and search for comparable listings.
+
+![Mirror's English price-check overlay with selected modifiers, minimum values, and search controls](https://mirror.kalandraeye.com/shots/guides/international-starter/en/price.webp)
+
+The price-check overlay lets you select modifiers and adjust their minimum values.
+
+Mirror automatically selects some high-value modifiers. If you are unfamiliar with an item's modifiers, you can search using the default selection.
+
+### Loot filters
+
+A loot filter changes item labels, highlights useful drops, and hides items you no longer need. Start with a leveling filter, then switch to a stricter version as your gear and farming speed improve.
+
+Mirror provides a filter installation option in the client. You can also download filter files manually from the [filter page](https://trade.kalandraeye.com/filters).
+
+![Mirror's English filter page with game selection and Leveling, Atlas, and Speed filter versions](https://mirror.kalandraeye.com/shots/en/web-filter.webp)
+
+Select your game, then choose a filter version. This screenshot shows POE2.
+
+After installation, select the filter in the game's settings to enable it. The client's one-click installation requires sign-in and an active plan; manual filter downloads are also available.
+
+### Mirror Market
+
+[Mirror Market](https://trade.kalandraeye.com/) lets you search for equipment by category, modifiers, and budget.
+
+Once you select an item category, it removes modifiers that cannot appear on that category. This narrows the list before you add your search conditions.
+
+For example, to find a ring with life and resistances:
+
+1. Select your game, realm, and league.
+2. Choose rings and add life and resistance requirements.
+3. Set minimum values and a maximum price, then search.
+4. Check the item's attributes and requirements before contacting the seller.
+
+![Mirror Market's English search form with item categories, price limits, and modifier filters](https://mirror.kalandraeye.com/shots/guides/international-starter/en/market.webp)
+
+The market search form. This screenshot shows a weapon search; select the appropriate category for rings.
+
+Mirror Market uses official trade data. Keep the Mirror client running while searching.
+
+### Other tools
+
+Mirror also includes market prices, currency exchange ratios, regex tools, quick-reference images, timers, and profit tracking. See the [client overview](https://mirror.kalandraeye.com/en/client.html) for feature availability in each game.
+
+## 3. Useful websites
+
+### poe.ninja: popular classes and builds
+
+[poe.ninja](https://poe.ninja/)
+
+You can check market prices in Mirror. Use poe.ninja to explore popular classes, skills, and builds, or inspect individual characters' equipment, gems, and passive trees.
+
+![poe.ninja's English Builds page with league selection and ascendancy class distribution](https://mirror.kalandraeye.com/shots/guides/international-starter/en/ninja-builds.webp)
+
+The [Builds page](https://poe.ninja/poe1/builds): choose a league and class, then filter by skill. Switch games at the top.
+
+### PoEDB: items, skills, and modifiers
+
+[POE1 database](https://poedb.tw/us/) · [POE2 database](https://poe2db.tw/us/)
+
+Look up item bases, uniques, skills, monsters, and modifiers. For crafting or item evaluation, the modifier tables show which modifiers can appear, their tiers, required item levels, value ranges, and weights.
+
+![PoEDB's English ring modifier table with maximum life tiers, item levels, roll ranges, and weights](https://mirror.kalandraeye.com/shots/guides/international-starter/en/poedb-modifiers.webp)
+
+On the [ring modifier page](https://poedb.tw/us/Rings#ModifiersCalc), click a modifier to see its available tiers.
+
+Screenshots illustrate the interfaces; league names, versions, and prices shown are not live data. Click an image to enlarge it.
+
+---
+
+**Related guides:** [Price checking](https://mirror.kalandraeye.com/en/guide/price-check.html) · [Installing a loot filter](https://mirror.kalandraeye.com/en/guide/loot-filter.html) · [Using Mirror Market](https://mirror.kalandraeye.com/en/guide/market.html)
+
+---
+
+# How to install a loot filter
+
+> Canonical: https://mirror.kalandraeye.com/en/guide/loot-filter.html
+> Language: en
+
+Most of what drops in a Path of Exile 2 map is not worth picking up. A loot filter determines **what appears on the ground and what is never drawn at all**, and can attach an alert sound and a beam to items that matter.
+
+It is the highest-return configuration in the game: set up once, and every subsequent map is quieter.
+
+## What we publish
+
+We do not write filter rules. We redistribute **[NeverSink's](https://github.com/NeverSinkDev)** — the version this community settled on, under the MIT licence. What we do is tune it to current economy data and divide it three ways:
+
+| Which one | When it fits |
+|---|---|
+| **Pushing** | From act one through to T15 maps. Shows more, to avoid missing anything |
+| **Farming** | The T15 stage: upgrades, currency, and the pieces a build still lacks |
+| **Speed** | Once the build is complete. Only genuinely valuable items remain; the floor is markedly cleaner |
+
+Each also comes in a **version with alert sounds**, announcing high-value drops.
+
+⚠️ Sound versions are Path of Exile 2 only. POE1 has no custom alert sounds, so those entries simply don't appear.
+
+**All three can be installed at once** and switched in game at any time, so no decision is required up front: use Pushing while levelling, then move to Farming once maps are running.
+
+## Method one: one-click install from the client (recommended)
+
+Open the Mirror client → **Filters** → pick one → install.
+
+The client performs two operations: writing it into the game folder, and pushing it to your GGG account so that it is available when you log in from another machine. The in-game name takes the form `Mirror - Pushing`, with the sound version named `Mirror - Pushing Sounds`.
+
+The client then tracks the version: on an upstream update, an interface-language change or a sound-pack swap, it will prompt a reinstall.
+
+> Checking whether a new version exists requires no account. **Installing** requires you to be signed in with a membership. The two are handled separately: the filter files themselves are free, as described below.
+
+## Method two: place the file manually
+
+If you would rather not sign in, or simply wish to try one, download the file directly:
+
+**[trade.kalandraeye.com/en/filters](https://trade.kalandraeye.com/en/filters)**
+
+All three, together with their sound versions, are freely available. Place the file in:
+
+```
+Documents/My Games/Path of Exile 2/
+```
+
+⚠️ If OneDrive backup is enabled, `Documents` may have been redirected elsewhere. Rely on what the game recognises rather than a manually constructed path.
+
+The sound pack's mp3 files go in that same folder.
+
+## Switching in game
+
+`Esc` → **Options** → **UI** → pick it from the dropdown.
+
+Each installed filter appears as an option. Switching takes effect immediately; no restart is required.
+
+## When to change
+
+- **Too much on the floor to read** → move toward Speed
+- **You feel like you're missing things** → move toward Pushing
+- **League start** → Pushing, then Farming once T15 is steady
+- **Upstream updated** → the client will say so; if you installed by hand, check the download page now and then
+
+## Common problems
+
+**Installed, but nothing changed.** Confirm the game has it selected (the three steps above). A filter never activates on its own; it must be chosen in Options.
+
+**No alert sounds.** The mp3 files must reside in the same folder as the filter. We also layer an *optional* alert sound, so a missing file never silences an entire rule; the rule in question may simply not have triggered.
+
+**Is there a ban risk?** Loot filters are **an officially supported feature**; the dropdown in the Esc menu is provided by the game itself. A filter is a text file and does not touch the game process.
+
+---
+
+**Next**: [What is this item worth](https://mirror.kalandraeye.com/en/guide/price-check.html) · [Using Mirror Market](https://mirror.kalandraeye.com/en/guide/market.html)
+
+---
+
+# Using Mirror Market
+
+> Canonical: https://mirror.kalandraeye.com/en/guide/market.html
+> Language: en
+
+The difficulty with the official trade site is not a lack of features but an excess of entries: a single dropdown holds thousands of modifiers, the vast majority of which cannot roll on the item class in question.
+
+Mirror Market does one thing: **the form narrows with the item**. Select a bow and the modifier pool reduces to the 55 a bow can roll, the filters to 32. The question of which dropdown holds the entry you need no longer arises.
+
+Open it at [trade.kalandraeye.com](https://trade.kalandraeye.com/en).
+
+## Prerequisite: the client must be running
+
+Market search and character try-on **require the Mirror client to be running**. The [loot filters](https://mirror.kalandraeye.com/en/guide/loot-filter.html) and the regex generator on the same site do not; those work from the browser alone.
+
+The reasons for that dependency:
+
+- **Searches use your own official trade session.** Every search, page turn and seller contact is issued by the client on your machine, under your account and your IP. Our servers issue **no requests at all** to the official trade API; this is a compliance requirement.
+- **Character try-on runs Path of Building itself**, rather than our own implementation of its damage formulas. That engine resides in the client process and cannot be hosted in a browser.
+
+The page connects to your local client automatically on first load. If the connection fails, a “connect client” button appears; pressing it brings the client to the foreground, starting it if it is not already running.
+
+## Searching for something
+
+1. Pick an **item class** at the top (bow, wand, ring…)
+2. The modifier pool and filters narrow to that class
+3. Add conditions: required modifiers, minimum values, a price ceiling, sockets, level and so on
+4. Search
+
+Name search accepts all three languages: an item name entered in English, Simplified or Traditional Chinese will match. The same item often carries substantially different names across realms (“Headhunter” versus <span lang="zh-Hant">獵首</span>), so no prior translation is needed.
+
+## Switching realms
+
+One dropdown at the top: Global, China, Taiwan. When you switch:
+
+- The league list refetches for that realm (each has its own leagues)
+- Base names are rewritten into that realm's language
+
+⚠️ Traditional and Simplified Chinese are **not a script conversion of each other** here. Waystone is <span lang="zh-Hans">引路石</span> in one and <span lang="zh-Hant">換界石</span> in the other; Precursor Tablet is <span lang="zh-Hans">石板</span> vs <span lang="zh-Hant">碑牌</span>; Trial Coin is <span lang="zh-Hans">巨灵币</span> vs <span lang="zh-Hant">巨靈之幣</span>. Switching realm isn't flipping a toggle — it swaps the whole name catalogue.
+
+## Sorting: two groups, and they aren't the same thing
+
+There are two sets of sorting controls, and they do genuinely different jobs:
+
+**GGG's sort** (price, DPS, level and so on) determines **which hundred of the three thousand are returned**. Changing it re-runs the search, because the top 100 depends on the sort key. Reaching results beyond number 100 requires changing the sort key and searching again; there is no other route.
+
+**Local sort** (ΔDPS, ΔEHP, value-per-currency) only re-orders **the ten already fetched**. These are computed against your character and can therefore only operate on data already retrieved.
+
+⚠️ The two groups are deliberately **not rendered as one row of identical buttons**, to avoid “best value” being read as a conclusion about the whole market when it applies only to the ten retrieved.
+
+## Character try-on
+
+Once a character is loaded, every listing reports the resulting change in DPS and effective health.
+
+⚠️ One point must be understood: **Path of Building applies no penalty for unmet attribute requirements.** A weapon you lack the Strength to equip will still report +40% DPS. The page therefore flags “cannot equip” separately — that is not a footnote, it is the conclusion.
+
+⚠️ Note also: the passive tree on the character page is clickable, but changes **exist only within the page** and are not reflected in the DPS figure. The tree is currently an interactive viewer. To carry it into the game, use “sync to game”: it writes a `.build` file, and pressing `P` in game draws the route.
+
+## Live search
+
+After a search you may subscribe to it: new listings matching the query are delivered automatically, without manual refreshing.
+
+The subscription is held by the client (the handshake requires your session), so **closing the page ends it**. At league start, or when pursuing a scarce item, this is considerably more effective than repeated manual searching.
+
+## Contacting sellers and hideout links
+
+Result rows carry both buttons.
+
+⚠️ **Buttons for offline sellers are not disabled**, deliberately. In practice nearly every hideout token belongs to an offline seller, so disabling them would render the feature permanently unusable.
+
+The technical reason: GGG issues these tokens with a 300-second lifetime, while a listing typically remains on screen for hours. The page therefore never stores the value; it is fetched and posted at the moment of the click.
+
+## Saving and sharing
+
+Searches can be saved into folders and published as a shared snapshot. **Share pages require no login and no client** — the recipient simply opens the link. Being able to view is not the same as being able to search.
+
+---
+
+**Next**: [What is this item worth](https://mirror.kalandraeye.com/en/guide/price-check.html) · [Installing a loot filter](https://mirror.kalandraeye.com/en/guide/loot-filter.html)
+
+---
+
+# How to Import PoB Links into Mirror
+
+> Canonical: https://mirror.kalandraeye.com/en/guide/pob-import.html
+> Language: en
+
+Build authors often put a Path of Building link in a video description, forum post or written guide. You do not need to enter every gem and passive from its screenshots by hand.
+
+**Paste a supported PoB share link into Mirror's Import box, inspect the build, and choose how to use it through the campaign.** Standard PoB codes work too.
+
+This imports a guide build into **Builds**. It does not fetch the character on your game account: importing a build for leveling and loading your own character for analysis are different operations.
+
+## Supported hosts and input formats
+
+The import box accepts these sources:
+
+| Source | Supported share URL form |
+| --- | --- |
+| pobb.in | `pobb.in/<share-id>` or its `/pob/<share-id>` address |
+| pob.codes | `pob.codes/b/<share-id>` |
+| PoEDB | `poedb.tw/pob/<share-id>` |
+| POE2DB | `poe2db.tw/pob/<share-id>` |
+| Pastebin | `pastebin.com/<share-id>` or its raw address |
+| PoB code | The complete build code supplied by the author |
+| Mirror share link | `trade.kalandraeye.com/bd/<share-id>` |
+
+These are URL patterns, not working example builds. Copy the author's **complete HTTPS link**, including the share ID.
+
+There are also distinct import routes:
+
+- **Import:** for PoB codes, supported PoB share links and Mirror's own build links.
+- **Import from maxroll:** a separate POE2-only action for supported maxroll build-guide pages.
+- **An ordinary guide page:** not automatically a PoB link just because it describes a build.
+
+If a written guide contains a PoB link, open the guide and copy that share link, rather than the article's URL.
+
+## 1. Select the build's game
+
+Open the game, realm and league selector at the top of Mirror's main window. Choose POE1 or POE2 as appropriate, then open **Builds** in the sidebar.
+
+The games use separate classes, gems and passive data. If Mirror reports a game mismatch, switch games instead of trying to edit the link.
+
+Check the author's stated game version too. **Reading an old build does not establish that it still works in the current league, or that its old passive tree can be exported to the current game's planner.**
+
+## 2. Paste the link and click Continue
+
+1. Click **Import** in the Builds page.
+2. Paste the complete PoB share link or code.
+3. Click **Continue** and wait for Mirror to read it.
+
+The next step presents the choices available in that build. Some have a single skill setup; others include several trees and equipment sets.
+
+![English POE1 build import box with a PoEDB PoB link and the Continue button; its share ID is covered](https://mirror.kalandraeye.com/shots/guides/campaign/en/poe1-pob-import.webp)
+
+POE1 screenshot: paste the PoEDB PoB link into Import, then click Continue. The specific share ID is covered here; use the complete link provided by the author.
+
+**Importing a PoB code or a supported external PoB link does not itself require a Mirror account.** Importing Mirror's own share links does require signing in.
+
+## 3. Check the final tree and select an additional tree when required
+
+The preview shows **Final passive tree**. Mirror currently uses the last tree in the source list as the final tree. If there is more than one tree, **you must also select one of the remaining trees before importing**.
+
+- One tree: it is used directly.
+- Two trees: the additional tree is selected automatically; check its name.
+- Three or more trees: choose an **Additional passive tree**. Leaving it unselected keeps **Import BD** disabled.
+
+![English POE1 import preview with an additional passive tree selected, chapter skill defaults, an equipment setup and an enabled Import BD button](https://mirror.kalandraeye.com/shots/guides/campaign/en/poe1-pob-options.webp)
+
+POE1 preview with the additional tree and equipment selected, so Import BD is available. The chapter defaults can be changed before importing. POE2 uses the same selection flow with its own act options.
+
+Read the author's tree names and conditions, not just the point counts. A tree might be for leveling, before a respec or after acquiring a particular item. Multiple trees are not necessarily consecutive leveling stages.
+
+The main and additional trees become **two alternative plans**. Mirror does not infer a mandatory respec level from their names.
+
+To display a supported plan in the game's tree, follow the [build planner tutorial](https://mirror.kalandraeye.com/en/guide/build-planner.html) after importing.
+
+## 4. Choose a default skill setup for each act
+
+This is the step worth checking carefully if you want to level with the build.
+
+With a single skill setup, every act uses that setup. With several setups, use **Chapter skills** to decide which one each act should display by default:
+
+- Choose an appropriate starting setup for early acts.
+- Move to later setups when the author's requirements are met.
+- For endgame, distinguish an initial mapping setup from an expensive finished build.
+
+Several acts can share the same setup. There is no need to assign different ones just to fill every field.
+
+**All skill setups are retained.** Even a setup that is not an act default can still be browsed in the campaign overlay.
+
+If the author supplied only an endgame setup, Mirror cannot invent a reliable leveling guide from it. Read the author's leveling instructions or add your own transition setup after importing. See [act defaults and skill setups](https://mirror.kalandraeye.com/en/guide/campaign-skills.html).
+
+## 5. Choose equipment and finish importing
+
+A PoB may contain leveling, budget, finished or other equipment sets. When **Equipment setup** appears, choose the set you actually intend to follow.
+
+Do not assume the last equipment set is always the character's endgame gear. Authors sometimes save sets for other purposes.
+
+After checking trees, skills and equipment, click **Import BD**. The build will appear in your list. Give it a recognizable name if needed, such as “Lightning leveling - transition,” so you can distinguish it from other versions.
+
+**Importing does not automatically make the build active.** Click its name in the list and confirm that the **Active** bar shows it.
+
+## 6. View it in the campaign overlay
+
+Back in game, use the floating Mirror icon to enable the campaign guide and make sure its skill display is enabled. The overlay can then show the default setup associated with your current act.
+
+Browse other setups temporarily using the overlay's arrows. For enabling the guide and checking game detection, see [campaign overlay setup](https://mirror.kalandraeye.com/en/guide/campaign.html).
+
+The build is now something you can consult beside the game, rather than just a saved browser link. You can also export supported passive plans to the game.
+
+## Common questions
+
+### Why does Mirror say the code or link cannot be imported?
+
+Check that it is a supported, complete share link for the correct game. Do not include an ellipsis, punctuation or surrounding chat text.
+
+If the source page itself is unavailable, the host or network may be the problem. When the author provides a standard PoB code, you can try importing that instead.
+
+### Why do Mirror links need a sign-in when other PoB links do not?
+
+An external PoB link provides a PoB build. A Mirror link stores a complete campaign build, including chapter notes and setup associations. Creating or importing a Mirror link uses your Mirror account; the link expires 90 days after creation.
+
+### Does a disabled Import button mean the link is unsupported?
+
+Not necessarily. In the preview, check that an additional tree has been selected when required and that the equipment choice is filled in. Before the preview, check whether the input is empty or the page reports your custom-build limit.
+
+Creating, copying and importing builds all use custom-build slots. Built-in builds do not. If you have reached the limit, remove unused custom builds or follow the client's information about additional capacity.
+
+### Why did the author's written guide not appear automatically?
+
+A PoB share contains build data, not the entire article. Transition conditions, playstyle and budget advice still need to be read at the source. You can add the most useful reminders to chapter notes and retain the author's link.
+
+### How do I send it to someone using standalone PoB?
+
+Use **Copy PoB code**. Mirror's website share link is a Mirror campaign-build format, not a link standalone PoB can import directly. See [build sharing options](https://mirror.kalandraeye.com/en/guide/build-share.html).
+
+---
+
+**Continue reading:** [Campaign overlay setup](https://mirror.kalandraeye.com/en/guide/campaign.html) · [Act skill setups](https://mirror.kalandraeye.com/en/guide/campaign-skills.html) · [In-game passive planning](https://mirror.kalandraeye.com/en/guide/build-planner.html) · [Edit and share builds](https://mirror.kalandraeye.com/en/guide/build-share.html)
+
+---
+
+# POE1 Covens: Viscera Price Checking and Trade Search
+
+> Canonical: https://mirror.kalandraeye.com/en/guide/poe1-viscera-price-check.html
+> Language: en
+
+Viscera are a new item category in POE1's 3.30 Covens league. Mirror can price-check them in game, and Mirror Market lets you search by body part, base and modifier values.
+
+## Body part, base and implicit
+
+- **Body part:** Head, Arm, Body or Leg Viscera. These are separate categories in the market.
+- **Base:** the item's name, such as Soldier's Head, Artificial Appendage or Galvanic Tentacle.
+- **Implicit:** an effect associated with that base. Check its tier and value as well as the name.
+
+Some examples:
+
+| Base | Category | Example implicit |
+|---|---|---|
+| Soldier's Head | Head Viscera | 23% increased Armour |
+| Artificial Appendage | Arm Viscera | 17% increased Area of Effect for Attacks |
+| Galvanic Tentacle | Leg Viscera | +27% to Lightning Resistance |
+
+**The same base can have different implicit effects at different tiers.** Galvanic Tentacle's low and medium tiers provide 14–18% and 22–28% Lightning Resistance. Its high tier provides +2–3% to **maximum** Lightning Resistance. Because the implicit is tied to the base, Mirror's default comparison uses the body-part category and actual implicit, without pinning the base.
+
+The [PoEDB Viscera list](https://poedb.tw/us/Viscera) shows the effects and ranges for each tier.
+
+![Artificial Appendage price-check overlay showing Arm Viscera and 17% increased Area of Effect for Attacks](https://mirror.kalandraeye.com/shots/guides/poe1-viscera/en/price-appendage.webp)
+
+Artificial Appendage is the base; Arm Viscera is the category. The blue line is this item's implicit.
+
+## Price-check Viscera in game
+
+1. Start Mirror and select **POE1, International and Covens**.
+2. Hover over the Viscera in the game and press `Ctrl` + `E`.
+3. The overlay shows the base, category and parsed implicit. The base is unchecked by default. The search uses the category and implicit, with the implicit's current value as the minimum.
+4. Review the conditions and click **Search**.
+
+For Galvanic Tentacle with a Lightning Resistance minimum of **27**, the default query finds Leg Viscera with at least 27% Lightning Resistance, without requiring a particular base.
+
+To include lower rolls, lower the minimum from 27 to 22 and search again. Add an item-level condition only when you need one.
+
+![Galvanic Tentacle price checker with the Leg Viscera category and a Lightning Resistance minimum of 27](https://mirror.kalandraeye.com/shots/guides/poe1-viscera/en/price-galvanic.webp)
+
+The screenshot shows the older base selection; the current default uses only category and implicit. The total Elemental Resistance row is a pseudo condition, not another implicit.
+
+## Open the current search in Mirror Market
+
+Click **Mirror** on the price-check overlay to carry your current category and selected modifier conditions into [Mirror Market](https://trade.kalandraeye.com/). You can adjust the values and budget there.
+
+Keep the Mirror client running while searching.
+
+## Search for Viscera manually
+
+This example looks for a **Galvanic Tentacle with at least 27% Lightning Resistance and a budget of 30 chaos**.
+
+### 1. Choose the game, league and body part
+
+Select **POE1 → International → Covens** at the top.
+
+Open **League items → Any Viscera**, then choose **Leg Viscera**. Use the Head, Arm or Body buttons for other parts.
+
+### 2. Optionally restrict the base
+
+For the default search strategy, leave **Any Base** selected. To restrict the search manually, open the **Base** picker and select **Galvanic Tentacle**, as shown below.
+
+![Mirror Market with League items, Any Viscera and Leg Viscera selected, and Galvanic Tentacle in the base picker](https://mirror.kalandraeye.com/shots/guides/poe1-viscera/en/market-base.webp)
+
+The base list narrows to the selected body part. Search the picker for Galvanic Tentacle.
+
+### 3. Add the implicit and minimum value
+
+1. Open **All official stats**. If it is hidden, expand **More kinds of modifier**, shown as **…** in the modifier group.
+2. Set the source dropdown on the right of the picker to **Implicit**.
+3. Search for Lightning Resistance and select **+#% to Lightning Resistance**.
+4. Enter **27** in that condition's **min** field.
+
+Choosing a base does not automatically add a modifier-value condition. Set it here. For the maximum-resistance tier, select **+#% to maximum Lightning Resistance** and enter the appropriate minimum instead.
+
+![Official stat picker filtered to Implicit, showing Lightning Resistance and maximum Lightning Resistance as separate entries](https://mirror.kalandraeye.com/shots/guides/poe1-viscera/en/market-implicit.webp)
+
+Choose the implicit that matches the item. Lightning Resistance and maximum Lightning Resistance are different conditions.
+
+### 4. Set the budget and search
+
+Set the price maximum to **30**, choose **Chaos Orb Equivalent**, then click **Search**.
+
+With the optional base restriction, the complete query is: **Leg Viscera + Galvanic Tentacle + Lightning Resistance ≥ 27% + price ≤ 30 chaos equivalent**.
+
+![Configured market filters: Galvanic Tentacle, implicit Lightning Resistance minimum 27 and maximum price 30 chaos equivalent](https://mirror.kalandraeye.com/shots/guides/poe1-viscera/en/market-query.webp)
+
+The configured search form, showing the base, implicit minimum and budget fields.
+
+---
+
+**Related guides:** [Getting started and essential tools](https://mirror.kalandraeye.com/en/guide/international-starter.html) · [Using the price checker](https://mirror.kalandraeye.com/en/guide/price-check.html)
+
+---
+
+# How to tell what an item is worth
+
+> Canonical: https://mirror.kalandraeye.com/en/guide/price-check.html
+> Language: en
+
+Path of Exile has no official prices. An item's value depends on **how many comparable items are currently listed, and at what price**. Pricing is therefore a trade search: translate the item's attributes into search conditions, then observe the range the returned listings ask for.
+
+Performing this manually requires copying the item in game, opening the trade site, locating the relevant entries among thousands of modifiers, selecting each one, entering minimum values and running the search. Roughly a minute per item; half an hour for a stash tab.
+
+Mirror compresses that into a single hotkey.
+
+## Procedure
+
+1. Start the Mirror client and leave it running in the background (it does not take focus from the game)
+2. **Hover** the target item in game
+3. Press `Ctrl` + `E`
+
+An overlay appears beside the item, listing every modifier it rolled together with a reference price.
+
+> The hotkey can be changed on the client's **Shortcuts** page, or bound to a gamepad — every feature supports gamepad triggers.
+
+## Reading the overlay
+
+**Modifiers are colour-coded by type.** Fractured, crafted and corrupted each have their own colour, because their value differs substantially: a high-tier fractured modifier can be worth more than the rest of the item combined, whereas crafted modifiers can be added by the buyer and generally carry no premium.
+
+**Each modifier has a checkbox.** Only a few are selected by default. This is deliberate; the reason follows below.
+
+**Values accept a lower bound.** Selecting "maximum Life" proposes a floor based on what the item actually rolled. It can be lowered manually to widen the result set and increase the sample.
+
+## Why not select everything
+
+Selecting everything asks whether the market holds an item **identical** to this one. Usually it does not, and the search returns nothing — and an empty result does not indicate a high price, it indicates **no information at all**.
+
+The more useful question is what **comparable** items sell for. Therefore:
+
+- Select the entries **buyers pay for** — life, resistances, damage, skill levels
+- Omit entries nobody searches for — most crafted modifiers, low-tier fillers
+- Lower the minimums moderately, to obtain a sufficient sample
+
+This is the only step in the process that calls for judgement, and the reason Mirror does not decide on your behalf: which modifiers carry value depends on the patch, the league, and which builds the market is currently assembling.
+
+## Pseudo modifiers: searching "total resistance" in one step
+
+When buying a ring, a player rarely thinks "fire resistance ≥ 30"; they consider whether the three resistances sum to enough. The trade site supports this natively — these are **pseudo modifiers**: total elemental resistance, total life, and so on.
+
+The overlay lists them separately, and a click adds them to the search. They are more accurate than selecting resistances individually, because the market prices the total rather than the parts.
+
+## Special cases
+
+**Unidentified uniques.** These have no name, and the trade site does not index names for unidentified items, so the only available search is "base type + unidentified" — which is fundamentally **a speculative price**. Mirror derives every unique that base can produce and lists them; selecting one switches the whole query to that tier.
+
+**Related items.** When pricing a fragment, ticket or unique, the overlay also lists items grouped with it in the upstream data, prices included. Note that this relationship means "related", not "this necessarily drops that".
+
+**Thaumaturgic Dust** (Path of Exile 1). The amount of dust a unique disenchants into is computed directly on the overlay — in some cases disenchanting yields more than selling.
+
+## After the search
+
+Several exits are provided along the bottom of the overlay:
+
+- **Search** — opens the official trade site with the current conditions, filters carried over intact
+- **Two market entries** — one carries GGG's saved-search id (which consumes a search from your quota); the other carries **the query itself** into [Mirror Market](https://mirror.kalandraeye.com/en/guide/market.html), where it arrives as an editable copy you can continue to adjust
+
+## Pricing a whole screen at once
+
+Hovering items individually is slow. Pressing `Ctrl` + `D` captures one frame; Mirror recognises every item name on it **locally** and prices them in bulk, returning results in one to two seconds. The capture is not uploaded.
+
+That path identifies items by name only, so it suits currency, uniques and divination cards — items whose name determines the price. Gear with random modifiers still requires an individual hover.
+
+---
+
+**Next**: [Using Mirror Market](https://mirror.kalandraeye.com/en/guide/market.html) · [Installing a loot filter](https://mirror.kalandraeye.com/en/guide/loot-filter.html)
+
+---
+
+# PoB天赋怎么显示到游戏里？POE2天赋规划器使用教程
+
+> Canonical: https://mirror.kalandraeye.com/guide/build-planner.html
+> Language: zh-Hans
+
+照着攻略点天赋，最麻烦的往往不是找到了哪棵树，而是反复在网页截图和游戏之间对照：现在走到哪里了，下一个大点在哪里，转型后的路线又是哪一份。
+
+魔镜可以把当前选中的剧情 BD 写成游戏规划器使用的 **`.build` 文件**。在《流放之路2》里选择这份规划后，就能直接对着游戏天赋树查看路线。
+
+这篇以 POE2 为例。它讲的是把规划显示出来，**不是自动分配天赋，也不是把 PoB 的整套计算界面放进游戏。**
+
+## 先准备一份带天赋的 BD
+
+有两种起步方式：
+
+- 在客户端「开荒BD」里选择带天赋的内置构筑。
+- [导入一份受支持的 PoB 分享链接或代码](https://mirror.kalandraeye.com/guide/pob-import.html)，确认它包含天赋。
+
+如果只是自己创建了几个技能组，却没有配置天赋，就不会凭空得到一条加点路线。可以在 BD 编辑器的「天赋走线」中补充规划。
+
+![POE2中文客户端天赋编辑器实拍，顶部有通用、武器I、武器II与搜索框，下方显示已分配路线](https://mirror.kalandraeye.com/shots/guides/campaign/zh/poe2-passive-editor.webp)
+
+POE2 客户端天赋编辑器实拍。上方可以切换通用与武器组查看规划；这不是游戏内规划器画面，进入游戏后的操作见下文。
+
+## 第一步：把 BD 设为当前使用
+
+在「开荒BD」列表里，点击想用的 BD 名称。页面上的「当前」栏应显示这份构筑。
+
+**导入、打开详情和设为当前使用，是三个不同动作。** 如果只是看了技能配置，或者刚完成导入，还要确认当前选择。
+
+选中 BD 后，魔镜会尝试把支持的规划写入所选游戏的目录；编辑当前 BD 时，也会更新对应文件。一般不需要自己创建 JSON 文件或复制天赋节点编号。
+
+## 第二步：在客户端确认规划器文件
+
+在同一页面下方查看「构筑规划器文件」。如果条目较多，先展开列表；需要重新读取时，点击「重新扫描」。
+
+生成的名字通常类似：
+
+```text
+[魔镜] 我的开荒BD.build
+```
+
+如果 BD 还有一套备选天赋，通常会另有一份：
+
+```text
+[魔镜] 我的开荒BD - 后期.build
+```
+
+在列表里看到文件，说明文件已经出现在对应规划器目录，**不等于游戏已经选中它**。下一步需要在游戏里选择。
+
+如果整块文件列表都没出现，先检查对应游戏是否已运行过、文档目录是否存在，以及当前 BD 是否能生成受支持的规划。
+
+## 第三步：在游戏中选择这份规划
+
+回到 POE2：
+
+1. 按 `P` 打开天赋树；修改过游戏按键的玩家，使用自己的天赋树快捷键。
+2. 打开天赋界面左上角的蓝色规划器图标。
+3. 在列表中找到刚才那份带「[魔镜]」的构筑名称。
+4. 选择它，查看规划的天赋路线。
+
+以后加点时，可以在同一张游戏天赋树上对照路线，不必只靠另一张网页截图认形状。**实际点哪个节点、何时洗点，仍由你在游戏中完成。**
+
+如果列表里没有刚生成的名称，先关闭并重新打开规划器，再回客户端核对文件是否生成。
+
+## 开荒树和后期树，为什么可能有两份？
+
+不是所有构筑都能从 1 级沿着一条路线点到毕业。有些 BD 要等核心装备或技能到手，才适合退点转型。
+
+魔镜可以保存主、备选两套天赋，并各写一份规划文件。你可以给备选起一个更清楚的名字，例如「转型后」，在准备好以后手动选择。
+
+要区分两种情况：
+
+- **主、备选方案**：两份并列的规划，由玩家选择，不会因为升了一级就自动互换。
+- **来源已有的等级分段**：部分内置或攻略导入 BD 带有分段数据，支持时可在同一规划中按等级展示；并不是所有 PoB 都有这类数据。
+
+普通 PoB 导入中的多棵天赋，不能直接理解为一条完整的升级路线。作者可能只是提供了不同预算或不同玩法。
+
+## .build文件到底放在哪里？
+
+POE2 通常使用以下文档目录：
+
+```text
+Windows 文档\My Games\Path of Exile 2\BuildPlanner\
+```
+
+它**不是游戏安装目录**。即使游戏装在 D 盘，规划器文件仍可能位于 Windows 文档目录；如果启用了 OneDrive 文档备份，也可能在重定向后的文档位置。
+
+魔镜会向系统查询文档目录，并识别对应游戏文件夹。手动排查时，也要找游戏实际使用的那一份，不要因为看见本机有个 `Documents` 文件夹，就认为它一定是游戏读取的位置。
+
+## 为什么有些 PoB 能导入，却不能完整写进游戏？
+
+**PoB 构筑和游戏规划器是两种不同格式。** 导入魔镜能够保存的信息，不一定都有游戏内的对应表达方式。
+
+常见情况包括：
+
+- 旧版本天赋树与当前游戏节点不匹配。
+- 游戏规划器尚不支持的宝石或技能组合。
+- 来源中的装备和特殊配置，不能原样变成游戏里的完整物品。
+
+因此，看到「规划器同步未完成」时，应先检查来源版本与 BD 内容，不要把「PoB 导入成功」当作所有数据都已进入游戏的证明。对应问题也不意味着需要删除原始构筑重新开始。
+
+![POE1中文天赋编辑器的兼容性提示实拍，树上方明确显示有34个天赋未识别匹配](https://mirror.kalandraeye.com/shots/guides/campaign/zh/poe1-passive-unmatched.webp)
+
+POE1 的边界示例：图中明确提示「有 34 个天赋未识别匹配」。这张图用于说明应查看哪里，不表示该构筑已完整匹配或可以完整同步；遇到提示先核对来源版本和配置。
+
+## 常见问题
+
+### 客户端有文件，游戏里没有，先查什么？
+
+依次确认：魔镜选的是 POE2、文件写入的是游戏实际使用的文档目录、游戏里打开了正确的规划器列表。不要把安装目录里的文件夹和文档目录混为一谈。
+
+### 改了BD名字，为什么列表里看起来不一样？
+
+魔镜生成的文件会带自己的前缀，过长的名字也可能被缩短。优先给构筑起一个简短、容易分辨的名字。修改后重新扫描客户端列表，再到游戏中选择对应条目。
+
+### 规划器会替我洗点、换技能或购买装备吗？
+
+不会。它显示规划和说明，实际角色操作仍由你完成。
+
+### 可以把不需要的规划文件删掉吗？
+
+可以在「构筑规划器文件」列表中删除对应条目。列表也会显示其他来源的文件，先看清名称和「非本程序写入」标记，不要把自己仍在使用的规划删掉。
+
+### POE1也能按这篇原样操作吗？
+
+魔镜也提供 POE1 剧情 BD 的规划文件导出，但本文的游戏界面操作以 POE2 为例。两代使用独立目录，且部分内容的导出限制不同；POE1 不应照搬 POE2 的截图或忽略客户端错误提示。
+
+---
+
+**继续阅读：** [剧情指引入门](https://mirror.kalandraeye.com/guide/campaign.html) · [PoB 多平台导入](https://mirror.kalandraeye.com/guide/pob-import.html) · [章节技能配置](https://mirror.kalandraeye.com/guide/campaign-skills.html) · [自定义与分享 BD](https://mirror.kalandraeye.com/guide/build-share.html)
+
+---
+
+# 怎么制作并分享开荒BD？魔镜自定义教程
+
+> Canonical: https://mirror.kalandraeye.com/guide/build-share.html
+> Language: zh-Hans
+
+找到一份适合自己的攻略后，你可能还想改几件事：换成手上已有的辅助、补一句转型条件、记下某章要换的技能，再把整理好的版本发给朋友。
+
+魔镜的自定义 BD 可以把**章节技能、简要说明、主备选天赋**放在同一份配置里。制作时不必从空白开始，复制一个内置 BD，或者导入作者的 PoB，都可以作为起点。
+
+这篇以 POE2 的开荒配置为例。POE1 也使用对应游戏的 BD 管理入口，但不要混用两代的宝石和天赋。
+
+## 第一步：选一个合适的起点
+
+### 方法一：复制内置BD
+
+进入客户端「开荒BD」，在「内置 BD」中找到要参考的构筑，点击「复制为我的」。副本会进入自己的列表，可以继续编辑。
+
+内置版本保持原样，自己的修改放在副本里，方便以后区分。
+
+### 方法二：导入已有PoB
+
+在「导入」中粘贴受支持的 PoB 分享链接或代码，确认天赋、章节技能与装备选择后完成导入。支持来源和完整步骤见[多平台 PoB 导入教程](https://mirror.kalandraeye.com/guide/pob-import.html)。
+
+### 方法三：从空白新建
+
+没有现成配置时，点击「＋ 新建 BD」，选择职业或升华，再填写名字、技能和天赋。
+
+第一次制作更建议使用前两种方式：先改一两处自己真正需要的内容，比一次录完整套构筑更容易检查。
+
+> 新建、复制和导入都计入自定义 BD 数量；内置配置不占名额。如果按钮不可用，先查看页面上的数量提示。
+
+## 第二步：起一个读得懂的名字
+
+名字首先是给自己和使用者辨认的，不必堆满宣传词。
+
+可以采用「玩法＋用途」的形式，例如：
+
+- 冰系开荒－剧情过渡
+- 召唤开荒－低预算
+- 弓系开荒－核心装备到手前
+
+在总说明里简要记录来源、适用版本和关键前提。如果配置基于他人的攻略，保留作者名称与原文链接，说明自己改了什么；不要把整理后的版本说成完全原创。
+
+## 第三步：把各章技能和说明整理清楚
+
+在编辑器中切换章节，检查主技能、辅助搭配和技能组用途。需要时添加技能组，并填写简短说明，例如清图、单体、位移或资源维持。
+
+![POE2中文BD编辑器实拍，包含主备选天赋、章节标签、本章说明和主动辅助技能组](https://mirror.kalandraeye.com/shots/guides/campaign/zh/poe2-build-editor.webp)
+
+POE2 按章节配置的 BD 实拍：上方是主、备选天赋，中间切换章节，下方整理本章说明和技能组。带命名技能方案的 PoB 导入配置还会出现方案选择控件，见后文。
+
+章节说明更适合记录操作与条件：
+
+- 这一章继续沿用哪套过渡技能。
+- 取得什么宝石或装备后再切换。
+- 打 Boss 前是否替换某颗辅助。
+- 哪个细节要回作者原文确认。
+
+不要因为有「终局」标签，就把高预算毕业配置写成刚入图必备。
+
+### 带命名技能方案的BD
+
+先选择「编辑技能方案」修改内容，再用「本章默认技能方案」决定每章显示哪一套。
+
+多个章节可以共用一个方案。只想改其中一章时，先「复制方案」，再把该章关联到副本，避免连带改动其他章节。
+
+### 按章节独立配置的BD
+
+直接在对应章节调整技能。切到尚未配置的后续档时，编辑器可能沿用前面已有的配置作为起点；确认以后，再补充本章变化即可。
+
+完整示例见[章节技能配置教程](https://mirror.kalandraeye.com/guide/campaign-skills.html)。
+
+## 第四步：配置主天赋和备选天赋
+
+先选择职业或升华，再打开「天赋走线」。在树中查看和调整节点，确认后点击天赋窗口内的「保存」。
+
+如果需要另一套点法，可以在已有主方案后添加备选。新建备选会从主方案复制，你只需要修改差异，并给它起一个容易辨认的名字，例如「转型后」。
+
+**主、备选表示两种供玩家选择的点法，不是自动按等级切换的两个阶段。** 转型条件可以写进章节说明，不要为了让系统看起来“自动”，编一个作者没说过的等级。
+
+如果导入的来源本来带有多档天赋路线，编辑器打开的是主方案最终那一档；重新保存这棵树会将主方案收成单档。想保留原来的分段路线，先保留一份原配置，再修改副本。
+
+另外，清空主天赋会同时移除备选。只是想改后期路线时，编辑备选即可，不需要先清空主方案。
+
+## 第五步：先在游戏里检查一次
+
+名字、章节技能等修改会自动保存。编辑后稍等片刻，并确认页面没有出现保存失败提示，再进行导出。
+
+分享之前，最好自己先走一遍：
+
+1. 回列表点击 BD 名称，将它设为当前使用。
+2. 开启剧情指引，确认本章显示的是预期技能。
+3. 有命名方案时，试一下左右切换与「回到本章」。
+4. 需要游戏内天赋规划时，检查对应文件，并在游戏里选择它。
+
+这一步主要检查配置有没有选对，不等于已经验证了整套 BD 的强度。技能需求、装备条件和版本适用性仍应单独核对。
+
+## 第六步：选择适合对方的分享方式
+
+在 BD 行旁打开「导出 BD」，可以看到两个不同出口。
+
+### 对方也用魔镜：生成本站短链接
+
+选择「生成本站短链接」，再复制结果框中的链接。
+
+这份链接保存的是生成时的剧情 BD，包括章节说明、技能配置关系、天赋等内容。对方在魔镜登录后，将链接粘贴到「开荒BD → 导入」，即可读取。
+
+![POE2中文客户端粘贴魔镜本站BD短链接的导入界面，具体分享ID已遮盖](https://mirror.kalandraeye.com/shots/guides/campaign/zh/poe2-share-import.webp)
+
+这是收件方粘贴魔镜短链接的导入界面，不是链接生成界面。发送方先生成并复制链接，收件方登录后粘贴导入；图中分享 ID 已遮盖。
+
+需要注意：
+
+- 生成和导入本站短链接都需要登录魔镜账号。
+- 链接有效期为创建后 90 天，结果中会显示到期日期；访问不会延长有效期。
+- 修改本地 BD 不会自动更新以前已经生成的链接；要分享新版本，应重新生成链接。
+- 对方已经导入的是自己的副本，不会因为你之后修改本地配置就自动变化。
+
+### 对方使用PoB：复制PoB代码
+
+选择「复制 PoB 代码」，把生成的标准代码发给对方，让对方在对应游戏的 PoB 中使用。
+
+**魔镜本站短链接不能当作原版 PoB 链接直接导入。** 同样，标准 PoB 代码也不应被当作与魔镜完整剧情 BD 一模一样的分享格式；章节说明等魔镜专有信息，优先通过本站链接传递。
+
+如果导出提示部分内容无法完整转换，不要把旧代码或报错内容当作已更新的构筑发出去。可以改用本站短链接，或先检查不受支持的修改。
+
+## 分享时，顺手附上这几句话
+
+链接本身不能代替使用说明。发给朋友或放进攻略时，可以用下面的简短模板，按实际情况填写：
+
+```text
+游戏与版本：
+适用阶段：剧情开荒 / 转型前 / 入图
+起步条件：
+何时换技能或切备选天赋：
+原作者与参考来源：
+魔镜BD链接：
+```
+
+只写确认过的条件。不需要填的内容可以删掉，不要为了显得完整而补出未经验证的装备要求或伤害数字。
+
+## 常见问题
+
+### 复制失败，是不是分享没有生成？
+
+不一定。如果结果框里已经出现链接或代码，可以手动选中复制。生成结果和自动写入剪贴板是两回事，先查看框里的内容。
+
+### 朋友打开网页后，为什么没有直接下载整个BD？
+
+魔镜本站分享页会提供客户端使用提示。实际导入在客户端里完成，需要登录后粘贴链接，不是在网页匿名下载。
+
+### 链接过期了，本地BD也会消失吗？
+
+不会。链接过期不影响已经导入的本地副本。如果还要分发这份配置，可以重新生成有效链接。
+
+### 发了链接以后，能保证朋友的伤害和我一样吗？
+
+不能。角色装备、宝石等级、配置条件和游戏版本都可能不同。分享的是构筑与指引，不是对任何角色都成立的伤害承诺。
+
+---
+
+**继续阅读：** [剧情指引入门](https://mirror.kalandraeye.com/guide/campaign.html) · [PoB 多平台导入](https://mirror.kalandraeye.com/guide/pob-import.html) · [章节技能配置](https://mirror.kalandraeye.com/guide/campaign-skills.html) · [游戏内天赋规划](https://mirror.kalandraeye.com/guide/build-planner.html)
+
+---
+
+# PoB里有好几套技能，开荒该用哪套？
+
+> Canonical: https://mirror.kalandraeye.com/guide/campaign-skills.html
+> Language: zh-Hans
+
+一份 PoB 里可能同时有起步、过渡、低预算和毕业技能。导入成功，只说明这些配置已经读进来；**眼下该照着哪套玩，还需要结合章节和作者写的使用条件。**
+
+魔镜可以为每章设置默认技能方案，再把它显示在剧情浮层里。需要比较其他搭配时，也能在游戏旁临时切换，不必退出游戏翻找。
+
+如果还没导入构筑，先看[PoB 多平台导入教程](https://mirror.kalandraeye.com/guide/pob-import.html)。本篇操作适用于 POE1 和 POE2，配图采用 POE1 的真实导入配置；两代共用管理方式，章节和宝石仍来自各自的游戏数据。
+
+## 先分清：天赋方案、技能方案不是一回事
+
+天赋方案决定树怎么点，技能方案决定主技能与辅助怎么搭。**有两套天赋，不代表只能保存两套技能。**
+
+导入 PoB 时，魔镜会保留来源中的全部技能方案。即使某套没有关联到任何章节，仍可以查看和编辑。
+
+作者有时会使用类似这些名字：
+
+| 方案名示例 | 阅读时要确认的事 |
+| --- | --- |
+| Early / 起步 | 是否适合当前等级，核心技能是否已经能取得 |
+| Campaign / 剧情 | 是否还依赖某颗尚未拿到的宝石或特定装备 |
+| Transition / 过渡 | 从旧技能换过去，需要满足哪些条件 |
+| Endgame / 终局 | 是刚入图还是高预算毕业，是否适合当前角色 |
+
+这些只是常见命名示例，不是魔镜自动判定阶段的规则。判断依据仍是作者的说明和你已经具备的条件。
+
+## 第一步：查看每章默认使用什么
+
+在客户端进入「开荒BD」，找到自己的构筑，点击编辑图标。
+
+切换上方章节标签，查看「本章默认技能方案」。它决定：**当剧情浮层跟到这一章时，默认显示哪套技能。**
+
+例如，作者提供了「起步」「过渡」「入图」三套方案，你可以按攻略安排：
+
+- 前期章节使用「起步」。
+- 满足换技能条件后的章节使用「过渡」。
+- 终局默认使用「入图」。
+
+这里没有要求每章必须不同。两章都用同一套配置，就直接关联同一个方案。
+
+如果作者的转型条件是「拿到某件装备后」，而不是「进入第二章」，不要强行把两者当成同一件事。尚未满足条件时，继续使用过渡方案，准备好以后再改默认配置即可。
+
+## 第二步：分清默认方案和正在编辑的方案
+
+对带命名技能方案的 BD，编辑器里有两个不同的选择：
+
+- **「本章默认技能方案」**：决定本章的浮层默认显示什么。
+- **「编辑技能方案」**：决定下方正在查看和修改哪套技能。
+
+想看看毕业方案里用了什么，只需要在「编辑技能方案」中选择它。这样不会悄悄把当前章节的默认配置也换成毕业方案。
+
+![POE1中文技能编辑界面，上方为本章默认技能方案，下方另有编辑技能方案、方案名称、复制和删除按钮](https://mirror.kalandraeye.com/shots/guides/campaign/zh/poe1-skill-sets.webp)
+
+POE1 实拍：上方选本章默认，下方选正在编辑的方案。「复制方案」也在下方这一块。两处选择解决的是不同问题。
+
+编辑时可以调整方案名称、主技能、辅助技能和技能组说明。名称尽量写成自己能看懂的用途，比如「剧情清图」「单体替换」「拿到核心装备后」，比「方案 1」「方案 2」更容易在游戏里辨认。
+
+## 第三步：只想改某一章，先复制方案
+
+假设第一、第二章都引用「起步」方案，你在其中加入了一颗辅助，那么两章都会显示这个改动。它们引用的是**同一套方案**，不是两份互不相关的副本。
+
+如果只想给第二章增加一颗辅助：
+
+1. 在「编辑技能方案」里选中「起步」。
+2. 点击「复制方案」。
+3. 把副本改名为「第二章过渡」。
+4. 修改副本中的技能搭配。
+5. 切到第二章，将「本章默认技能方案」改为这个副本。
+
+这样，第一章继续沿用原来的起步配置，第二章才使用新搭配。
+
+如果你使用的是没有命名技能方案的旧 BD，界面会按章节编辑技能。不要因为没有看到上述两个下拉框，就认为构筑损坏了。
+
+## 第四步：写下真正影响换技能的条件
+
+每章都有说明位置。与其写一大段伤害介绍，更值得记录的是你打开游戏就要做的动作：
+
+- 这一阶段继续使用哪颗过渡技能。
+- 满足什么装备、等级或资源条件后再更换。
+- 清图和 Boss 时是否需要替换辅助。
+- 哪个关键说明要回原作者攻略确认。
+
+例如「拿到所需宝石后再换主技能，之前继续用起步方案」是一条可执行的提醒。不要为了填满章节而写出作者没说过的转型等级。
+
+## 第五步：在游戏里临时切换查看
+
+确认该 BD 已设为当前使用，并开启剧情指引的「显示技能组」。
+
+对于有多套命名方案的 BD，技能区域会显示方案名和左右箭头：
+
+- 点击左右箭头，循环查看其他方案。
+- 点击「回到本章」，恢复这一章配置的默认方案。
+- 临时切换只改变当前查看内容，不会保存成新的章节默认设置。
+
+同章换地图时，临时查看的方案会保持；换章节、换游戏或换当前 BD 后，则回到对应的默认方案。
+
+因此，**浮层切换适合临时比较；长期改变本章推荐配置，要回客户端修改默认关联。**
+
+![POE1中文剧情浮层实拍，技能列表收起，底部显示Mageblood Whispers、18/19、左右箭头与回到本章](https://mirror.kalandraeye.com/shots/guides/campaign/zh/poe1-overlay-collapsed-no-pin.webp)
+
+POE1 中文实拍：底部的左右箭头切换方案，点击「回到本章」恢复章节默认。这张图中技能列表已收起，方案切换栏仍可见；方案名保留了来源中的英文名称。
+
+## 第六步：用宝石按钮帮助搜索
+
+先打开游戏中的宝石或商店搜索界面，再点击浮层里的宝石按钮。魔镜会将游戏语言对应的名字发送到游戏搜索框。
+
+这能减少英文攻略与中文游戏之间对照名字的麻烦，但仍需你确认：宝石等级、品质、属性需求、辅助适配关系和取得方式。
+
+搜索按钮不会替你买宝石、装备技能或保证当前商店一定出售它。
+
+## 常见问题
+
+### 所有章节都是同一套技能，是导入错了吗？
+
+不一定。来源可能只有一套配置，也可能多章本来就使用同一套。先查看「编辑技能方案」里的全部方案，再决定是否需要调整章节默认。
+
+### 毕业方案一直能看到，为什么前期用不了？
+
+能查看不等于已经满足使用条件。检查宝石需求、精魄或其他资源、关键装备，以及作者写的转型条件。魔镜保存的是搭配建议，不会替角色跳过这些门槛。
+
+### 改完一套，为什么其他章节也变了？
+
+这些章节可能引用同一套方案。要独立修改，先复制，再把目标章节关联到副本。
+
+### 删除技能方案后，原来引用它的章节怎么办？
+
+这些章节会改用剩余的第一套方案。删除前确认哪些章节还在使用它，删除后再检查各章默认是否合适。
+
+### 游戏里没有方案切换箭头怎么办？
+
+先确认这份 BD 是否包含命名技能方案，以及是否已选为当前使用。按章节独立保存技能的旧 BD，不会因为打开浮层就自动变成多方案结构。
+
+---
+
+**继续阅读：** [剧情指引入门](https://mirror.kalandraeye.com/guide/campaign.html) · [PoB 多平台导入](https://mirror.kalandraeye.com/guide/pob-import.html) · [游戏内天赋规划](https://mirror.kalandraeye.com/guide/build-planner.html) · [制作与分享自己的 BD](https://mirror.kalandraeye.com/guide/build-share.html)
+
+---
+
+# 流放之路2剧情指引怎么用？地图任务与开荒技能教程
+
+> Canonical: https://mirror.kalandraeye.com/guide/campaign.html
+> Language: zh-Hans
+
+刚进入一张地图，不知道接下来该找谁；攻略翻到了下一章，游戏却还在上一章；好不容易找到一份 BD，又要在网页和游戏之间反复切换。
+
+魔镜的剧情指引把两类信息放到游戏旁边：**当前区域该做什么，以及你选中的 BD 在这一章用什么技能。** 前者跟着区域变化，后者来自内置或自己导入的构筑。
+
+这篇先带你把它用起来。已有 PoB 分享链接的玩家，可以接着看[多平台 PoB 导入教程](https://mirror.kalandraeye.com/guide/pob-import.html)。
+
+> 本文以 Windows 上的《流放之路2》为例。魔镜也提供 POE1 十章剧情指引，但两代的任务、宝石与 BD 各自独立，使用前先选对游戏。
+
+## 第一步：启动魔镜，选对游戏
+
+从[官网下载页](https://mirror.kalandraeye.com/download.html)安装魔镜客户端，点击主窗口顶部显示游戏、区服和赛季的选择栏，确认选中 POE2 和对应区服，再进入游戏角色。
+
+魔镜会自动寻找所选游戏的日志。一般不需要先找到日志文件，更不用复制整个日志给魔镜。
+
+如果一直没有识别到游戏，打开客户端「设置」中的「游戏目录」，点击「选择」，指定游戏的**安装目录**。例如游戏安装在 `D:\Games\Path of Exile 2`，就选择这一层，而不是里面的 `logs` 文件夹。
+
+这里选择的是游戏装在哪里；后面[天赋规划器](https://mirror.kalandraeye.com/guide/build-planner.html)使用的 Windows 文档目录，是另一个位置。
+
+## 第二步：打开剧情指引
+
+在游戏画面旁找到魔镜悬浮图标，单击打开面板，开启「剧情指引」。右键悬浮图标也可以直接进入「组件管理」。
+
+开启后，把指引拖到不会遮住角色、技能栏和小地图的位置。想调整外观，可以进入「组件管理」，找到「剧情指引」的设置，调整透明度、字体大小，以及是否显示技能组。
+
+先把内容调到一眼能读清即可，不必为了显示整章攻略把窗口铺满屏幕。剧情指引主要显示的是**你当前所在区域**的内容。
+
+![POE2中文剧情指引实拍，葛瑞爾林地的传送点和任务提示下方展开了七组技能](https://mirror.kalandraeye.com/shots/guides/campaign/zh/poe2-overlay-expanded.webp)
+
+POE2 中文实拍：上半部分是当前区域任务，下半部分是所选 BD 的技能组。截图展示功能，不代表角色此时已满足全部技能的使用条件。
+
+只想看任务时，可以点击「技能组」标题收起技能列表，不用关闭整个剧情指引；需要核对搭配时再展开。
+
+![同一POE2区域的中文剧情指引收起技能组后，只保留区域与任务提示](https://mirror.kalandraeye.com/shots/guides/campaign/zh/poe2-overlay-collapsed.webp)
+
+技能组收起后，任务仍然可见。跑图时可以先用这个较短的布局。
+
+## 第三步：先看当前区域的任务
+
+进入一张已收录的剧情地图后，指引会显示对应的简要攻略：该找谁、击杀什么、收集什么，以及下一步往哪里走。
+
+阅读时先处理优先任务，再决定是否完成可选内容：
+
+- **优先任务**：主线推进，以及指引中列为优先的关键奖励或解锁。
+- **可选内容**：可以根据自己的开荒目标决定是否顺路完成。
+- **奖励提示**：帮助你注意任务奖励，不代表魔镜已经确认你领过奖励。
+
+这里的分类是开荒路线建议，不是游戏对任务的强制标记。已经完成的内容，可以自行略过；魔镜不会因为某条提示还在，就认定你的任务没有完成。
+
+**它是随区域切换的攻略，不是自动寻路或任务完成检测。** 地图出口和具体路线仍需要你在游戏中判断。
+
+## 第四步：选一个当前使用的 BD
+
+任务指引回答「去哪、做什么」，BD 技能组回答「这一章用什么」。两者可以一起用，也可以只看任务。
+
+第一次使用，可以先选择内置 BD：
+
+1. 打开客户端左侧的「开荒BD」。
+2. 在「内置 BD」中找到对应职业和升华。
+3. 点击「查看技能配置」，先看看各章的技能与说明是否适合自己。
+4. 点击想使用的 BD 名称，将它设为当前使用。
+
+页面上的「当前」栏会显示正在使用的 BD。**查看详情不等于选中使用**；如果游戏里没有技能组，先确认这一栏不是「未选择 BD」。
+
+有自己的攻略链接，则点击「导入」。魔镜支持多个平台的 PoB 分享链接，具体步骤见[PoB 链接怎么导入魔镜](https://mirror.kalandraeye.com/guide/pob-import.html)。
+
+## 第五步：把技能指引用到游戏里
+
+选中 BD 后，剧情浮层会显示本章配置的技能组。跟着它检查当前主技能和辅助技能，不必一上来就照搬毕业配置。
+
+如果导入的 BD 有多套命名技能方案，浮层里可以用左右箭头切换查看，再点「回到本章」返回章节默认方案。怎么给各章选默认方案，见[开荒技能与章节配置教程](https://mirror.kalandraeye.com/guide/campaign-skills.html)。
+
+需要在宝石界面查找名字时，先打开游戏中可以搜索宝石的界面，再点击指引里的宝石按钮。魔镜会把对应游戏语言的宝石名发送到搜索框。**这个操作帮助查找，不会替你购买、切割或装备宝石。**
+
+## 跑图时，只需要记住这个顺序
+
+每到一个新区域，可以简单看三件事：
+
+1. 当前地图有哪些优先任务和奖励提示。
+2. 当前章节的技能搭配是否该调整。
+3. 如果需要加天赋，打开游戏中的规划器查看已选路线。
+
+这样，任务、技能和天赋分别有自己的查看位置，不需要把所有攻略信息挤在一处。
+
+## POE1也能用：按十章剧情查看任务和技能
+
+切换到 POE1 后，同一个浮层会使用 POE1 的区域、任务和宝石。下面是第四章水晶矿脉的实拍：上方提示两个分支和任务交付，下方显示导入 BD 中的一套技能方案。
+
+![POE1中文剧情指引实拍，水晶矿脉任务、可选工艺配方，以及Act 4 First Lab技能方案](https://mirror.kalandraeye.com/shots/guides/campaign/zh/poe1-overlay-expanded.webp)
+
+这是 POE1，不是 POE2 的同名区域。方案名「Act 4 First Lab」来自这份 PoB，自定义名称不必与界面语言相同。
+
+本文前面的开启、折叠和选择 BD 操作也适用于 POE1；具体任务与技能要看当前游戏的数据，不要照搬两代的攻略内容。
+
+## 常见问题
+
+### 已经开了指引，为什么没有更新到当前地图？
+
+先确认魔镜选择的是正在玩的游戏。再到「设置 → 游戏目录」检查是否识别到了正确的安装位置；找不到时手动选择安装目录。然后在游戏里切换一次区域，观察指引是否变化。
+
+某些区域可能没有对应攻略。没有文字不等于需要反复重装客户端。
+
+### 有任务提示，为什么没有技能组？
+
+依次检查：是否选中了当前使用的 BD、组件设置里是否开启「显示技能组」，以及该 BD 的当前章节是否配置了技能。任务指引不依赖你必须选择一个 BD，所以只出现任务也是正常的。
+
+### 进了下一张地图，为什么技能没有变？
+
+同一章节通常继续使用同一套技能。换地图不等于换章节；而且相邻章节也可能采用相同配置。
+
+### 内置 BD 能直接改吗？
+
+内置配置用于查看和选择。想调整时，点击「复制为我的」，再编辑自己的副本，不需要从头创建。完整步骤见[自定义与分享 BD 教程](https://mirror.kalandraeye.com/guide/build-share.html)。
+
+---
+
+**继续阅读：** [PoB 多平台导入](https://mirror.kalandraeye.com/guide/pob-import.html) · [章节技能配置](https://mirror.kalandraeye.com/guide/campaign-skills.html) · [天赋路线显示到游戏里](https://mirror.kalandraeye.com/guide/build-planner.html) · [制作与分享自己的 BD](https://mirror.kalandraeye.com/guide/build-share.html)
+
+---
+
+# 流放之路国际服入坑指南：下载、工具与中文交易
+
+> Canonical: https://mirror.kalandraeye.com/guide/international-starter.html
+> Language: zh-Hans
+
+玩国际服，除了下载游戏，通常还要准备查价工具、掉落过滤器，以及方便自己使用的交易界面。这篇整理了下载入口、常用工具和网站，POE1、POE2 玩家都可以参考。
+
+文中会介绍我们开发的魔镜，查价、过滤器和市集部分用魔镜演示。
+
+## 一、注册和下载
+
+- [POE1 官网：pathofexile.com](https://www.pathofexile.com/)
+- [POE2 官网：pathofexile2.com](https://pathofexile2.com/)
+
+点击官网的 **Create Account** 注册账号，再下载客户端。是否需要购买或取得游玩资格，查看官网当前说明。
+
+![POE1 官网顶部的 Create Account 注册入口与 PC 下载入口](https://mirror.kalandraeye.com/shots/guides/international-starter/poe1-entry.webp)
+
+POE1：左上角 Create Account 注册，右侧 PC 是 Windows 客户端入口。
+
+![POE2 官网 Downloads 页面与 Windows 安装器入口](https://mirror.kalandraeye.com/shots/guides/international-starter/poe2-download.webp)
+
+POE2：官网顶部同样有 Create Account；[下载页](https://pathofexile2.com/download)选择 Windows 客户端。
+
+国内连接国际服，如果出现延迟高、切图掉线，可以尝试游戏加速器的国际服线路，并在登录界面比较不同网关的连接情况。
+
+建角色时建议先选当前赛季的普通模式。准备和其他玩家交易的话，不要选独狼模式（SSF）。
+
+## 二、POE1 游戏汉化
+
+POE1 国际服需要中文界面，可以使用 [PoEDB 的中文化页面](https://poedb.tw/cn/chinese)提供的工具。下面以支持简体中文的 **VPatchGGPK3** 为例；同页的 PoeChinese3 只支持繁体。
+
+1. 在页面找到“Pin 码 繁体中文/简体中文”，通过下载链接获取 **VPatchGGPK3_win-x64.zip**，解压。
+2. 关闭游戏，打开 **VPatchGGPK.exe**。如果提示缺少运行环境，安装页面列出的 Microsoft .NET Desktop Runtime 8。
+3. 选择游戏文件：独立客户端选择安装目录里的 **Content.ggpk**；Steam / Epic 客户端选择 **Bundles2** 目录里的索引文件，具体文件名按页面说明选择。
+4. 语系选择 **cn**，输入 PoEDB 页面顶部当前显示的 **cn PIN**，点击“套用中文化”。
+5. 看到“Done! 中文化完成!”后启动游戏，在登录界面选择第二个法国国旗切换语言。
+
+![PoEDB 中文化页面顶部的 tw 和 cn PIN，以及游戏和补丁版本](https://mirror.kalandraeye.com/shots/guides/international-starter/poedb-chinese.webp)
+
+PIN 会随更新变化，请使用[页面](https://poedb.tw/cn/chinese)当时显示的值，不要照抄截图。
+
+游戏更新后，需要按页面说明重新汉化。该工具会修改游戏文件，存在违反游戏使用条款的风险，使用前请备份原文件。
+
+## 三、常用工具：查价、过滤器和中文市集
+
+查价器、过滤器、交易站汉化、正则生成器，这些通常需要分别找工具。魔镜把大部分常用功能集中到了一起，支持 POE1 和 POE2。
+
+[下载魔镜](https://mirror.kalandraeye.com/download.html)。安装后选好游戏、区服和语言，先用下面这三项。
+
+### 1. 查价
+
+在游戏里把鼠标放到物品上，按 `Ctrl` + `E`，就能打开查价浮层，查看词缀并搜索相近物品的挂单。
+
+![魔镜查价浮层中的词缀勾选、数值下限和搜索入口](https://mirror.kalandraeye.com/shots/guides/international-starter/price.webp)
+
+查价浮层：勾选用于比较的词缀，调整数值下限后搜索。
+
+查价时，魔镜会自动选中一些高价值词缀。不熟悉装备词缀的话，可以直接使用默认选中的词缀搜索。
+
+### 2. 掉落过滤器
+
+过滤器用颜色、字号、提示音等方式区分掉落，也可以隐藏不需要的物品。开荒时建议用显示范围较宽的版本，等装备和刷图效率上来后，再提高严格度。
+
+魔镜客户端有过滤器安装入口，也可以在[过滤器页面](https://trade.kalandraeye.com/filters)手动下载。
+
+![魔镜过滤器页面，提供游戏切换与开荒、异界、速刷等版本](https://mirror.kalandraeye.com/shots/web-filter.webp)
+
+先选对应游戏，再选过滤版本。图中为 POE2 页面。
+
+安装后还需要到游戏设置里选中该过滤器，才会生效。手动下载与客户端一键安装是两种方式；其中客户端一键安装需要登录并开通。
+
+### 3. 中文市集
+
+官方交易站可以按物品、词缀和价格搜索。不熟悉英文物品名、词缀名，可以直接用[魔镜市集](https://trade.kalandraeye.com/)的中文界面，支持英文、简中、繁中检索。
+
+选好物品类别后，魔镜市集会先筛掉该类别不会出现的词缀，缩小可选范围，不用在几千条词缀里逐个找。
+
+比如想买一枚补生命和抗性的戒指：
+
+1. 选好游戏、国际服和赛季。
+2. 选择戒指类别，添加生命、抗性条件。
+3. 设置最低属性要求和价格上限，再搜索。
+4. 查看装备属性与需求，找到合适的挂单后联系卖家。
+
+![魔镜市集中文界面中的物品类别、价格范围和词缀筛选](https://mirror.kalandraeye.com/shots/guides/international-starter/market.webp)
+
+市集筛选区。图中是武器查询，戒指需要切换到对应类别。
+
+魔镜市集使用官方交易数据，搜索时需要保持客户端运行。
+
+### 其他功能
+
+魔镜还集成了实时行情、通货兑换比率、正则、速查图、计时器和收益统计等功能。两代游戏的具体支持范围见[官网说明](https://mirror.kalandraeye.com/client.html)。
+
+## 四、常用网站
+
+### poe.ninja：看热门职业和 BD
+
+地址：[poe.ninja](https://poe.ninja/)
+
+行情可以直接在魔镜里查看。poe.ninja 主要用来了解当前赛季的热门职业、技能和 BD，也可以查看具体角色的装备、技能搭配与天赋。
+
+![poe.ninja 繁体中文流派页面，显示赛季选择、职业分布与筛选入口](https://mirror.kalandraeye.com/shots/guides/international-starter/ninja-builds.webp)
+
+[poe.ninja 流派页](https://poe.ninja/zh-tw/poe1/builds)：选赛季、点职业，再按技能筛选。图中为 POE1，顶部可以切到 POE2。
+
+### PoEDB：查物品、技能和词缀数据
+
+地址：[POE1 数据库](https://poedb.tw/cn/) · [POE2 数据库](https://poe2db.tw/cn/)
+
+PoEDB 支持中文，可以查询装备基底、暗金物品、技能、怪物和词缀数据。比如想知道某个部位能出哪些词缀、词缀有几档、数值范围是多少，都可以在这里查。
+
+![PoEDB 戒指词缀页，展开最大生命词缀后显示 T1 至 T8 的需求等级、数值范围与权重](https://mirror.kalandraeye.com/shots/guides/international-starter/poedb-modifiers.webp)
+
+[PoEDB 戒指词缀页](https://poedb.tw/cn/Rings#ModifiersCalc)：点击一条词缀，可以查看各档的物品等级要求、数值范围和权重。
+
+截图仅作操作示意，其中的赛季、版本和价格不代表当前数据。点击图片可放大查看。
+
+---
+
+**相关教程**：[怎么查一件装备值多少钱](https://mirror.kalandraeye.com/guide/price-check.html) · [掉落过滤器怎么装](https://mirror.kalandraeye.com/guide/loot-filter.html) · [魔镜市集怎么用](https://mirror.kalandraeye.com/guide/market.html)
+
+---
+
+# 掉落过滤器怎么装
+
+> Canonical: https://mirror.kalandraeye.com/guide/loot-filter.html
+> Language: zh-Hans
+
+《流放之路》2 中，单张地图掉落的物品绝大多数不具备拾取价值。掉落过滤器决定**哪些显示、哪些完全不绘制于地面**，并可为高价值物品附加提示音与光柱。
+
+这是本作中**收益最高的一项配置**：一次安装，此后每张地图均可节省时间。
+
+## 我们发的是什么
+
+我们不自行编写过滤规则，而是转发 **[NeverSink](https://github.com/NeverSinkDev)** 的版本——社区公认的那一份，采用 MIT 许可。我们所做的是依据当前经济数据定制，并划分为三份：
+
+| 哪一份 | 适合什么时候 |
+|---|---|
+| **开荒** | 自开局至异界 T15。显示范围较宽，避免遗漏 |
+| **刷图** | T15 阶段：升级装备、积累通货、补齐配装所缺部件 |
+| **速刷** | 配装成型之后。仅保留高价值物品，地面显著简洁 |
+
+每一份另提供**带语音的版本**：高价值物品掉落时给出语音提示。
+
+⚠️ 语音版只有《流放之路》2 有。POE1 不支持自定义提示音，所以那几份不会出现在界面里。
+
+**三份可同时安装**，游戏内随时切换，无需预先取舍：开荒阶段使用开荒，进入刷图阶段后更换即可。
+
+## 方式一：客户端一键安装（推荐）
+
+打开魔镜客户端 →「过滤」页 → 选一份 → 装。
+
+客户端将执行两项操作：写入游戏目录，并推送至你的 GGG 账号，以便在其他设备登录时同样可用。装入游戏后的名称形如 `魔镜 - 开荒`，带语音的版本为 `魔镜 - 开荒语音版`。
+
+此后客户端将持续跟踪版本：上游更新、界面语言变更或语音包更换时，均会提示重新安装。
+
+> 查看是否存在新版本无需登录；**安装**则需要登录并开通。二者分开处理：过滤文件本身不收费，详见下一节。
+
+## 方式二：手动放入目录
+
+若不希望登录，或仅需试用，可直接下载文件：
+
+**[trade.kalandraeye.com/filters](https://trade.kalandraeye.com/filters)**
+
+三份及其语音版均可自由下载。下载后放入：
+
+```
+Documents/My Games/Path of Exile 2/
+```
+
+⚠️ 若已启用 OneDrive 备份，`Documents` 可能已被重定向至其他位置。请以游戏内能否识别为准，不要手动拼接路径。
+
+语音版的 mp3 也放同一个目录。
+
+## 在游戏里切换
+
+`Esc` → **选项** → **界面** → 从下拉框里选中它。
+
+安装几份即有几个选项，可随时切换，无需重启游戏。
+
+## 什么时候该换一份
+
+- **地面物品过多、难以辨识** → 向「速刷」方向调整
+- **疑似遗漏应拾取的物品** → 向「开荒」方向调整
+- **赛季初** → 先用开荒，T15 稳定后更换为刷图
+- **上游更新** → 客户端会提示；手动安装者可定期查看下载页
+
+## 常见问题
+
+**安装后没有变化。** 请先确认游戏内已选中该过滤器（见上一节三步）。过滤器不会自动生效，必须在选项中选定。
+
+**没有提示音。** mp3 需与过滤文件位于同一目录。此外我们叠加的是「可选提示音」，文件缺失不会使整条规则失声，因此也可能只是未触发该条规则。
+
+**是否存在封号风险。** 掉落过滤器是**游戏官方支持的功能**，Esc 菜单中的下拉列表即由官方提供。它只是一个文本文件，不接触游戏进程。
+
+---
+
+**下一篇**：[怎么查一件装备值多少钱](https://mirror.kalandraeye.com/guide/price-check.html) · [魔镜市集怎么用](https://mirror.kalandraeye.com/guide/market.html)
+
+---
+
+# 魔镜市集怎么用
+
+> Canonical: https://mirror.kalandraeye.com/guide/market.html
+> Language: zh-Hans
+
+官方交易站的问题不在于功能不足，而在于**条目过多**：单个下拉列表包含数千条词缀，其中绝大多数在当前物品类别上根本无法滚出。
+
+魔镜市集只做一件事：**表单随物品收窄**。选定弓后，词缀池收窄至弓可滚出的 55 条、过滤器收窄至 32 个，「目标条目位于第几个下拉列表」这一问题随之消失。
+
+打开地址：[trade.kalandraeye.com](https://trade.kalandraeye.com/)
+
+## 前提：需要客户端在运行
+
+市集搜索与角色试装**需要魔镜客户端在运行**。同一站点上的[掉落过滤器](https://mirror.kalandraeye.com/guide/loot-filter.html)与正则生成器无此要求，打开网页即可使用。
+
+这一依赖的原因如下：
+
+- **搜索使用你本人的官方交易会话**。每一次搜索、翻页与联系卖家，均由你本机的客户端发出，使用你的账号与 IP。我们的服务器对官方交易接口**不发起任何请求**，这是合规要求。
+- **角色试装运行的是 Path of Building 本体**，而非我们自行实现的伤害公式。该引擎驻留于客户端进程内，无法在浏览器中承载。
+
+页面首次打开时会自动连接本机客户端。连接失败时将显示「连接客户端」按钮，点击后会将客户端唤至前台；若客户端未启动，则一并启动。
+
+## 搜一件东西
+
+1. 在顶部选择**类别**（弓、法杖、戒指等）
+2. 词缀池与过滤器随即收窄至该类别
+3. 添加条件：所需词缀、数值下限、价格上限、插槽、等级等
+4. 搜索
+
+三语检索：物品名以英文、简中、繁中任一语言输入均可命中。同一物品在三个服的名称差异往往很大（「猎首」与 "Headhunter"），此处无需先行翻译。
+
+## 三个服怎么切
+
+顶栏一个下拉，国际服 / 国服 / 台服。切过去之后：
+
+- 赛季列表按服重新取（各服的赛季不一样）
+- 基底名按目标服的语言改写
+
+⚠️ 台服和简中**不是繁简转换的关系**。引路石 / 換界石、石板 / 碑牌、巨灵币 / 巨靈之幣——它们是两套完全不同的词。所以切服不只是换个开关，是整份名字目录换掉。
+
+## 排序：两组，不能混着理解
+
+页面上有两组排序，它们干的事完全不同：
+
+**GGG 的排序**（价格、DPS、等级等）决定**三千条中返回哪一百条**。更改排序键必须重新检索，因为「最靠前的 100 条」随排序而变。若需触及第 100 条以外的结果，更换排序键重新检索是唯一途径。
+
+**本地排序**（ΔDPS、ΔEHP、性价比）仅重排**已取回的十条结果**。它们基于你的角色计算，因此只能作用于已获取的数据。
+
+⚠️ 这两组**未绘制为同一排同款按钮**，目的是避免「性价比最高」被理解为全市场结论——该结论仅适用于已取回的这十条。
+
+## 角色试装
+
+载入角色后，每条挂单将直接给出换装后的 DPS 与有效血量变化。
+
+⚠️ 有一条必须知晓：**Path of Building 对未满足的属性需求不作任何惩罚**。一把力量不足、实际无法装备的武器，POB 仍会给出 +40% DPS。因此页面会单独标出「无法装备」——这不是脚注，而是结论。
+
+⚠️ 另需注意：角色页上的天赋树可点击，但改动**仅存在于页面中**，不会计入 DPS。该树目前是一个可交互的查看器。若需带入游戏，使用「同步到游戏」按钮——它会写出一份 `.build` 文件，在游戏内按 `P` 即可查看走线。
+
+## 实时监听
+
+检索完成后可开启实时监听：符合本次搜索条件的新挂单将自动送达，无需手动刷新。
+
+监听连接由客户端持有（握手需要你的会话），因此**关闭页面即终止监听**。在赛季初或搜寻紧俏物品时，该功能远优于反复手动检索。
+
+## 联系卖家 / 前往藏身处
+
+结果行上有这两颗按钮。
+
+⚠️ **离线卖家的按钮同样不会禁用**，此为有意设计。实测中几乎每一个「前往藏身处」凭据都属于离线卖家，禁用将导致该功能永远无法使用。
+
+技术层面的原因：GGG 签发的此类凭据有效期仅 300 秒，而一条挂单在屏幕上通常停留数小时。因此页面不存储该值，而是在点击的瞬间实时获取并发送。
+
+## 收藏和分享
+
+搜索条件可收藏并按文件夹整理，亦可发布为分享快照——**分享页免登录、无需客户端**，对方打开即可查看结果。可查看不等同于可检索。
+
+---
+
+**下一篇**：[怎么查一件装备值多少钱](https://mirror.kalandraeye.com/guide/price-check.html) · [掉落过滤器怎么装](https://mirror.kalandraeye.com/guide/loot-filter.html)
+
+---
+
+# PoB链接怎么导入魔镜？多平台BD导入教程
+
+> Canonical: https://mirror.kalandraeye.com/guide/pob-import.html
+> Language: zh-Hans
+
+在视频简介、论坛或攻略站找到一份 BD，作者往往会给出一个 PoB 分享链接。你不必照着截图，把每颗宝石和每个天赋重新录入魔镜。
+
+**复制受支持的 PoB 链接，粘贴到客户端的「导入」入口，就可以读取构筑，并选择怎样在剧情中使用它。** 除了短链接，标准 PoB 代码也能使用。
+
+这篇讲的是把一份构筑导入「开荒BD」，不是读取你账号里的真实角色。两者的用途不同：前者帮助跟着攻略开荒，后者用于角色查看和试装。
+
+## 支持哪些平台和输入方式？
+
+当前导入入口支持以下 PoB 分享来源：
+
+| 来源 | 可识别的分享地址形式 |
+| --- | --- |
+| pobb.in | `pobb.in/<分享ID>`，以及对应的 `/pob/<分享ID>` 地址 |
+| pob.codes | `pob.codes/b/<分享ID>` |
+| PoEDB 编年史 | `poedb.tw/pob/<分享ID>` |
+| POE2DB 编年史 | `poe2db.tw/pob/<分享ID>` |
+| Pastebin | `pastebin.com/<分享ID>`，以及对应的 raw 地址 |
+| PoB 代码 | 作者提供的完整构筑代码 |
+| 魔镜本站短链接 | `trade.kalandraeye.com/bd/<分享ID>` |
+
+表中写的是地址形式，不是可以直接导入的示例 BD。请复制作者提供的**完整 HTTPS 链接**，包括最后的分享 ID。
+
+另外要区分三个入口：
+
+- **「导入」**：粘贴 PoB 代码、上述受支持的 PoB 分享链接，或魔镜本站 BD 短链接。
+- **「导入 maxroll BD」**：POE2 的独立攻略页导入入口，接受对应的 maxroll 攻略页链接。
+- **普通攻略网页地址**：不是 PoB 分享链接，不能因为页面里写了 BD，就直接粘贴到 PoB 导入框。
+
+如果作者把 PoB 链接放在文章末尾，先进入文章，找到那个分享链接再复制。
+
+## 第一步：切换到构筑对应的游戏
+
+点击魔镜主窗口顶部显示游戏、区服和赛季的选择栏，选对 POE1 或 POE2，再打开左侧「开荒BD」。
+
+两代游戏的职业、宝石和天赋数据不同，不能互相混用。如果导入时提示游戏不匹配，应先切换游戏，而不是尝试修改链接内容。
+
+还要看一下作者标注的游戏版本。**能读取一份旧 BD，不代表它仍然适合当前赛季，也不代表旧版天赋一定能输出到当前游戏的规划器。**
+
+## 第二步：粘贴链接，点击「下一步」
+
+1. 在「开荒BD」页面点击「导入」。
+2. 粘贴完整 PoB 分享链接，或完整 PoB 代码。
+3. 点击「下一步」，等待构筑内容读取完成。
+
+读取后，会出现这份构筑可供选择的内容。不同 BD 包含的信息不同：有的只有一套技能，有的还带多套天赋与装备。
+
+![POE1中文客户端的导入框，已粘贴PoEDB的PoB链接，下方有下一步按钮](https://mirror.kalandraeye.com/shots/guides/campaign/zh/poe1-pob-import.webp)
+
+POE1 实拍：把 PoEDB 的 PoB 分享链接粘贴到「导入」框，点击「下一步」。具体分享 ID 已遮盖，操作时请使用作者提供的完整链接。
+
+**PoB 代码和受支持的外部 PoB 链接导入，本身不要求登录魔镜账号。** 魔镜本站短链接的导入需要登录，二者不要混淆。
+
+## 第三步：确认天赋，有多棵时再选择一套
+
+预览会显示「最终天赋」。当前导入规则以来源列表中的最后一棵树作为最终天赋；如果来源有多棵树，**还需要从其余选项中选择一套额外天赋，才能完成导入**。
+
+- 只有一棵树时，直接使用这一棵。
+- 恰好两棵树时，额外天赋会自动选好，检查名称即可。
+- 三棵及以上时，在「额外导入一套天赋」中选择一项；未选择时，「导入 BD」按钮会保持不可用。
+
+![POE1 PoB导入预览，包含最终天赋、尚未选择的额外天赋、七档章节技能和装备方案，导入按钮暂不可用](https://mirror.kalandraeye.com/shots/guides/campaign/zh/poe1-pob-options.webp)
+
+POE1 导入预览：章节配置和装备已显示，但额外天赋仍是「请选择」，因此底部的「导入 BD」还不能点击。POE2 使用相同的选择流程，章节选项按游戏区分。
+
+不要只看天赋点数，也要看作者给方案起的名字，例如开荒、转型前、特定装备之后等。作者给出的多套方案可能是不同打法，不一定是连续升级阶段。
+
+导入后，主方案和额外选择的方案作为两套并列天赋使用。**魔镜不会仅凭方案名称，就替你决定到了某个等级必须洗点。**
+
+想把路线显示到游戏天赋树上，后面再按[天赋规划器教程](https://mirror.kalandraeye.com/guide/build-planner.html)操作。
+
+## 第四步：为各章选择默认技能
+
+这是准备拿 BD 开荒时最值得认真看的一步。
+
+如果来源只有一套技能，所有章节会使用这一套。如果有多套，就在「关联章节技能」中，选择每章默认展示哪套方案：
+
+- 早期章节选适合起步的技能方案。
+- 后续章节按作者说明切到进阶方案。
+- 终局选择适合入图或后续玩法的配置，不要仅因为名字里有 Endgame 就忽略装备条件。
+
+多章可以共用一套方案，不需要为了填满表格强行选不同配置。**全部技能方案都会保留，没被设为某章默认的方案，也能在剧情浮层里切换查看。**
+
+如果作者只给了毕业配置，魔镜不会凭空补出一份可靠的开荒攻略。这时应寻找作者的开荒说明，或者在导入后添加自己的过渡配置。具体见[章节技能配置教程](https://mirror.kalandraeye.com/guide/campaign-skills.html)。
+
+## 第五步：选择装备方案，完成导入
+
+有些 PoB 会提供多套装备，例如开荒、低预算、毕业或其他用途。出现「装备方案」选项时，选择你实际准备参考的一套。
+
+不要默认列表最后一套就是角色毕业装备；它也可能是作者为其他用途保存的配置。
+
+检查完天赋、技能与装备选择后，点击「导入 BD」。构筑会出现在你的列表中。可以给它改一个自己容易辨认的名字，例如「电系开荒－过渡版」，避免以后和不同预算的版本混在一起。
+
+**导入并不等于已经设为当前使用。** 回到列表，点击这个 BD 的名称，确认「当前」栏显示的正是它。
+
+## 第六步：在剧情浮层里查看
+
+回到游戏，通过魔镜悬浮图标开启「剧情指引」，并在组件设置中打开「显示技能组」。进入对应章节后，即可查看关联的默认技能配置。
+
+多套方案可以在浮层里临时切换。任务指引的开启与游戏目录识别，见[剧情指引入门](https://mirror.kalandraeye.com/guide/campaign.html)。
+
+至此，这份链接不再只是收藏夹里的攻略：你已经可以在游戏旁查看技能，并继续把支持的天赋规划写入游戏。
+
+## 常见问题
+
+### 提示无法导入代码或链接，怎么办？
+
+先检查是不是表中支持的分享链接，是否完整，以及是否来自对应游戏。不要把聊天中的省略号、中文句号或说明文字一起复制进去。
+
+如果网页本身也打不开，可能是网络或来源服务不可用。能从作者那里拿到标准 PoB 代码时，也可以改用代码导入。
+
+### 同样是短链接，为什么魔镜的需要登录？
+
+外部 PoB 链接提供的是 PoB 构筑；魔镜本站链接保存的是完整剧情 BD，包括章节说明和配置关系。本站分享与导入使用魔镜账号，链接创建后有效期为 90 天。
+
+### 导入按钮不可用，是链接不支持吗？
+
+不一定。如果已经进入预览，先检查多棵天赋时是否选好了额外一套，以及出现的装备方案选项是否已选好。如果还没进入预览，再看输入框是否为空、页面是否提示已达到自定义 BD 数量上限。
+
+新建、复制和导入都占用自定义名额；内置 BD 不占用。达到上限时，可以清理不再需要的自定义配置，或按客户端提示了解更多额度。
+
+### 导入后为什么没有自动显示作者的文字攻略？
+
+PoB 分享主要承载构筑数据，不等于作者整篇攻略。转型条件、操作手法和预算说明，仍应结合原文阅读。你可以把最重要的几句话整理进章节说明，并保留作者来源。
+
+### 能直接分享给使用原版 PoB 的朋友吗？
+
+使用「复制 PoB 代码」。魔镜本站短链接是魔镜剧情 BD 的分享格式，不是原版 PoB 可以直接读取的链接。两种分享方式见[制作与分享 BD](https://mirror.kalandraeye.com/guide/build-share.html)。
+
+---
+
+**继续阅读：** [开启剧情指引](https://mirror.kalandraeye.com/guide/campaign.html) · [章节技能怎么选](https://mirror.kalandraeye.com/guide/campaign-skills.html) · [把天赋路线显示到游戏里](https://mirror.kalandraeye.com/guide/build-planner.html) · [自定义与分享 BD](https://mirror.kalandraeye.com/guide/build-share.html)
+
+---
+
+# POE1 S30 Covens 脏器查价与市集搜索
+
+> Canonical: https://mirror.kalandraeye.com/guide/poe1-viscera-price-check.html
+> Language: zh-Hans
+
+S30 Covens 新增了脏器（Viscera）。用魔镜可以在游戏里直接查价，也可以在市集按部位、基底和词缀数值搜索。
+
+## 先看类型、基底和固定词缀
+
+- **类型**：头部、上肢、躯干、下肢四种。市集里的对应按钮是「头部脏器」「手部脏器」「身体脏器」「腿部脏器」。
+- **基底**：物品的名字，例如「士兵之首」「人造附肢」「電極觸手」。
+- **固定词缀（Implicit）**：基底对应的效果。基底决定效果组，具体还要看档位与数值。
+
+几个基底与固定词缀的例子：
+
+| 基底 | 类型 | 固定词缀示例 |
+|---|---|---|
+| 士兵之首 | 头部 | 增加 23% 护甲 |
+| 人造附肢 | 上肢 | 增加攻击技能 17% 范围效果 |
+| 電極觸手 | 下肢 | +27% 闪电抗性 |
+
+**同一基底可能有不同档位的固定效果。** 例如「電極觸手」的低档、中档分别提供 14–18%、22–28% 闪电抗性，高档则是 +2–3% 闪电抗性上限。基底与固定词缀已经绑定，默认按类型和当前固定词缀查价，不额外限定基底。
+
+各基底的档位和范围可以在 [PoEDB 脏器列表](https://poedb.tw/cn/Viscera)查看。
+
+![人造附肢查价浮层：Arm Viscera 上肢类型，固定词缀为增加攻击技能 17% 范围效果](https://mirror.kalandraeye.com/shots/guides/poe1-viscera/en/price-appendage.webp)
+
+英文浮层示例：顶部是基底 Artificial Appendage，下方 Arm Viscera 是类型，蓝色一行是当前固定词缀。
+
+## 在游戏里用魔镜查价
+
+1. 启动魔镜，选好 **POE1、国际服和 Covens**。
+2. 在游戏里把鼠标放到脏器上，按 `Ctrl` + `E`。
+3. 浮层会显示基底、类型和识别到的固定词缀。默认不勾选基底，只按类型和基底词缀搜索，并把词缀当前数值作为下限。
+4. 确认条件后，点击「搜索」。
+
+以「電極觸手」为例：默认选择下肢脏器类型，闪电抗性的下限是 **27**，搜索下肢脏器中闪电抗性至少 27% 的物品，无需再勾选基底。
+
+想纳入数值较低的同类脏器，可以把下限从 27 改成 22，再搜索。物品等级可以按需要另外设置，不必每次都限定。
+
+![電極觸手英文查价浮层，Leg Viscera 类型，闪电抗性 27%，下限设置为 27](https://mirror.kalandraeye.com/shots/guides/poe1-viscera/en/price-galvanic.webp)
+
+图中基底勾选状态为旧版；当前默认只按类型和基底词缀搜索。下方的 total Elemental Resistance 是综合条件，不是额外一条固定词缀。
+
+## 把查价条件带到魔镜市集
+
+点击浮层上的 **「魔镜市集」** 按钮，英文界面对应 **Mirror**，就能把当前类型和已勾选的词缀条件带到[市集](https://trade.kalandraeye.com/)，继续调整数值和预算。
+
+搜索时需要保持魔镜客户端运行。
+
+## 在市集手动搜索脏器
+
+下面以「闪电抗性至少 27%、预算 30 混沌」的「電極觸手」为例。
+
+### 1. 选游戏、赛季和类型
+
+顶部选择 **POE1 → 国际服 → Covens**。
+
+在分类栏点击 **联盟物品 → 任何脏器**，再点击 **腿部脏器**。如果搜其他部位，就切到对应的头部、手部或身体按钮。
+
+### 2. 按需限定基底（可选）
+
+按默认策略搜索时，保持「任意基底」即可。下面演示手动限定基底：打开左侧「基底」选择器，选择 **電極觸手 / Galvanic Tentacle**。可以用中文或英文搜索名字。
+
+![魔镜市集中文脏器分类，已选腿部脏器，在基底选择器中输入 Galvanic 找到電極觸手](https://mirror.kalandraeye.com/shots/guides/poe1-viscera/market-base.webp)
+
+选择脏器部位后，基底列表随之缩小。输入 Galvanic，也能找到中文显示的「電極觸手」。
+
+### 3. 加固定词缀和数值
+
+1. 点击 **全部官方词缀**；没看到时，先展开词缀组里的 **「…」更多词缀种类**。
+2. 在词缀选择器右侧，把来源设为 **基底（Implicit）**。
+3. 搜索「闪电抗性」，选择 **+#% 闪电抗性**。
+4. 在这条条件的 **min** 中填入 **27**。
+
+选中基底不会自动加入词缀数值条件，需要在这里设置。要找闪电抗性上限档，则选择 **+#% 闪电抗性上限**，并填写对应下限。
+
+![全部官方词缀选择器，来源为基底，列出闪电抗性与闪电抗性上限等不同条件](https://mirror.kalandraeye.com/shots/guides/poe1-viscera/market-implicit.webp)
+
+来源选「基底」，再按物品实际效果选词缀；闪电抗性和闪电抗性上限是两种条件。
+
+### 4. 设预算并搜索
+
+价格上限填 **30**，计价选择 **混沌石等价物**，再点击「搜索」。
+
+手动限定基底后，这组条件就是：**腿部脏器 + 電極觸手基底 + 闪电抗性 ≥ 27% + 价格 ≤ 30 混沌等价**。
+
+![中文市集筛选设置示例：電極觸手、闪电抗性下限 27、混沌等价价格上限 30](https://mirror.kalandraeye.com/shots/guides/poe1-viscera/market-query.webp)
+
+市集筛选设置实拍，展示基底、词缀下限和预算的位置。
+
+---
+
+**相关指南**：[国际服入坑与常用工具](https://mirror.kalandraeye.com/guide/international-starter.html) · [魔镜查价怎么用](https://mirror.kalandraeye.com/guide/price-check.html)
+
+---
+
+# 怎么查一件装备值多少钱
+
+> Canonical: https://mirror.kalandraeye.com/guide/price-check.html
+> Language: zh-Hans
+
+《流放之路》没有官方定价。一件装备的价值取决于**当前有多少人挂出条件相近的物品、定价几何**。因此「查价」本质上是一次交易行检索：将该装备的特征转换为搜索条件，再观察返回挂单的开价区间。
+
+手动完成这一流程需要：在游戏内复制物品 → 打开交易网站 → 从上千条词缀中定位相关条目 → 逐条勾选 → 填写数值下限 → 执行搜索。单件约一分钟，整个背包则需半小时。
+
+魔镜将该流程压缩为一个热键。
+
+## 操作步骤
+
+1. 启动魔镜客户端并保持后台运行（它不会夺取游戏焦点）
+2. 在游戏内将鼠标**悬停**于目标装备上
+3. 按下 `Ctrl` + `E`
+
+浮层将出现在物品旁，列出该装备的全部词缀与一个参考成交价。
+
+> 热键可在客户端「快捷键」页修改，亦可绑定至手柄——所有功能均支持手柄按键触发。
+
+## 浮层各项说明
+
+**词缀按类型分色。** 破裂、工艺、腐化各有对应颜色，因其价值差异显著：一条高阶破裂词缀的价值可能超过该装备其余部分之和；而工艺词缀为买家自行可加，通常不计入溢价。
+
+**每条词缀前设有复选框。** 默认仅勾选数条，此为有意设计，原因见下节。
+
+**数值可设定下限。** 勾选「生命上限」后，浮层将依该装备实际滚出的数值给出下限；可手动下调，以扩大结果范围、增加样本量。
+
+## 为何不应全部勾选
+
+全部勾选等同于询问「市场上是否存在与此**完全一致**的物品」。答案通常是否定的，检索返回零条结果——而零条结果并不代表价格高，它代表**未获得任何信息**。
+
+更有效的提问方式是「与此**条件相近**的物品成交价几何」。因此：
+
+- 勾选**买家愿意付费**的条目（生命、抗性、伤害、技能等级）
+- 不勾选无人检索的条目（多数工艺词缀、低阶随机词缀）
+- 适度下调数值下限，以获取足够样本
+
+这一步是查价流程中唯一需要判断的环节，也是魔镜不代为决定的原因：哪些词缀具备价值，取决于当前版本、当前赛季，以及市场上正在流行的构筑。
+
+## 综合词缀：一次检索「总抗性」
+
+买家选购戒指时，考量的通常不是「火抗 ≥ 30」，而是三抗总和是否达标。交易站原生支持该问法，称为**综合词缀**（pseudo）——总元素抗性、总生命等。
+
+浮层将这些条目单独列出，点击即可加入检索条件。相比逐条勾选抗性，使用综合词缀更为准确，因为市场定价依据的正是总量。
+
+## 若干特殊情形
+
+**未鉴定传奇。** 此类物品没有名称，交易站亦不为未鉴定物品索引名称，因此只能按「基底 + 未鉴定」检索，其结果本质上是一个**赌性定价**。魔镜会由基底反查该基底可产出的全部传奇并列出，选定后整条查询才切换至对应档位。
+
+**关联物品。** 检索碎片、门票或传奇时，浮层会一并列出上游数据中与其同组的物品及价格，便于比较。需注意该关系表示「相关」，并不代表「此物必定产出彼物」。
+
+**分解粉尘**（流放之路 1）。传奇在君锋镇分解可得的粉尘数量直接计算于浮层上——部分情况下分解收益高于直接出售。
+
+## 检索完成之后
+
+浮层底部提供数个出口：
+
+- **Search** —— 以当前勾选条件在官方市集打开，筛选条件原样带入
+- **两个市集入口** —— 其一携带 GGG 的存档 id（将消耗一次搜索配额），其二携带**查询本身**进入[魔镜市集](https://mirror.kalandraeye.com/guide/market.html)，在该处表单以可编辑副本形式呈现，可继续调整
+
+## 批量检索整屏物品
+
+逐件悬停效率有限。按下 `Ctrl` + `D` 截取当前画面一帧，魔镜将**在本机**识别屏幕上的全部物品名并批量查价，约一至两秒返回结果。截图不会上传。
+
+该路径仅依据名称识别，因此适用于通货、传奇、命运卡等由名称决定价格的物品；带随机词缀的装备仍需逐件悬停查询。
+
+---
+
+**下一篇**：[魔镜市集怎么用](https://mirror.kalandraeye.com/guide/market.html) · [掉落过滤器怎么装](https://mirror.kalandraeye.com/guide/loot-filter.html)
+
+---
+
+# Path of Exileの始め方：ダウンロード・便利なツール・トレード
+
+> Canonical: https://mirror.kalandraeye.com/ja/guide/international-starter.html
+> Language: ja
+
+ゲームクライアントに加えて、アイテムフィルター、価格チェックツール、トレード用の検索画面を用意しておくと便利です。このガイドでは、Path of Exile 1とPath of Exile 2のダウンロード方法、便利なツール、情報サイトを紹介します。
+
+当サイトではMirrorを開発しています。以下の価格チェック、フィルター、トレードの説明にはMirrorを使用します。
+
+## 1. アカウントを作成してゲームをダウンロードする
+
+- [Path of Exile 1：pathofexile.com](https://www.pathofexile.com/)
+- [Path of Exile 2：pathofexile2.com](https://pathofexile2.com/)
+
+それぞれの公式サイトの **Create Account** からアカウントを作成し、クライアントをダウンロードします。購入する場合は、先に公式サイトで現在のプレイ条件を確認してください。
+
+![Path of Exile 1公式サイトのヘッダー。左上にCreate Account、右側にPCクライアントへのリンクがある](https://mirror.kalandraeye.com/shots/guides/international-starter/poe1-entry.webp)
+
+POE1：左上のCreate Accountでアカウントを作成します。Windows版クライアントはPCボタンからダウンロードできます。
+
+![WindowsインストーラーのボタンがあるPath of Exile 2のダウンロードページ](https://mirror.kalandraeye.com/shots/guides/international-starter/poe2-download.webp)
+
+POE2：公式の[ダウンロードページ](https://pathofexile2.com/download)でWindowsを選びます。
+
+最初のキャラクターは、現在のリーグの通常モード（ハードコアではないモード）がおすすめです。他のプレイヤーとトレードしたい場合は、Solo Self-Found（SSF）を選ばないでください。
+
+## 2. 便利なツール
+
+価格チェック、アイテムフィルター、トレード、正規表現検索には、それぞれ別のツールが使われることもあります。Mirrorはその多くをひとつのアプリにまとめ、POE1とPOE2の両方に対応しています。
+
+[Mirrorをダウンロード](https://mirror.kalandraeye.com/en/download.html)（英語ページ）し、ゲーム、レルム、言語を選択します。
+
+### 価格チェック
+
+Mirrorを起動した状態で、ゲーム内のアイテムにカーソルを合わせて`Ctrl` + `E`を押すと、価格チェック画面が開きます。モッドを確認し、条件の近い出品を検索できます。
+
+![Mirrorの英語版価格チェック画面。選択したモッド、下限値、検索ボタンが表示されている](https://mirror.kalandraeye.com/shots/guides/international-starter/en/price.webp)
+
+価格チェック画面では、モッドを選択し、それぞれの下限値を調整できます。
+
+Mirrorは価値の高いモッドを一部自動で選択します。モッドに詳しくなくても、初期選択のまま検索できます。
+
+### アイテムフィルター
+
+アイテムフィルターはドロップのラベル表示を変更し、有用なアイテムを目立たせ、不要なアイテムを非表示にします。まずはレベリング用を使い、装備や周回速度が向上したら、表示対象を絞ったものに切り替えましょう。
+
+Mirrorのクライアントにはフィルターのインストール機能があります。[フィルターページ](https://trade.kalandraeye.com/filters)からファイルを手動でダウンロードすることもできます。
+
+![Mirrorの英語版フィルターページ。ゲーム選択とLeveling、Atlas、Speedの各バージョンが表示されている](https://mirror.kalandraeye.com/shots/en/web-filter.webp)
+
+ゲームを選び、用途に合うフィルターを選択します。画像はPOE2の画面です。
+
+インストール後、ゲーム内の設定でフィルターを選択して有効にします。クライアントのワンクリックインストールにはログインと有効な利用プランが必要です。フィルターの手動ダウンロードも利用できます。
+
+### Mirror Market
+
+[Mirror Market](https://trade.kalandraeye.com/)では、カテゴリ、モッド、予算を指定して装備を検索できます。
+
+アイテムのカテゴリを選ぶと、そのカテゴリに付かないモッドが候補から除外されます。検索条件を追加する前に、モッドの候補を絞り込めます。
+
+たとえば、ライフと耐性の付いた指輪を探す場合は、次のように操作します。
+
+1. ゲーム、レルム、リーグを選択します。
+2. 指輪のカテゴリを選び、ライフと耐性の条件を追加します。
+3. 各モッドの下限値と価格の上限を設定し、検索します。
+4. アイテムの性能と装備要件を確認してから、出品者に連絡します。
+
+![Mirror Marketの英語版検索フォーム。アイテムカテゴリ、価格上限、モッド条件が表示されている](https://mirror.kalandraeye.com/shots/guides/international-starter/en/market.webp)
+
+マーケットの検索フォーム。画像は武器の検索画面です。指輪を探す場合は、対応するカテゴリを選んでください。
+
+Mirror Marketは公式トレードデータを使用します。検索中はMirrorのクライアントを起動しておいてください。
+
+### その他のツール
+
+Mirrorには相場情報、通貨の交換比率、正規表現ツール、早見表、タイマー、収益記録もあります。ゲームごとの対応機能は[クライアント紹介](https://mirror.kalandraeye.com/en/client.html)（英語）をご覧ください。
+
+## 3. 役立つ情報サイト
+
+### poe.ninja：人気のクラスとビルド
+
+[poe.ninja](https://poe.ninja/)
+
+相場はMirrorで確認できます。poe.ninjaでは人気のクラス、スキル、ビルドを調べたり、個々のキャラクターの装備、ジェム、パッシブツリーを確認したりできます。
+
+![poe.ninjaの英語版Buildsページ。リーグ選択とアセンダンシークラスの分布が表示されている](https://mirror.kalandraeye.com/shots/guides/international-starter/en/ninja-builds.webp)
+
+[Buildsページ](https://poe.ninja/poe1/builds)でリーグとクラスを選び、スキルで絞り込みます。ゲームは画面上部で切り替えられます。
+
+### PoEDB：アイテム・スキル・モッドのデータ
+
+[POE1データベース（日本語）](https://poedb.tw/jp/) · [POE2データベース（日本語）](https://poe2db.tw/jp/)
+
+アイテムベース、ユニーク、スキル、モンスター、モッドを調べられます。クラフトやアイテムの評価にはモッド表が役立ちます。付与されるモッドの種類、ティア、必要なアイテムレベル、数値の範囲、抽選の重みを確認できます。
+
+![PoEDBの英語版指輪モッド表。最大ライフのティア、アイテムレベル、数値の範囲、抽選の重みが表示されている](https://mirror.kalandraeye.com/shots/guides/international-starter/en/poedb-modifiers.webp)
+
+[指輪のモッドページ（英語）](https://poedb.tw/us/Rings#ModifiersCalc)でモッドをクリックすると、各ティアを確認できます。
+
+掲載画像は英語版の画面です。操作の参考用であり、画像内のリーグ名、バージョン、価格は最新情報ではありません。画像をクリックすると拡大できます。
+
+---
+
+**関連ガイド（英語）：** [価格チェック](https://mirror.kalandraeye.com/en/guide/price-check.html) · [アイテムフィルターの導入](https://mirror.kalandraeye.com/en/guide/loot-filter.html) · [Mirror Marketの使い方](https://mirror.kalandraeye.com/en/guide/market.html)
+
+---
+
+# POE1 Covens：臓器（Viscera）の価格チェックとトレード検索
+
+> Canonical: https://mirror.kalandraeye.com/ja/guide/poe1-viscera-price-check.html
+> Language: ja
+
+臓器（Viscera）はPOE1の3.30 Covensで追加されたアイテムです。Mirrorでゲーム内から価格を調べたり、Mirror Marketで部位・ベース・モッドの数値を指定して検索したりできます。
+
+掲載画像は英語版の画面です。操作手順のボタン名も英語UIに合わせています。
+
+## 部位・ベース・固定モッドを確認する
+
+- **部位**：Head、Arm、Body、Legの4種類です。マーケットではそれぞれ別のカテゴリになっています。
+- **ベース**：Soldier's Head、Artificial Appendage、Galvanic Tentacleなどのアイテム名です。
+- **固定モッド（Implicit）**：そのベースに対応する効果です。ベース名に加えて、ティアと数値も確認します。
+
+ベースと固定モッドの例です。
+
+| ベース | カテゴリ | 固定モッドの例 |
+|---|---|---|
+| Soldier's Head（兵士の頭部） | Head Viscera | アーマーが23%増加 |
+| Artificial Appendage（人工の肢） | Arm Viscera | アタックの効果範囲が17%増加 |
+| Galvanic Tentacle（電気を帯びた触手） | Leg Viscera | 雷耐性 +27% |
+
+**同じベースでも、ティアによって固定モッドの効果が変わることがあります。** Galvanic Tentacleは低・中ティアでは雷耐性 +14–18%、+22–28%ですが、高ティアでは**雷耐性の最大値 +2–3%**になります。固定モッドはベースに紐づいているため、標準では部位と実際の固定モッドで検索し、ベースは指定しません。
+
+各ティアの効果と範囲は[PoEDBの臓器一覧](https://poedb.tw/jp/Viscera)で確認できます。
+
+![Artificial Appendageの価格チェック画面。Arm Visceraの部位と、アタックの効果範囲17%増加の固定モッドが表示されている](https://mirror.kalandraeye.com/shots/guides/poe1-viscera/en/price-appendage.webp)
+
+上部がベース名、その下のArm Visceraがカテゴリです。青い行に現在の固定モッドが表示されます。
+
+## ゲーム内で価格を調べる
+
+1. Mirrorを起動し、**POE1・International・Covens**を選びます。
+2. ゲーム内で臓器にカーソルを合わせ、`Ctrl` + `E`を押します。
+3. ベース、カテゴリ、読み取った固定モッドが表示されます。ベースは初期状態では選択されません。部位と固定モッドで検索し、モッドの現在値が下限になります。
+4. 条件を確認し、**Search**を押します。
+
+Galvanic Tentacleで雷耐性の下限が**27**の場合、標準の条件ではベースを限定せず、雷耐性27%以上のLeg Visceraを検索します。
+
+低い数値の臓器も含めたい場合は、下限を27から22に下げて再検索します。アイテムレベルは、必要なときに追加で指定できます。
+
+![Galvanic Tentacleの価格チェック画面。Leg Visceraと雷耐性27%、下限27が表示されている](https://mirror.kalandraeye.com/shots/guides/poe1-viscera/en/price-galvanic.webp)
+
+画像のベース選択状態は旧仕様です。現在の標準検索は部位と固定モッドのみを使います。total Elemental Resistanceは集計条件で、別の固定モッドではありません。
+
+## 現在の条件をMirror Marketに渡す
+
+価格チェック画面の **Mirror** を押すと、現在の部位と選択したモッド条件を[Mirror Market](https://trade.kalandraeye.com/)に引き継げます。そこで数値や予算を調整できます。
+
+検索中はMirrorのクライアントを起動しておいてください。
+
+## マーケットで手動検索する
+
+ここでは、**雷耐性27%以上、予算30カオスのGalvanic Tentacle**を探します。
+
+### 1. ゲーム・リーグ・部位を選ぶ
+
+画面上部で **POE1 → International → Covens** を選びます。
+
+カテゴリの **League items → Any Viscera** を開き、**Leg Viscera**を選びます。ほかの部位を探す場合はHead、Arm、Bodyを選んでください。
+
+### 2. 必要な場合だけベースを指定する
+
+標準の検索条件では **Any Base** のままで構いません。ベースを限定する場合は、左側の **Base** を開き、**Galvanic Tentacle**を検索して選びます。下の画像は、この任意の操作例です。
+
+![League items、Any Viscera、Leg Visceraを選択し、ベース候補からGalvanic Tentacleを探している画面](https://mirror.kalandraeye.com/shots/guides/poe1-viscera/en/market-base.webp)
+
+ベースの候補は選択した部位に絞られます。英語UIではGalvanic Tentacleと入力します。
+
+### 3. 固定モッドと下限を追加する
+
+1. **All official stats**を開きます。見当たらない場合は、モッドグループの **…（More kinds of modifier）** を展開します。
+2. 選択画面の右側にあるソースを **Implicit** にします。
+3. Lightning Resistanceで検索し、**+#% to Lightning Resistance**を選びます。
+4. 追加された条件の **min** に **27** を入力します。
+
+ベースを選ぶだけでは、モッドの数値条件は追加されません。この欄で指定します。最大耐性のティアを探す場合は、**+#% to maximum Lightning Resistance**を選び、対応する下限を入力します。
+
+![ソースをImplicitにしたモッド選択画面。Lightning Resistanceとmaximum Lightning Resistanceが別項目になっている](https://mirror.kalandraeye.com/shots/guides/poe1-viscera/en/market-implicit.webp)
+
+アイテムの実際の効果に合う項目を選びます。雷耐性と雷耐性の最大値は別の条件です。
+
+### 4. 予算を設定して検索する
+
+価格の上限を **30**、通貨を **Chaos Orb Equivalent** に設定し、**Search**を押します。
+
+ベースも指定した場合の条件は、**Leg Viscera + Galvanic Tentacle + 雷耐性27%以上 + 30カオス相当以下**です。
+
+![検索条件の設定例。Galvanic Tentacle、雷耐性の下限27、価格の上限30カオス相当を指定している](https://mirror.kalandraeye.com/shots/guides/poe1-viscera/en/market-query.webp)
+
+ベース、固定モッドの下限、予算を指定した検索フォームです。
+
+---
+
+**関連ガイド：** [Path of Exileの始め方と便利なツール](https://mirror.kalandraeye.com/ja/guide/international-starter.html) · [価格チェックの使い方（英語）](https://mirror.kalandraeye.com/en/guide/price-check.html)
+
+---
+
+# 流亡黯道國際服入坑指南：下載、工具與中文交易
+
+> Canonical: https://mirror.kalandraeye.com/tw/guide/international-starter.html
+> Language: zh-Hant
+
+玩國際服，除了下載遊戲，通常還要準備查價工具、掉落過濾器，以及方便自己使用的交易介面。這篇整理了下載入口、常用工具和網站，POE1、POE2 玩家都可以參考。
+
+文中會介紹我們開發的魔鏡，查價、過濾器和市集部分用魔鏡示範。
+
+## 一、註冊和下載
+
+- [POE1 官網：pathofexile.com](https://www.pathofexile.com/)
+- [POE2 官網：pathofexile2.com](https://pathofexile2.com/)
+
+點擊官網的 **Create Account** 註冊帳號，再下載客戶端。是否需要購買或取得遊玩資格，請查看官網目前的說明。
+
+![POE1 官網頂部的 Create Account 註冊入口與 PC 下載入口](https://mirror.kalandraeye.com/shots/guides/international-starter/poe1-entry.webp)
+
+POE1：左上角 Create Account 註冊，右側 PC 是 Windows 客戶端入口。
+
+![POE2 官網 Downloads 頁面與 Windows 安裝程式入口](https://mirror.kalandraeye.com/shots/guides/international-starter/poe2-download.webp)
+
+POE2：官網頂部同樣有 Create Account；[下載頁](https://pathofexile2.com/download)選擇 Windows 客戶端。
+
+從中國大陸連線到國際服時，如果延遲高、切換地圖時斷線，可以嘗試遊戲加速器的國際服線路，並在登入介面比較不同閘道的連線狀況。
+
+建立角色時建議先選目前賽季的一般模式。準備和其他玩家交易的話，不要選自力模式（SSF）。
+
+## 二、POE1 遊戲中文化
+
+POE1 國際服需要中文介面，可以使用 [PoEDB 的中文化頁面](https://poedb.tw/tw/chinese)提供的工具。下面以支援繁體與簡體中文的 **VPatchGGPK3** 為例；同頁的 PoeChinese3 只支援繁體中文。
+
+1. 在頁面找到「Pin 碼 繁體中文/簡體中文」，透過下載連結取得 **VPatchGGPK3_win-x64.zip**，解壓縮。
+2. 關閉遊戲，開啟 **VPatchGGPK.exe**。如果提示缺少執行環境，安裝頁面列出的 Microsoft .NET Desktop Runtime 8。
+3. 選擇遊戲檔案：獨立客戶端選擇安裝目錄裡的 **Content.ggpk**；Steam / Epic 客戶端選擇 **Bundles2** 目錄裡的索引檔案，實際檔名依頁面說明選擇。
+4. 語系選擇 **tw**，輸入 PoEDB 頁面頂部目前顯示的 **tw PIN**，點擊「套用中文化」。
+5. 看到「Done! 中文化完成!」後啟動遊戲，在登入介面選擇第二個法國國旗切換語言。
+
+![PoEDB 中文化頁面頂部的 tw 和 cn PIN，以及遊戲和修補程式版本](https://mirror.kalandraeye.com/shots/guides/international-starter/poedb-chinese.webp)
+
+PIN 會隨更新變動，請使用[頁面](https://poedb.tw/tw/chinese)當時顯示的值，不要照抄截圖。
+
+遊戲更新後，需要依頁面說明重新中文化。該工具會修改遊戲檔案，有違反遊戲使用條款的風險，使用前請備份原始檔案。
+
+## 三、常用工具：查價、過濾器和中文市集
+
+查價工具、過濾器、交易站中文化、正則產生器，這些通常需要分別找工具。魔鏡把大部分常用功能集中到了一起，支援 POE1 和 POE2。
+
+[下載魔鏡](https://mirror.kalandraeye.com/tw/download.html)。安裝後選好遊戲、區服和語言，先用下面這三項。
+
+### 1. 查價
+
+在遊戲裡把滑鼠移到物品上，按 `Ctrl` + `E`，就能開啟查價浮層，查看詞綴並搜尋相近物品的掛單。
+
+![魔鏡查價浮層中的詞綴勾選、數值下限和搜尋入口，圖為簡體中文介面](https://mirror.kalandraeye.com/shots/guides/international-starter/price.webp)
+
+查價浮層：勾選用於比較的詞綴，調整數值下限後搜尋。
+
+查價時，魔鏡會自動勾選一些高價值詞綴。不熟悉裝備詞綴的話，可以直接使用預設勾選的詞綴搜尋。
+
+### 2. 掉落過濾器
+
+過濾器用顏色、字體大小、提示音等方式區分掉落，也可以隱藏不需要的物品。開荒時建議用顯示範圍較寬的版本，等裝備和刷圖效率提升後，再提高嚴格度。
+
+魔鏡客戶端有過濾器安裝入口，也可以在[過濾器頁面](https://trade.kalandraeye.com/tw/filters)手動下載。
+
+![魔鏡過濾器頁面，提供遊戲切換與開荒、異界、速刷等版本](https://mirror.kalandraeye.com/shots/web-filter.webp)
+
+先選對應遊戲，再選過濾版本。圖中為 POE2 頁面。
+
+安裝後還需要到遊戲設定裡選取該過濾器，才會生效。手動下載與客戶端一鍵安裝是兩種方式；其中客戶端一鍵安裝需要登入並開通。
+
+### 3. 中文市集
+
+官方交易站可以依物品、詞綴和價格搜尋。不熟悉英文物品名、詞綴名，可以直接用[魔鏡市集](https://trade.kalandraeye.com/tw/)的中文介面，支援英文、簡中、繁中檢索。
+
+選好物品類別後，魔鏡市集會先篩掉該類別不會出現的詞綴，縮小可選範圍，不用在幾千條詞綴裡逐一尋找。
+
+比如想買一枚補生命和抗性的戒指：
+
+1. 選好遊戲、國際服和賽季。
+2. 選擇戒指類別，加入生命、抗性條件。
+3. 設定最低屬性要求和價格上限，再搜尋。
+4. 查看裝備屬性與需求，找到合適的掛單後聯絡賣家。
+
+![魔鏡市集簡體中文介面中的物品類別、價格範圍和詞綴篩選](https://mirror.kalandraeye.com/shots/guides/international-starter/market.webp)
+
+市集篩選區。圖中是武器查詢，戒指需要切換到對應類別。
+
+魔鏡市集使用官方交易資料，搜尋時需要保持客戶端執行。
+
+### 其他功能
+
+魔鏡還整合了即時行情、通貨兌換比率、正則、速查圖、計時器和收益統計等功能。兩代遊戲的具體支援範圍見[官網說明](https://mirror.kalandraeye.com/tw/client.html)。
+
+## 四、常用網站
+
+### poe.ninja：看熱門職業和配裝
+
+網址：[poe.ninja](https://poe.ninja/)
+
+行情可以直接在魔鏡裡查看。poe.ninja 主要用來了解目前賽季的熱門職業、技能和配裝，也可以查看具體角色的裝備、技能搭配與天賦。
+
+![poe.ninja 繁體中文流派頁面，顯示賽季選擇、職業分布與篩選入口](https://mirror.kalandraeye.com/shots/guides/international-starter/ninja-builds.webp)
+
+[poe.ninja 流派頁](https://poe.ninja/zh-tw/poe1/builds)：選賽季、點職業，再依技能篩選。圖中為 POE1，頂部可以切到 POE2。
+
+### PoEDB：查物品、技能和詞綴資料
+
+網址：[POE1 資料庫](https://poedb.tw/tw/) · [POE2 資料庫](https://poe2db.tw/tw/)
+
+PoEDB 支援中文，可以查詢裝備基底、傳奇物品、技能、怪物和詞綴資料。比如想知道某個部位能出哪些詞綴、詞綴有幾階、數值範圍是多少，都可以在這裡查。
+
+![PoEDB 戒指詞綴頁，展開最大生命詞綴後顯示 T1 至 T8 的需求等級、數值範圍與權重](https://mirror.kalandraeye.com/shots/guides/international-starter/poedb-modifiers.webp)
+
+[PoEDB 戒指詞綴頁](https://poedb.tw/tw/Rings#ModifiersCalc)：點擊一條詞綴，可以查看各階的物品等級要求、數值範圍和權重。
+
+截圖僅作操作示意，部分介面為簡體中文，其中的賽季、版本和價格不代表目前資料。點擊圖片可放大查看。
+
+---
+
+**相關教學**：[怎麼查一件裝備值多少錢](https://mirror.kalandraeye.com/tw/guide/price-check.html) · [掉落過濾器怎麼裝](https://mirror.kalandraeye.com/tw/guide/loot-filter.html) · [魔鏡市集怎麼用](https://mirror.kalandraeye.com/tw/guide/market.html)
+
+---
+
+# 掉落過濾器怎麼裝
+
+> Canonical: https://mirror.kalandraeye.com/tw/guide/loot-filter.html
+> Language: zh-Hant
+
+《流亡黯道》2 中，單張地圖掉落的物品絕大多數不具備撿取價值。掉落過濾器決定**哪些顯示、哪些完全不繪製於地面**，並可為高價值物品附加提示音與光柱。
+
+這是本作中**效益最高的一項設定**：一次安裝，此後每張地圖均可節省時間。
+
+## 我們發的是什麼
+
+我們不自行撰寫過濾規則，而是轉發 **[NeverSink](https://github.com/NeverSinkDev)** 的版本——社群公認的那一份，採用 MIT 授權。我們所做的是依據目前經濟資料定製，並劃分為三份：
+
+| 哪一份 | 適合什麼時候 |
+|---|---|
+| **開荒** | 自開局至異界 T15。顯示範圍較寬，避免遺漏 |
+| **刷圖** | T15 階段：升級裝備、累積通貨、補齊配裝所缺部件 |
+| **速刷** | 配裝成型之後。僅保留高價值物品，地面顯著簡潔 |
+
+每一份另提供**帶語音的版本**：高價值物品掉落時給出語音提示。
+
+⚠️ 語音版只有《流亡黯道》2 有。POE1 不支援自訂提示音，所以那幾份不會出現在介面裡。
+
+**三份可同時安裝**，遊戲內隨時切換，無需預先取捨：開荒階段使用開荒，進入刷圖階段後更換即可。
+
+## 方式一：客戶端一鍵安裝（建議）
+
+打開魔鏡客戶端 →「過濾」頁 → 選一份 → 裝。
+
+客戶端將執行兩項操作：寫入遊戲目錄，並推送至你的 GGG 帳號，以便在其他裝置登入時同樣可用。裝入遊戲後的名稱形如 `魔鏡 - 開荒`，帶語音的版本為 `魔鏡 - 開荒語音版`。
+
+此後客戶端將持續追蹤版本：上游更新、介面語言變更或語音包更換時，均會提示重新安裝。
+
+> 查看是否存在新版本無需登入；**安裝**則需要登入並開通。兩者分開處理：過濾檔案本身不收費，詳見下一節。
+
+## 方式二：手動放入目錄
+
+若不希望登入，或僅需試用，可直接下載檔案：
+
+**[trade.kalandraeye.com/tw/filters](https://trade.kalandraeye.com/tw/filters)**
+
+三份及其語音版均可自由下載。下載後放入：
+
+```
+Documents/My Games/Path of Exile 2/
+```
+
+⚠️ 若已啟用 OneDrive 備份，`Documents` 可能已被重新導向至其他位置。請以遊戲內能否識別為準，不要手動拼接路徑。
+
+語音版的 mp3 也放同一個目錄。
+
+## 在遊戲裡切換
+
+`Esc` → **選項** → **介面** → 從下拉選單裡選中它。
+
+安裝幾份即有幾個選項，可隨時切換，無需重開遊戲。
+
+## 什麼時候該換一份
+
+- **地面物品過多、難以辨識** → 向「速刷」方向調整
+- **疑似遺漏應撿取的物品** → 向「開荒」方向調整
+- **賽季初** → 先用開荒，T15 穩定後更換為刷圖
+- **上游更新** → 客戶端會提示；手動安裝者可定期查看下載頁
+
+## 常見問題
+
+**安裝後沒有變化。** 請先確認遊戲內已選中該過濾器（見上一節三步）。過濾器不會自動生效，必須在選項中選定。
+
+**沒有提示音。** mp3 需與過濾檔案位於同一目錄。此外我們疊加的是「可選提示音」，檔案缺失不會使整條規則失聲，因此也可能只是未觸發該條規則。
+
+**是否存在封號風險。** 掉落過濾器是**遊戲官方支援的功能**，Esc 選單中的下拉選單即由官方提供。它只是一個文字檔，不接觸遊戲行程。
+
+---
+
+**下一篇**：[怎麼查一件裝備值多少錢](https://mirror.kalandraeye.com/tw/guide/price-check.html) · [魔鏡市集怎麼用](https://mirror.kalandraeye.com/tw/guide/market.html)
+
+---
+
+# 魔鏡市集怎麼用
+
+> Canonical: https://mirror.kalandraeye.com/tw/guide/market.html
+> Language: zh-Hant
+
+官方交易站的問題不在於功能不足，而在於**條目過多**：單個下拉選單包含數千條詞綴，其中絕大多數在目前物品類別上根本無法滾出。
+
+魔鏡市集只做一件事：**表單隨物品收窄**。選定弓後，詞綴池收窄至弓可滾出的 55 條、過濾器收窄至 32 個，「目標條目位於第幾個下拉選單」這一問題隨之消失。
+
+打開網址：[trade.kalandraeye.com](https://trade.kalandraeye.com/tw)
+
+## 前提：需要客戶端在執行
+
+市集搜尋與角色試裝**需要魔鏡客戶端在執行**。同一站點上的[掉落過濾器](https://mirror.kalandraeye.com/tw/guide/loot-filter.html)與正則產生器無此要求，打開網頁即可使用。
+
+這一依賴的原因如下：
+
+- **搜尋使用你本人的官方交易工作階段**。每一次搜尋、翻頁與聯絡賣家，均由你本機的客戶端發出，使用你的帳號與 IP。我們的伺服器對官方交易介面**不發起任何請求**，這是合規要求。
+- **角色試裝執行的是 Path of Building 本體**，而非我們自行實作的傷害公式。該引擎駐留於客戶端行程內，無法在瀏覽器中承載。
+
+頁面首次打開時會自動連接本機客戶端。連線失敗時將顯示「連接客戶端」按鈕，點擊後會將客戶端喚至前台；若客戶端未啟動，則一併啟動。
+
+## 搜一件東西
+
+1. 在頂部選擇**類別**（弓、法杖、戒指等）
+2. 詞綴池與過濾器隨即收窄至該類別
+3. 加入條件：所需詞綴、數值下限、價格上限、插槽、等級等
+4. 搜尋
+
+三語檢索：物品名以英文、簡中、繁中任一語言輸入均可命中。同一物品在三個服的名稱差異往往很大（「獵首」與 "Headhunter"），此處無需先行翻譯。
+
+## 三個服怎麼切
+
+頂欄一個下拉選單，國際服 / 國服 / 台服。切過去之後：
+
+- 賽季列表按服重新取（各服的賽季不一樣）
+- 基底名按目標服的語言改寫
+
+⚠️ 台服和簡中**不是繁簡轉換的關係**。換界石 / 引路石、碑牌 / 石板、巨靈之幣 / 巨灵币——它們是兩套完全不同的詞。所以切服不只是換個開關，是整份名字目錄換掉。
+
+## 排序：兩組，不能混著理解
+
+頁面上有兩組排序，它們做的事完全不同：
+
+**GGG 的排序**（價格、DPS、等級等）決定**三千條中回傳哪一百條**。變更排序鍵必須重新檢索，因為「最靠前的 100 條」隨排序而變。若需觸及第 100 條以外的結果，更換排序鍵重新檢索是唯一途徑。
+
+**本地排序**（ΔDPS、ΔEHP、CP 值）僅重排**已取回的十條結果**。它們基於你的角色計算，因此只能作用於已取得的資料。
+
+⚠️ 這兩組**未繪製為同一排同款按鈕**，目的是避免「CP 值最高」被理解為全市場結論——該結論僅適用於已取回的這十條。
+
+## 角色試裝
+
+載入角色後，每條掛單將直接給出換裝後的 DPS 與有效血量變化。
+
+⚠️ 有一條必須知曉：**Path of Building 對未滿足的屬性需求不作任何懲罰**。一把力量不足、實際無法裝備的武器，POB 仍會給出 +40% DPS。因此頁面會單獨標出「無法裝備」——這不是註腳，而是結論。
+
+⚠️ 另需注意：角色頁上的天賦樹可點擊，但改動**僅存在於頁面中**，不會計入 DPS。該樹目前是一個可互動的檢視器。若需帶入遊戲，使用「同步到遊戲」按鈕——它會寫出一份 `.build` 檔案，在遊戲內按 `P` 即可查看走線。
+
+## 即時監聽
+
+檢索完成後可開啟即時監聽：符合本次搜尋條件的新掛單將自動送達，無需手動重新整理。
+
+監聽連線由客戶端持有（握手需要你的工作階段），因此**關閉頁面即終止監聽**。在賽季初或搜尋緊俏物品時，該功能遠優於反覆手動檢索。
+
+## 聯絡賣家 / 前往藏身處
+
+結果列上有這兩顆按鈕。
+
+⚠️ **離線賣家的按鈕同樣不會停用**，此為有意設計。實測中幾乎每一個「前往藏身處」憑據都屬於離線賣家，停用將導致該功能永遠無法使用。
+
+技術層面的原因：GGG 簽發的此類憑據有效期僅 300 秒，而一條掛單在螢幕上通常停留數小時。因此頁面不儲存該值，而是在點擊的瞬間即時取得並發送。
+
+## 收藏和分享
+
+搜尋條件可收藏並按資料夾整理，亦可發布為分享快照——**分享頁免登入、無需客戶端**，對方打開即可查看結果。可查看不等同於可檢索。
+
+---
+
+**下一篇**：[怎麼查一件裝備值多少錢](https://mirror.kalandraeye.com/tw/guide/price-check.html) · [掉落過濾器怎麼裝](https://mirror.kalandraeye.com/tw/guide/loot-filter.html)
+
+---
+
+# 怎麼查一件裝備值多少錢
+
+> Canonical: https://mirror.kalandraeye.com/tw/guide/price-check.html
+> Language: zh-Hant
+
+《流亡黯道》沒有官方定價。一件裝備的價值取決於**目前有多少人掛出條件相近的物品、定價幾何**。因此「查價」本質上是一次交易行檢索：將該裝備的特徵轉換為搜尋條件，再觀察回傳掛單的開價區間。
+
+手動完成這一流程需要：在遊戲內複製物品 → 開啟交易網站 → 從上千條詞綴中定位相關條目 → 逐條勾選 → 填寫數值下限 → 執行搜尋。單件約一分鐘，整個背包則需半小時。
+
+魔鏡將該流程壓縮為一個熱鍵。
+
+## 操作步驟
+
+1. 啟動魔鏡客戶端並保持背景執行（它不會奪取遊戲焦點）
+2. 在遊戲內將滑鼠**停在**目標裝備上
+3. 按下 `Ctrl` + `E`
+
+浮層將出現在物品旁，列出該裝備的全部詞綴與一個參考成交價。
+
+> 熱鍵可在客戶端「快捷鍵」頁修改，亦可綁定至手把——所有功能均支援手把按鍵觸發。
+
+## 浮層各項說明
+
+**詞綴按類型分色。** 破裂、工藝、汙染各有對應顏色，因其價值差異顯著：一條高階破裂詞綴的價值可能超過該裝備其餘部分之和；而工藝詞綴為買家自行可加，通常不計入溢價。
+
+**每條詞綴前設有核取方塊。** 預設僅勾選數條，此為有意設計，原因見下節。
+
+**數值可設定下限。** 勾選「最大生命」後，浮層將依該裝備實際滾出的數值給出下限；可手動下調，以擴大結果範圍、增加樣本量。
+
+## 為何不應全部勾選
+
+全部勾選等同於詢問「市場上是否存在與此**完全一致**的物品」。答案通常是否定的，檢索回傳零條結果——而零條結果並不代表價格高，它代表**未獲得任何資訊**。
+
+更有效的提問方式是「與此**條件相近**的物品成交價幾何」。因此：
+
+- 勾選**買家願意付費**的條目（生命、抗性、傷害、技能等級）
+- 不勾選無人檢索的條目（多數工藝詞綴、低階隨機詞綴）
+- 適度下調數值下限，以取得足夠樣本
+
+這一步是查價流程中唯一需要判斷的環節，也是魔鏡不代為決定的原因：哪些詞綴具備價值，取決於目前版本、目前賽季，以及市場上正在流行的配裝。
+
+## 綜合詞綴：一次檢索「總抗性」
+
+買家選購戒指時，考量的通常不是「火抗 ≥ 30」，而是三抗總和是否達標。交易站原生支援該問法，稱為**綜合詞綴**（pseudo）——總元素抗性、總生命等。
+
+浮層將這些條目單獨列出，點擊即可加入檢索條件。相比逐條勾選抗性，使用綜合詞綴更為準確，因為市場定價依據的正是總量。
+
+## 若干特殊情形
+
+**未鑑定傳奇。** 此類物品沒有名稱，交易站亦不為未鑑定物品索引名稱，因此只能按「基底 + 未鑑定」檢索，其結果本質上是一個**賭性定價**。魔鏡會由基底反查該基底可產出的全部傳奇並列出，選定後整條查詢才切換至對應檔位。
+
+**關聯物品。** 檢索碎片、門票或傳奇時，浮層會一併列出上游資料中與其同組的物品及價格，便於比較。須注意該關係表示「相關」，並不代表「此物必定產出彼物」。
+
+**分解粉塵**（流亡黯道 1）。傳奇在君鋒鎮分解可得的粉塵數量直接計算於浮層上——部分情況下分解收益高於直接出售。
+
+## 檢索完成之後
+
+浮層底部提供數個出口：
+
+- **Search** —— 以目前勾選條件在官方市集開啟，篩選條件原樣帶入
+- **兩個市集入口** —— 其一攜帶 GGG 的存檔 id（將消耗一次搜尋配額），其二攜帶**查詢本身**進入[魔鏡市集](https://mirror.kalandraeye.com/tw/guide/market.html)，在該處表單以可編輯副本形式呈現，可繼續調整
+
+## 批次檢索整螢幕物品
+
+逐件停留效率有限。按下 `Ctrl` + `D` 擷取目前畫面一幀，魔鏡將**在本機**辨識螢幕上的全部物品名並批次查價，約一至兩秒回傳結果。截圖不會上傳。
+
+該路徑僅依據名稱辨識，因此適用於通貨、傳奇、命運卡等由名稱決定價格的物品；帶隨機詞綴的裝備仍需逐件停留查詢。
+
+---
+
+**下一篇**：[魔鏡市集怎麼用](https://mirror.kalandraeye.com/tw/guide/market.html) · [掉落過濾器怎麼裝](https://mirror.kalandraeye.com/tw/guide/loot-filter.html)

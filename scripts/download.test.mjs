@@ -45,6 +45,9 @@ for (const [lang, prefix] of Object.entries(languages)) {
       for (const key of ['测试版 Beta', '提前体验新功能，可能不稳定。日常使用请选择上方稳定版。', '下载测试版', '从 GitHub 下载测试版']) assert.ok(beta.includes(phrases[key][lang]));
       assert.ok(html.indexOf('id="direct-btn"') < html.indexOf('id="beta"'));
       assert.doesNotMatch(beta, /releases\/download\/download\/|\/client\/latest\/|quark|reveal/);
+      assert.match(html, /<style>[\s\S]*?#beta:not\(:target\)\s*\{\s*display:\s*none;?\s*\}[\s\S]*?<\/style>/);
+      assert.doesNotMatch(beta, /<section\b[^>]*\shidden(?:\s|>)/); // #beta must work without JavaScript.
+      if (html === output) assert.ok(html.indexOf('#beta:not(:target)') < html.indexOf('</head>'));
       assert.match(html, /<script src="\/assets\/download\.js(?:\?v=[a-f0-9]+)?" defer><\/script>/);
     }
   });

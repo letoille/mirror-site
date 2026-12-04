@@ -1,0 +1,276 @@
+<!doctype html>
+<!--
+  ⚠️ 这个文件是 `node build.mjs` 生成的，**手改会在下一次构建时被覆盖**。
+  要改内容：src/pages/guide/build-planner.en.md
+  要改外壳（导航 / 页脚 / head）：src/shell.html + src/site.mjs
+-->
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Show a PoB Passive Plan in POE2 — Mirror and .build Planner Files</title>
+  <meta name="description" content="Select a build in Mirror, check its .build files and choose the plan in POE2's in-game planner. Learn where files are stored, how alternative trees work and what compatibility warnings mean." />
+  <meta name="keywords" content="POE2 build planner,PoB passive tree import,Path of Exile 2 passive plan,build file,in-game planner,Mirror passive planning" />
+  <meta name="author" content="Mirror" />
+  <link rel="canonical" href="https://mirror.kalandraeye.com/en/guide/build-planner.html" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://mirror.kalandraeye.com/guide/build-planner.html" />
+  <link rel="alternate" hreflang="en" href="https://mirror.kalandraeye.com/en/guide/build-planner.html" />
+  <link rel="alternate" hreflang="x-default" href="https://mirror.kalandraeye.com/guide/build-planner.html" />
+  <meta name="google-site-verification" content="J3ZrsHxG8KMHLWaDZw06ETZHPgLdtRCabmwIUjJ0CH0" />
+  <meta name="baidu-site-verification" content="codeva-k6TiGLoYPF" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" href="/favicon.png" sizes="512x512" />
+  <link rel="apple-touch-icon" href="/favicon.png" />
+  <meta name="theme-color" content="#08090d" />
+  <link rel="stylesheet" href="/assets/site.css?v=57f1483895" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="魔镜 · Mirror" />
+  <meta property="og:url" content="https://mirror.kalandraeye.com/en/guide/build-planner.html" />
+  <meta property="og:title" content="Show a PoB Passive Plan in POE2 — Mirror and .build Planner Files" />
+  <meta property="og:description" content="Select a build in Mirror, check its .build files and choose the plan in POE2's in-game planner. Learn where files are stored, how alternative trees work and what compatibility warnings mean." />
+  <meta property="og:image" content="https://mirror.kalandraeye.com/assets/logo.png" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Show a PoB Passive Plan in POE2 — Mirror and .build Planner Files" />
+  <meta name="twitter:description" content="Select a build in Mirror, check its .build files and choose the plan in POE2's in-game planner. Learn where files are stored, how alternative trees work and what compatibility warnings mean." />
+  <meta name="twitter:image" content="https://mirror.kalandraeye.com/assets/logo.png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Show a Passive Plan in POE2's In-Game Planner",
+  "description": "Select a build in Mirror, check its .build files and choose the plan in POE2's in-game planner. Learn where files are stored, how alternative trees work and what compatibility warnings mean.",
+  "inLanguage": "en",
+  "url": "https://mirror.kalandraeye.com/en/guide/build-planner.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://mirror.kalandraeye.com/en/guide/build-planner.html"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "text/markdown",
+    "contentUrl": "https://mirror.kalandraeye.com/en/guide/build-planner.md"
+  },
+  "keywords": [
+    "POE2 build planner",
+    "PoB passive tree import",
+    "Path of Exile 2 passive plan",
+    "build file",
+    "in-game planner",
+    "Mirror passive planning"
+  ],
+  "image": [
+    "https://mirror.kalandraeye.com/shots/guides/campaign/en/poe2-passive-editor.webp",
+    "https://mirror.kalandraeye.com/shots/guides/campaign/en/poe1-passive-unmatched.webp"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Mirror",
+    "url": "https://mirror.kalandraeye.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Mirror",
+    "url": "https://mirror.kalandraeye.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://mirror.kalandraeye.com/assets/logo.png"
+    }
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Mirror",
+    "url": "https://mirror.kalandraeye.com/en/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Mirror",
+      "item": "https://mirror.kalandraeye.com/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://mirror.kalandraeye.com/en/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How to Show a Passive Plan in POE2's In-Game Planner",
+      "item": "https://mirror.kalandraeye.com/en/guide/build-planner.html"
+    }
+  ]
+}
+</script>
+  <link rel="alternate" type="text/markdown" href="https://mirror.kalandraeye.com/en/guide/build-planner.md" title="Markdown" />
+  <!-- Google Analytics 4 -->
+  <script>
+    window.GA_ID = "G-CYBLTV2J69";
+    if (window.GA_ID && window.GA_ID.indexOf("G-") === 0) {
+      var gaScript = document.createElement("script");
+      gaScript.async = true;
+      gaScript.src = "https://www.googletagmanager.com/gtag/js?id=" + window.GA_ID;
+      document.head.appendChild(gaScript);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag("js", new Date());
+      gtag("config", window.GA_ID);
+    }
+  </script>
+</head>
+<body>
+  <div class="bg-fx">
+    <div class="aurora a1"></div><div class="aurora a2"></div>
+    <div class="grid-lines"></div>
+    <div class="embers" id="embers"></div>
+  </div>
+
+  <nav class="nav" id="nav" lang="en">
+    <div class="wrap nav-inner">
+      <a class="brand" href="/en/">
+        <img src="/assets/logo.png" alt="Mirror" />
+        <span><span class="cn">Mirror</span>
+          <span class="en">Mirror for POE1 &amp; POE2</span></span>
+      </a>
+      <div class="nav-links">
+        <a class="link" href="/en/client.html"><span>Client</span></a>
+        <a class="link" href="/en/web.html"><span>Web</span></a>
+        <a class="link" href="/en/guide/"><span>Guides</span></a>
+        <a class="btn btn-gold" href="/en/download.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg><span>Download</span></a>
+        <a class="link" href="/en/about.html"><span>About</span></a>
+        <div class="lang-switch">
+          <a href="/guide/build-planner.html" hreflang="zh-Hans" lang="zh-Hans">简体</a>
+          <a href="/en/guide/build-planner.html" hreflang="en" lang="en" aria-current="true" class="on">EN</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+<main class="prose-page"><div class="wrap">
+<h1 id="how-to-show-a-passive-plan-in-poe2-s-in-game-planner">How to Show a Passive Plan in POE2's In-Game Planner</h1>
+<p>Following a passive screenshot often means switching between the browser and game to work out which branch you are on, which notable comes next and which tree belongs to your post-respec setup.</p>
+<p>Mirror can write the selected campaign build to a <strong><code>.build</code> file</strong> for the game's planner. Select that plan in Path of Exile 2 to consult the route on the game's own passive tree.</p>
+<p>This guide uses POE2. It explains how to display a plan, <strong>not how to allocate points automatically or run the full PoB interface inside the game</strong>.</p>
+<h2 id="start-with-a-build-that-includes-passives">Start with a build that includes passives</h2>
+<p>You can either:</p>
+<ul>
+<li>Select a built-in build with passives in <strong>Builds</strong>.</li>
+<li><a href="/en/guide/pob-import.html">Import a supported PoB link or code</a> and check that it includes a passive tree.</li>
+</ul>
+<p>A custom build containing only a few skill groups does not automatically gain a passive route. Add a plan through the build editor's <strong>Passives</strong> control if needed.</p>
+<figure class="guide-figure">
+<picture><source type="image/avif" srcset="/shots/guides/campaign/en/poe2-passive-editor.avif"><img src="/shots/guides/campaign/en/poe2-passive-editor.webp" width="1204" height="810" loading="lazy" decoding="async" alt="English POE2 passive editor in Mirror, with Common, Weapon I and Weapon II tabs, search and an allocated route"></picture>
+<figcaption>Mirror's POE2 passive editor, with common and weapon-set tabs. This is the client editor, not the game's planner. The steps for selecting the plan in game are below.</figcaption>
+</figure>
+<h2 id="1-make-the-build-active">1. Make the build active</h2>
+<p>Click the build's name in <strong>Builds</strong> and check that it appears in the <strong>Active</strong> bar.</p>
+<p><strong>Importing, opening details and activating a build are different actions.</strong> If you have only inspected the skills or just finished importing, confirm the active selection too.</p>
+<p>Mirror attempts to write the supported plan when you select a build. Editing the active build also updates its files. You normally do not need to create JSON files or copy passive node IDs yourself.</p>
+<h2 id="2-check-the-planner-files-in-mirror">2. Check the planner files in Mirror</h2>
+<p>Look for <strong>Build Planner files</strong> below the build list. Expand the list if it is folded, or use <strong>Rescan</strong> to read it again.</p>
+<p>Generated files use Mirror's fixed prefix, followed by your build name. For example:</p>
+<p><code lang="zh-Hans">[魔镜] My leveling build.build</code></p>
+<p>A build with an alternative passive plan normally has another file, such as:</p>
+<p><code lang="zh-Hans">[魔镜] My leveling build - Late.build</code></p>
+<p>The prefix remains the same even in the English interface. The build and alternative-plan names help you distinguish the entries.</p>
+<p>Seeing a file in this list means it exists in the relevant planner directory. <strong>It does not mean the game has selected it.</strong> That happens in the next step.</p>
+<p>If the file section is absent, check that you have run the game, that its Documents folder exists, and that the selected build can produce a supported plan.</p>
+<h2 id="3-select-the-plan-in-game">3. Select the plan in game</h2>
+<p>In POE2:</p>
+<ol>
+<li>Press <kbd>P</kbd> to open the passive tree, or use your custom binding.</li>
+<li>Open the blue planner icon at the top left of that interface.</li>
+<li>Find the entry matching the file you checked in Mirror.</li>
+<li>Select it to view the planned route.</li>
+</ol>
+<p>You can now compare your points with the plan on the same game tree, rather than relying only on an external screenshot. <strong>Spending points and deciding when to respec remain your actions.</strong></p>
+<p>If the new entry is missing, close and reopen the planner, then check in Mirror that its file was generated.</p>
+<h2 id="why-might-leveling-and-later-trees-be-separate-files">Why might leveling and later trees be separate files?</h2>
+<p>Some builds cannot follow one uninterrupted route from level 1 to their finished setup. They may need a key item or skill before a respec makes sense.</p>
+<p>Mirror can keep a main tree and an alternative tree, writing one file for each. Give the alternative a useful name such as “After respec” and select it manually when you are ready.</p>
+<p>Distinguish these two cases:</p>
+<ul>
+<li><strong>Main and alternative plans:</strong> separate choices, not trees that automatically switch when you gain a level.</li>
+<li><strong>Level ranges already present in a source:</strong> some built-in or guide-imported builds carry staged routes, which can be represented by level where supported. Not every PoB has this information.</li>
+</ul>
+<p>Several trees in an ordinary PoB import do not automatically constitute a complete leveling progression. They might represent different budgets or playstyles.</p>
+<h2 id="where-are-build-files-stored">Where are .build files stored?</h2>
+<p>POE2 normally uses:</p>
+<pre><code class="language-text">Windows Documents\My Games\Path of Exile 2\BuildPlanner\
+</code></pre>
+<p>This is <strong>not the game installation folder</strong>. The game can be installed on another drive while planner files remain under Documents. With OneDrive folder backup enabled, Documents may be redirected there.</p>
+<p>Mirror asks the operating system for the Documents location and looks for the selected game's folder. When checking manually, find the directory the game actually uses, not just any folder named Documents.</p>
+<h2 id="why-can-a-pob-import-succeed-but-planner-export-fail">Why can a PoB import succeed but planner export fail?</h2>
+<p><strong>A PoB document and an in-game plan are different formats.</strong> Not every piece of information that Mirror retains has an equivalent representation in the game's planner.</p>
+<p>Examples include:</p>
+<ul>
+<li>A tree from an older version whose nodes do not match the current game.</li>
+<li>Gems or skill combinations the planner does not support.</li>
+<li>Equipment and special configurations that cannot be represented as complete in-game items.</li>
+</ul>
+<p>If Mirror reports that planner synchronization did not complete, check the source version and build contents. A successful PoB import does not prove that everything was written into the game, but it also does not mean you must delete the original build and start over.</p>
+<figure class="guide-figure">
+<picture><source type="image/avif" srcset="/shots/guides/campaign/en/poe1-passive-unmatched.avif"><img src="/shots/guides/campaign/en/poe1-passive-unmatched.webp" width="1204" height="810" loading="lazy" decoding="async" alt="English POE1 passive editor with an explicit warning that 34 passives could not be matched"></picture>
+<figcaption>POE1 compatibility example: “34 passives could not be matched” is visible above the tree. This illustrates where to check a warning, not a fully matched or fully exportable build. Check the source version and configuration when you see one.</figcaption>
+</figure>
+<h2 id="common-questions">Common questions</h2>
+<h3 id="the-file-is-in-mirror-but-not-in-the-game-what-should-i-check-first">The file is in Mirror but not in the game. What should I check first?</h3>
+<p>Check the selected game, the Documents folder the game uses, and the planner list you opened. Do not confuse the installation folder with the planner's Documents directory.</p>
+<h3 id="why-does-the-file-name-differ-slightly-from-my-build-name">Why does the file name differ slightly from my build name?</h3>
+<p>Mirror adds its prefix, and long names may be shortened. Use a short, recognizable build name. After renaming, rescan the list and select the corresponding entry in game.</p>
+<h3 id="does-this-respec-my-character-swap-skills-or-buy-gear">Does this respec my character, swap skills or buy gear?</h3>
+<p>No. The planner displays guidance. You make changes to the actual character yourself.</p>
+<h3 id="can-i-delete-plans-i-no-longer-need">Can I delete plans I no longer need?</h3>
+<p>Yes, through <strong>Build Planner files</strong>. The list can also contain files from other sources, marked <strong>not ours</strong>. Check the name and ownership label before removing anything you still use.</p>
+<h3 id="can-i-follow-these-exact-in-game-steps-in-poe1">Can I follow these exact in-game steps in POE1?</h3>
+<p>Mirror also exports supported POE1 campaign plans, but the in-game instructions here are for POE2. The games use separate directories and have different export limitations. Do not treat a POE2 screenshot as POE1 instructions or ignore an export error.</p>
+<hr>
+<p><strong>Continue reading:</strong> <a href="/en/guide/campaign.html">Campaign overlay setup</a> · <a href="/en/guide/pob-import.html">Import PoB links</a> · <a href="/en/guide/campaign-skills.html">Act skill setups</a> · <a href="/en/guide/build-share.html">Edit and share builds</a></p>
+
+<p class="guide-image-note"><a href="/en/guide/build-planner.md" type="text/markdown">Markdown</a></p>
+</div></main>
+
+  <footer lang="en">
+    <div class="wrap">
+      <div class="foot-inner">
+        <a class="brand" href="/en/">
+          <img src="/assets/logo.png" alt="Mirror" style="width:26px;height:26px;border-radius:7px" />
+          <span><span class="cn">Mirror · 魔镜</span></span>
+        </a>
+        <span>© <span id="year">2026</span> Mirror</span>
+      </div>
+      <div class="foot-social">
+        <a class="social-btn discord" href="https://discord.gg/RTqazvQKKE" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.3.5c1.8.4 2.6 1 3.5 1.7a13.3 13.3 0 0 0-4.6-1.1 13.6 13.6 0 0 0-4.6.4c-.5.1-1.2.3-2 .7-.4.2-.7.3-.7.3s.8-.6 2.7-1.1L9 3a19.8 19.8 0 0 0-4.9 1.4C2 8.9 1.3 13.3 1.6 17.6A19.9 19.9 0 0 0 7.7 21l.9-1.3c-1-.3-1.9-.7-2.7-1.2l.6-.4a14.2 14.2 0 0 0 12.2 0l.6.4c-.8.5-1.7.9-2.7 1.2l.9 1.3a19.9 19.9 0 0 0 6-3.4c.5-5-.7-9.3-3.8-13.2zM8.9 15c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6.2 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg>
+          <span>Join Discord</span>
+        </a>
+        <a class="social-btn qq" id="qq-btn" href="#" onclick="copyQQ(event)" title="1057145969">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.395 15.035a39.55 39.55 0 00-.803-2.264l-1.079-2.695c.001-.032.014-.562.014-.836C19.526 4.632 17.351 0 12 0S4.474 4.632 4.474 9.241c0 .274.013.804.014.836l-1.08 2.695a38.97 38.97 0 00-.802 2.264c-1.021 3.283-.69 4.643-.438 4.673.54.065 2.103-2.472 2.103-2.472 0 1.469.756 3.387 2.394 4.771-.612.188-1.363.479-1.845.835-.434.32-.379.646-.301.778.343.578 5.883.369 7.482.189 1.6.18 7.14.389 7.483-.189.078-.132.132-.458-.301-.778-.483-.356-1.233-.646-1.846-.836 1.637-1.384 2.393-3.302 2.393-4.771 0 0 1.563 2.537 2.103 2.472.251-.03.581-1.39-.438-4.673z"/></svg>
+          <span class="qq-label">QQ Group 1057145969</span>
+          <span class="qq-copied">Copied ✓</span>
+        </a>
+      </div>
+      <p class="foot-contact">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        <span>Questions or feedback? Reach out:</span>
+        <a href="mailto:kalandraeye@gmail.com">kalandraeye@gmail.com</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="/assets/shell.js?v=d56964bb7d" defer></script>
+
+</body>
+</html>
